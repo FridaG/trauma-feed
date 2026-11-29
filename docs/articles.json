@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T02:23:03.142794Z",
-  "total_articles": 218,
+  "generated": "2026-11-29T00:56:56.225575Z",
+  "total_articles": 225,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -378,6 +378,436 @@
     "Cochrane Database Syst Rev": "filtered"
   },
   "articles": [
+    {
+      "pmid": "43104539",
+      "title": "Association between fentanyl use and mortality during prehospital emergency anaesthesia in traumatic brain injury - a retrospective cohort study.",
+      "abstract": "**BACKGROUND**: Fentanyl is commonly used as an adjuvant in prehospital emergency anesthesia to reduce the sympathetic response caused by laryngoscopy. It is widely employed in patients with traumatic brain injury, a group considered particularly vulnerable to both rises and falls in blood pressure during anesthesia. Currently, there is a lack of data on the overall impact of fentanyl use on mortality in TBI patients during prehospital anesthesia.\n\n**METHODS**: We performed a retrospective cohort study to assess the effects of using fentanyl as an anesthetic adjuvant during prehospital intubation of patients with traumatic brain injury. We collected data on patients intubated between January 2014 and December 2022 by a single helicopter emergency medical service unit and included patients diagnosed with traumatic brain injury. The primary outcome was death before discharge. The secondary outcomes were (a) exiting the favorable blood pressure zone of 130-180mmHg, and (b) a change in blood pressure of either 10% or 20% after intubation. A logistic regression model was used to control the effects of confounding variables.\n\n**RESULTS**: We identified a total of 423 patients, 353 of whom received fentanyl as an anesthetic adjuvant and 70 did not. In the logistic regression model use of fentanyl was a significant predictor for lower mortality (OR 0.376, 95% CI 0.172-0.823, p\u2009=\u20090.014). There was no significant difference in the number of patients exiting the favorable blood pressure zone. There were fewer episodes of 10% and 20% increases (18% and 9% vs. 41% and 27%) but also more episodes of decreases (48% and 33% vs. 30% and 19%) in blood pressure in the fentanyl group (p\u2009<\u20090.05).\n\n**CONCLUSIONS**: The use of fentanyl as an anesthetic adjuvant during prehospital emergency anesthesia of patients with traumatic brain injury was associated with lower mortality before hospital discharge. Substantial baseline differences suggest that treatment selection may partly explain this finding.",
+      "journal": "Scand J Trauma Resusc Emerg Med",
+      "authors": [
+        "Laamanen J",
+        "Pirneskoski J",
+        "Ljungqvist H",
+        "Nurmi J"
+      ],
+      "date": "2026 Sep 03",
+      "doi": "10.3171/FOC.2008.25.10.E7",
+      "tier": "core",
+      "topics": [
+        "General Trauma",
+        "Prehospital",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic brain injury",
+          "strength": "strong",
+          "topic": "TBI"
+        },
+        {
+          "keyword": "helicopter emergency",
+          "strength": "weak",
+          "topic": "Prehospital"
+        },
+        {
+          "keyword": "prehospital",
+          "strength": "strong",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43104539/"
+    },
+    {
+      "pmid": "43104519",
+      "title": "Prognostic value of admission ionized calcium and acidosis in severely injured trauma patients.",
+      "abstract": "**OBJECTIVE**: The association between ionized calcium (iCa\u00b2\u207a) levels at admission and mortality in trauma patients remains controversial, with prior studies suggesting increased mortality in both hypocalcemic and hypercalcemic states. This study aimed to characterize the relationship between admission iCa\u00b2\u207a and key clinical outcomes, including mortality, and to clarify the contribution of acidosis-particularly among patients presenting with elevated iCa\u00b2\u207a levels.\n\n**METHODS**: We performed a retrospective multicenter cohort study using a trauma registry (2011-2021). Adult trauma patients admitted to a level-1 trauma center with measured admission iCa\u00b2\u207a were included. Hypocalcemia and hypercalcemia were defined as iCa\u00b2\u207a <1.10 mmol/L and >\u20091.20 mmol/L, respectively. The primary outcome was mortality at hospital discharge (MHD); secondary outcomes were massive transfusion and trauma-induced coagulopathy (TIC). Associations were evaluated using multivariable logistic regression. We additionally assessed whether incorporating pH-adjusted iCa\u00b2\u207a improved the predictive performance of the mortality model.\n\n**RESULTS**: Among 977 patients (93% blunt trauma; median ISS 25 [IQR 17-33]), hypocalcemia was observed in 291 (30%) and hypercalcemia in 80 (8%). In multivariable analysis, hypocalcemia was independently associated with MHD (OR 1.70, 95% CI 1.02-2.85) and TIC (OR 2.24, 95% CI 1.58-3.18), but not with massive transfusion. Incorporating pH-adjusted iCa\u00b2\u207a did not improve model performance (AUC 0.937, 95% CI 0.920-0.952 vs. 0.940, 95% CI 0.922-0.954 with unadjusted iCa\u00b2\u207a) for predicting MHD, whereas pH-adjusted hypocalcemia was independently associated with 24-hours mortality (OR 5.35, 95% CI 2.70-10.60), as was pH\u2009<\u20097.3 (OR 3.19, 95% CI 1.64-6.21). Compared with normocalcemic patients, hypercalcemic patients had higher mortality, were not more severely injured, but were more acidotic (pH\u2009<\u20097.3: 33% vs. 16%, p\u2009<\u20090.001) and more frequently had prehospital cardiac arrest (8% vs. 3%, p\u2009<\u20090.001).\n\n**CONCLUSION**: In severely injured trauma patients, admission hypocalcemia is independently associated with TIC and MHD, underscoring its value as an early indicator of physiological derangement. In contrast, the increased mortality observed in patients with iCa\u00b2\u207a >1.20 mmol/L appears largely attributable to profound metabolic acidosis and shock. Recognizing this acidosis-driven elevation in iCa\u00b2\u207a may help anticipate the subsequent decline in iCa\u00b2\u207a that can occur as pH normalizes during resuscitation.",
+      "journal": "Scand J Trauma Resusc Emerg Med",
+      "authors": [
+        "David JS",
+        "Benhamed A",
+        "Pasquier P",
+        "Derkenne C",
+        "Inaba K",
+        "Yordanov Y",
+        "Monneret D",
+        "Gauss T"
+      ],
+      "date": "2026 Sep 03",
+      "doi": "10.1177/0004563212473747",
+      "tier": "core",
+      "topics": [
+        "General Trauma",
+        "Haemorrhage",
+        "Prehospital",
+        "Systems/QI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "blunt trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "trauma centre",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        },
+        {
+          "keyword": "massive transfusion",
+          "strength": "weak",
+          "topic": "Haemorrhage"
+        },
+        {
+          "keyword": "trauma-induced coagulopathy",
+          "strength": "weak",
+          "topic": "Haemorrhage"
+        },
+        {
+          "keyword": "prehospital",
+          "strength": "weak",
+          "topic": "Prehospital"
+        },
+        {
+          "keyword": "trauma registry",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43104519/"
+    },
+    {
+      "pmid": "43103963",
+      "title": "Residual pancreatic volume and risk of new-onset diabetes after traumatic distal pancreatectomy: Is extensive resection always harmful?",
+      "abstract": "**BACKGROUND**: Distal pancreatectomy is the most commonly performed surgical approach for traumatic pancreatic injury but carries a risk of new-onset diabetes mellitus (NODM), particularly in patients with high-grade pancreatic injuries. This study aimed to evaluate the incidence of NODM after distal pancreatectomy in trauma patients and to identify associated clinical risk factors.\n\n**METHODS**: This retrospective study included patients with pancreatic injury who underwent distal pancreatectomy at a single Level I trauma center over a 10-year period (January 2016 to December 2025). Patients younger than 16 years, those with preexisting diabetes mellitus, and those who died during hospitalization were excluded. Eligible patients were categorized into the NODM and non-NODM groups. Clinical characteristics, including pancreatic volume, were compared between the two groups. The time from distal pancreatectomy to NODM development was also assessed.\n\n**RESULTS**: Among the 40 included patients, six (15%) developed NODM following distal pancreatectomy. All cases of NODM were diagnosed within one year after surgery. Patients who developed NODM were significantly older and had smaller postoperative pancreatic volumes. Among patients with grade IV-V pancreatic injuries requiring more extensive resection, the incidence of NODM increased to 33% (4/12); however, some patients maintained normal endocrine function despite resection of more than 70% of the pancreatic volume.\n\n**CONCLUSION**: Older age and reduced residual pancreatic volume were observed with the development of NODM after distal pancreatectomy for traumatic pancreatic injury. Notably, extensive pancreatic resection did not necessarily result in NODM. In patients with high-grade pancreatic injuries, distal pancreatectomy may represent an acceptable surgical option regarding postoperative endocrine outcomes.",
+      "journal": "Injury",
+      "authors": [
+        "Kim J",
+        "Kang BH"
+      ],
+      "date": "2026 Nov 21",
+      "doi": "10.1016/j.injury.2026.113908",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Systems/QI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "trauma centre",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43103963/"
+    },
+    {
+      "pmid": "43103577",
+      "title": "Coronary artery disease severity in patients with refractory out-of-hospital cardiac arrest: a secondary analysis of the INCEPTION trial.",
+      "abstract": "**BACKGROUND**: Extracorporeal cardiopulmonary resuscitation (ECPR) can restore circulation in patients with refractory out-of-hospital cardiac arrest (OHCA). Subsequent invasive coronary angiography (ICA) allows the treatment of reversible causes and enables the evaluation of the presence and severity of coronary artery disease, facilitating insights into the cause of refractory arrest.\n\n**METHODS**: This secondary analysis of the INCEPTION trial, which randomized refractory OHCA patients between ECPR or conventional CPR, included all patients who underwent ICA. Angiograms were reanalyzed following a standardized protocol by two cardiologists, on presence of significant stenoses (>50%), with calculation of the SYNTAX score as a proxy for coronary artery disease severity. Patients were grouped as having \"ROSC\" or \"no-ROSC\", irrespective of the original assignment. In addition, patients with \"no-ROSC\" who had persistent ventricular arrhythmias were compared with those who converted to non-shockable rhythms.\n\n**RESULTS**: We included 73 patients: 29 ROSC and 44 no-ROSC (persistent ventricular arrhythmia, n=10; non-shockable conversion, n=34). No-ROSC patients had more frequent obstructive coronary artery disease (84% versus 66%, p=0.037), were more likely to have at least one acute culprit lesion (52% versus 21%, p=0.009) than ROSC patients, and had a higher SYNTAX score (17 \u00b1 11 versus 10\u00b1 9, p=0.002). Lesions were predominantly left-sided.\n\n**CONCLUSION**: Patients who do not achieve ROSC after refractory OHCA have more complex CAD and present more frequently with obstructive disease and a culprit lesion than patients who achieve ROSC. This seems particularly evident in patients who rapidly convert to a non-shockable rhythm.",
+      "journal": "Resuscitation",
+      "authors": [
+        "van de Koolwijk AF",
+        "Heuts S",
+        "Delnoij TSR",
+        "Suverein MM",
+        "Bleeker G",
+        "Montero-Cabezas J",
+        "Hoebers L",
+        "Kulekci K",
+        "Lux A",
+        "Mahmoud KD",
+        "Eussen SEDM",
+        "Hermanides RC",
+        "Otterspoor LC",
+        "Elzo Kraemer CV",
+        "Vlaar APJ",
+        "van der Heijden JJ",
+        "Scholten E",
+        "den Uil CA",
+        "Reis Miranda DD",
+        "Akin S",
+        "de Metz J",
+        "van der Horst ICC",
+        "Winkens B",
+        "Maessen JG",
+        "Lorusso R",
+        "van de Poll MCG"
+      ],
+      "date": "2026 Nov 27",
+      "doi": "10.1016/j.resuscitation.2026.111417",
+      "tier": "filtered",
+      "topics": [
+        "Cardiac Arrest"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "ECPR",
+          "strength": "weak",
+          "topic": "Cardiac Arrest"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43103577/"
+    },
+    {
+      "pmid": "43103576",
+      "title": "Prevalence and Patterns of Acute Cerebral Infarctions in Comatose Survivors of Cardiac Arrest.",
+      "abstract": "**BACKGROUND**: It is well-established that hypoxic-ischemic brain injury (HIBI) is the leading cause of death and disability after cardiac arrest. However, there is limited information about concurrent acute cerebral infarctions (ACI) and their association with clinical outcomes in comatose cardiac arrest survivors.\n\n**METHODS**: This was a retrospective multicenter cohort study of adult patients after cardiac arrest. We included patients who had brain MRIs performed within 7 days of cardiac arrest and excluded patients with a diagnosis of acute traumatic brain injury, intracranial hemorrhage, and acute ischemic stroke on admission. Univariate and multivariable analyses were performed to identify factors associated with ACI and to evaluate the association between ACI and unfavorable outcomes at hospital discharge (i.e., Cerebral Performance Category of 3-5).\n\n**RESULTS**: Of 351 patients included, 106 (30.2%) had ACI on MRI. The most common ACI pattern was multifocal small embolic-appearing (38.7%), followed by punctate (33%), territorial (18.9%), watershed (14.2%), and lacunar (14.2%), with overlapping patterns in 17% of patients with ACI. The patients with ACI were older (64 [54-71] vs 56 [39-66] years). Chronic white matter lesions were associated with ACI (adjusted odds ratio [aOR] 1.79 [1.04-3.1], p<0.05). On univariate and multivariable analyses, ACI was not associated with unfavorable outcomes. Older age (aOR 1.04 [1.02-1.07], p<0.001) and presence of HIBI on MRI (aOR 8.41 [3.95-17.88], p<0.001) were associated with unfavorable outcomes on multivariable analysis.\n\n**CONCLUSIONS**: ACI was present in nearly a third of patients with cardiac arrest. The most common pattern of ACI was multifocal embolic-appearing, and ACI was associated with chronic white matter lesions. The independent impact of ACI on cardiac arrest survivors' outcomes requires additional investigation in future prospective studies.",
+      "journal": "Resuscitation",
+      "authors": [
+        "Marques MT",
+        "Bao K",
+        "Meyer B",
+        "Lieberman O",
+        "Narula S",
+        "Otero M",
+        "Velasquez G",
+        "Houston P",
+        "Peterson K",
+        "Hayman A",
+        "Gandhi S",
+        "Narvid J",
+        "Talbott J",
+        "Mu W",
+        "Hendrickson CM",
+        "Zier L",
+        "Beekman R",
+        "Mizrahi M",
+        "Shah SO",
+        "Hefton S",
+        "Foreman B",
+        "Osman G",
+        "Rabinstein A",
+        "Maciel CB",
+        "Haider H",
+        "Forgacs P",
+        "Hu X",
+        "Silva GS",
+        "Westover B",
+        "Smith W",
+        "Hemphill JC",
+        "Lee JW",
+        "Amorim E"
+      ],
+      "date": "2026 Nov 27",
+      "doi": "10.1016/j.resuscitation.2026.111418",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic brain injury",
+          "strength": "weak",
+          "topic": "TBI"
+        },
+        {
+          "keyword": "intracranial haemorrhage",
+          "strength": "weak",
+          "topic": "TBI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43103576/"
+    },
+    {
+      "pmid": "43103573",
+      "title": "Sex Differences in Neurological Outcomes After Out-of-Hospital Cardiac Arrest: Sequential Adjusted Analysis from the JAAM Registry.",
+      "abstract": "**INTRODUCTION**: Sex differences in outcomes after out-of-hospital cardiac arrest (OHCA) remain controversial. We examined sex differences in neurological outcomes after OHCA and explored how the estimated association changed as measured patient, arrest, and treatment characteristics were sequentially included.\n\n**METHODS**: We conducted a retrospective cohort study using data from the Japan Association for Acute Medicine OHCA Registry (2014-2022). Adult non-traumatic OHCA patients (\u2265 18) were included. The primary outcome was favorable neurological outcome (CPC 1-2) at 1 month, and the secondary outcome was 1-month survival. Sequential logistic regression models adjusted for age, arrest characteristics, bystander interventions, initial shockable rhythm, public-access automated external defibrillator (PAD/AED) use, and advanced treatments. Age-stratified post hoc analyses further evaluated PAD/AED use and initial rhythm.\n\n**RESULTS**: Among 65,346 patients (39,576 men and 25,770 women), women had lower crude 1-month favorable neurological outcomes (2.4% vs. 5.4%; p < 0.01) and 1-month survival (4.5% vs. 8.7%; p < 0.01). The crude odds ratio (OR) for 1-month favorable neurological outcome in women versus men was 0.44 (95% CI, 0.40-0.48), compared with 1.00 (95% CI, 0.89-1.12) in the fully adjusted model. Women aged 18-64 years had better neurological outcomes than men when PAD/AED was used (66.7% vs. 49.0%; p < 0.01) or when the initial rhythm was shockable (37.7% vs. 30.0%; p < 0.01), but these differences diminished with age.\n\n**CONCLUSIONS**: Women have poorer crude neurological and survival outcomes after OHCA. However, the association between women and favorable neurological outcomes progressively attenuated with the sequential inclusion of measured factors. The causal contributions of individual factors cannot be determined from this exploratory sequential analysis.",
+      "journal": "Resuscitation",
+      "authors": [
+        "Onoe A",
+        "Kajino K",
+        "Nakajima M",
+        "Yoshimura K",
+        "Daya MR",
+        "Nakamori Y"
+      ],
+      "date": "2026 Nov 27",
+      "doi": "10.1016/j.resuscitation.2026.111420",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43103573/"
+    },
+    {
+      "pmid": "43103044",
+      "title": "Ultrasound-guided hepatic vein injury in swine: A reproducible hemorrhagic shock model.",
+      "abstract": "**BACKGROUND**: Porcine liver injury models are used to study non-compressible torso hemorrhage and hemorrhagic shock; however, many existing models demonstrate variability in injury pattern and hemorrhage dynamics that may limit reproducibility. We developed an ultrasound-guided hepatic vein injury model in swine designed to produce controlled hemorrhage while enabling integrated hemodynamic and biochemical characterization throughout shock progression to obtain control data to facilitate developmental projects.\n\n**METHODS**: Five Yorkshire swine underwent ultrasound-guided hepatic vein injury following standardized preparation and monitoring. Continuous hemodynamic monitoring and transesophageal echocardiography were performed throughout hemorrhage. Arterial, venous, and intra-abdominal shed blood samples were collected serially for point-of-care laboratory analysis and biomarker assessment. Hemorrhage progression, blood loss, metabolic parameters, and cardiovascular responses were evaluated.\n\n**RESULTS**: Five animals progressed to class IV hemorrhagic shock. Mean time from injury to cardiac standstill was 25\u202f\u00b1\u202f7\u202fmin (range, 16-35\u202fmin), with mean total blood loss of 60.6% (SD 5.6%) of estimated blood volume (range, 54-68%). Mean hemorrhage rate was 2.60\u202f\u00b1\u202f0.84% of estimated blood volume/minute. Median arterial lactate increased from 2.4\u202fmmol/L (IQR, 1.6,2.9) to 4.6\u202fmmol/L (IQR, 3.9-6.1), while median base excess decreased from 2\u202fmmol/L (IQR, -0.5,5.5) to -10\u202fmmol/L (IQR, -15,-7). Median mixed venous oxygen saturation decreased from 88.5% (IQR, 87.5-90.5) to 37% (IQR, 26,48), and median fibrinogen decreased from 3.28\u202fmg/ml (IQR, 2.17,4.04) to 0.88\u202fmg/ml (IQR, 0.77,1.52). Shed blood demonstrated progressive metabolic derangement, with increasing potassium and lactate concentrations during hemorrhage.\n\n**CONCLUSIONS**: This ultrasound-guided hepatic vein injury model consistently achieved severe hemorrhagic shock across experiments, with clinically relevant hemodynamic and metabolic responses. Shock endpoints were achieved in all animals with consistent physiologic markers for further study during experimental development. The model provides a translational platform for investigating hemorrhage physiology, shed blood characteristics, and emerging resuscitative strategies and therapeutics.",
+      "journal": "Injury",
+      "authors": [
+        "Betzold R",
+        "Schwartz R",
+        "Robinson J",
+        "Lammers DT",
+        "Walker PF",
+        "Sullivan K",
+        "Powell EK"
+      ],
+      "date": "2026 Nov 24",
+      "doi": "10.1016/j.injury.2026.113909",
+      "tier": "filtered",
+      "topics": [
+        "Haemorrhage"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "haemorrhagic shock",
+          "strength": "strong",
+          "topic": "Haemorrhage"
+        },
+        {
+          "keyword": "fibrinogen",
+          "strength": "weak",
+          "topic": "Haemorrhage"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43103044/"
+    },
+    {
+      "pmid": "43103043",
+      "title": "Whole blood versus component therapy for traumatic hemorrhage: A systematic review and meta-analysis of randomized trials.",
+      "abstract": "**BACKGROUND**: Traumatic hemorrhagic shock requires rapid and effective hemostatic resuscitation to prevent early mortality. While component therapy is the current standard of care, its administration is logistically complex and lacks physiological equivalence to circulating blood. Whole blood (WB) is operationally attractive, but its clinical superiority over high-quality component therapy remains uncertain, especially after recent randomized prehospital trials.\n\n**METHODS**: A comprehensive literature search across PubMed, the Cochrane Central Register of Controlled Trials (CENTRAL), Scopus, and Web of Science was conducted up to May 2026 for randomized controlled trials (RCTs) comparing WB with component therapy. Primary outcomes were early (6-hour and 24-hour) and 28-30-day mortality. Risk ratios (RR) and mean differences (MD) were pooled using a random-effects model.\n\n**RESULTS**: Five RCTs involving 2017 patients were included. There was no difference between both groups in 24-hour mortality (RR: 1.22, 95% CI [0.95, 1.56]; p\u202f=\u202f0.12), 28-30-day mortality (RR: 1.16, 95% CI [0.98, 1.38]; p\u202f=\u202f0.09), or death directly from hemorrhage (RR: 1.21; p\u202f=\u202f0.31). However, WB administration significantly reduced subsequent packed red blood cell (PRBC) transfusion requirements (MD: -0.81 units, 95% CI [-1.50, -0.12]; p\u202f=\u202f0.02) and cryoprecipitate requirements (MD: -0.20 units; p\u202f=\u202f0.03). Additionally, WB significantly shortened the total hospital length of stay (MD: -2.66 days, 95% CI [-5.33, -0.001]; p\u202f<\u202f0.05). There were no significant differences in the incidence of multiple-organ failure, acute respiratory distress syndrome, or infection.\n\n**CONCLUSIONS**: Early WB did not significantly reduce mortality compared with component therapy. It was associated with reduced subsequent use of PRBC and cryoprecipitate components. Still, these findings should be interpreted cautiously given product heterogeneity, pragmatic trial designs, and uncertainty about total blood-product exposure. WB may be operationally attractive in selected prehospital or resource-constrained settings, but mortality superiority has not been established.\n\n**REGISTRATION**: PROSPERO CRD420261411459.",
+      "journal": "Injury",
+      "authors": [
+        "Ghareeb G",
+        "Alotaibi SM",
+        "Almutairi SM",
+        "Dahlawi AA",
+        "Alabdulla A",
+        "Alsaeed S",
+        "Abdullah M",
+        "Alsaleh MJ",
+        "Alharran AM",
+        "Kashkari M"
+      ],
+      "date": "2026 Nov 23",
+      "doi": "10.1016/j.injury.2026.113910",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Haemorrhage",
+        "Prehospital"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "haemorrhagic shock",
+          "strength": "weak",
+          "topic": "Haemorrhage"
+        },
+        {
+          "keyword": "packed red blood cells",
+          "strength": "weak",
+          "topic": "Haemorrhage"
+        },
+        {
+          "keyword": "cryoprecipitate",
+          "strength": "weak",
+          "topic": "Haemorrhage"
+        },
+        {
+          "keyword": "prehospital",
+          "strength": "weak",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43103043/"
+    },
+    {
+      "pmid": "43103042",
+      "title": "Non-tobacco nicotine dependence and postoperative outcomes in distal radius open reduction and internal fixation.",
+      "abstract": "**PURPOSE**: To evaluate the impact of non-tobacco nicotine dependence (NTND) on postoperative outcomes following open reduction and internal fixation (ORIF) of distal radius fractures, compared with both traditional tobacco users and nicotine-na\u00efve controls.\n\n**METHODS**: The US Collaborative Network database (TriNetX) was queried to identify adult patients who underwent operative fixation of a distal radius fracture between January 1, 2004, and June 1, 2023. Only patients with a minimum of two years of follow-up were included. Patients were stratified into three cohorts: NTND, traditional tobacco use, and nicotine-na\u00efve and then 1:1 propensity-score matched based on demographics and comorbidities. Significance was set at p\u202f<\u202f0.05.\n\n**RESULTS**: NTND patients experienced higher postoperative complication rates compared with matched nicotine-na\u00efve controls at both 90 days and 2 years following ORIF. Compared to nicotine-na\u00efve controls, NTND was associated with increased risk of pneumonia, surgical site infection (SSI), death, wound disruption, opioid dependence, emergency department (ED) utilization, and rehospitalization at 90 days and increased risk of ED utilization, rehospitalization, death, and opioid dependence at 2 years. Compared to tobacco users, NTND patients experienced lower rates of ED utilization and opioid dependence at 90 days and lower rates of ED utilization, rehospitalization, and opioid dependence at 2 years.\n\n**CONCLUSIONS**: This study demonstrates that NTND is independently associated with elevated postoperative and long-term morbidity after distal radius ORIF and highlights the deleterious effects of nicotine use.",
+      "journal": "Injury",
+      "authors": [
+        "Rodgers NJ",
+        "Berk AN",
+        "Eghtedari CF",
+        "Florentino SA",
+        "Good LM",
+        "Rodio LA",
+        "Wetzel RJ",
+        "Ochenjele G",
+        "Napora JK"
+      ],
+      "date": "2026 Nov 24",
+      "doi": "10.1016/j.injury.2026.113913",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43103042/"
+    },
+    {
+      "pmid": "43103041",
+      "title": "Fresh whole blood improves early hemodynamic recovery and attenuates circulating syndecan-1 elevation in a rabbit model of hemorrhagic shock.",
+      "abstract": "**BACKGROUND**: Albumin has reported vascular protective effects in experimental hemorrhagic shock. We investigated whether fresh whole blood (FWB) improves hemodynamic recovery and attenuates circulating syndecan-1 elevation compared with 5% albumin (Alb) in a rabbit model incorporating hypothermia, acidosis, and coagulopathy.\n\n**METHODS**: Male New Zealand White rabbits underwent controlled hemorrhage (26.7\u202fmL/kg; target mean arterial pressure [MAP], 25\u202fmmHg) followed by 60\u202fmin of surface cooling. Twelve recipient animals were randomized to equivalent-volume resuscitation with FWB or Alb (six per group). Hemodynamics, blood gases, coagulation parameters, and plasma syndecan-1 were assessed over 4\u202fh. Repeated measurements were analyzed using linear mixed-effects models with Bonferroni-adjusted comparisons. Bronchoalveolar lavage fluid (BALF) protein and lung histology were assessed in available specimens.\n\n**RESULTS**: Both groups developed comparable hemorrhagic shock with hypothermia, acidosis, and coagulopathy. FWB produced greater MAP recovery, maintained higher hemoglobin concentrations, and shortened activated clotting time at post-resuscitation time points. Plasma syndecan-1 concentrations were lower with FWB at 1, 2, and 3\u202fh (all p\u202f<\u202f0.05), but not significantly different at 4\u202fh. Lactate and base deficit did not differ significantly between groups. Exploratory pulmonary assessments detected no significant between-group differences; BALF protein was available for four animals per group and histopathology for five FWB-treated and three Alb-treated animals.\n\n**CONCLUSIONS**: Compared with Alb, FWB improved selected hemodynamic and coagulation measures and attenuated early circulating syndecan-1 elevation. These findings do not establish direct endothelial glycocalyx protection or improved organ outcomes, and warrant confirmation using structural and functional vascular assessments.",
+      "journal": "Injury",
+      "authors": [
+        "Aoki M",
+        "Hagisawa K",
+        "Kinoshita M",
+        "Tomura S"
+      ],
+      "date": "2026 Nov 26",
+      "doi": "10.1016/j.injury.2026.113940",
+      "tier": "filtered",
+      "topics": [
+        "Haemorrhage"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "haemorrhagic shock",
+          "strength": "strong",
+          "topic": "Haemorrhage"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43103041/"
+    },
     {
       "pmid": "43102618",
       "title": "In-hospital management and disposition outcomes for patients with mild traumatic brain injury and isolated traumatic subarachnoid haemorrhage.",
@@ -3650,8 +4080,8 @@
     },
     {
       "pmid": "43044726",
-      "title": "Early Prehospital Prediction of Neurological Outcome After Out-of-Hospital Cardiac Arrest Derivation and External Validation of the MIRA-29 Score.",
-      "abstract": "**INTRODUCTION**: Out-of-hospital cardiac (OHCA) arrest is a frequent emergency, and few patients will survive with good neurological outcome. Identification of patients with a low likelihood of meaningful recovery represents a major clinical challenge. Numerous scores have been developed to guide decision-making after OHCA, with variable goals and targets, but most of them have been validated on small cohorts, integrates variables not available in the prehospital field, or do have low prediction values. MIRA-29 score aimed to only rely on simple clinical variables, available in the prehospital setting. We hypothetized that such score will provide incremental neurological prognosis value at an early-stage following OHCA.\n\n**METHODS**: MIRA-29 score was derived and internally validated over a five-year period on a prospective cohort of 1099 adult patients, including all OHCA treated by our territory dispatch center. Multivariate analysis identified independent variables within the database, that were used to optimize the prediction model using machine-learning and genetic algorithms. The score was subsequently validated externally on 82 696 patients extracted from the French national cardiac arrest registry (R\u00e9AC).\n\n**RESULTS**: Out from the 1099 patients, 85 patients (7.7%) had a favorable neurological outcome. Multivariate analysis identified five independent variables associated with neurological outcome: age, low-flow duration, number of external electric shock, epinephrine dose, and the OHCA site (street, public facility, home). After model optimization and machine-learning, age was not retained within the final model. External validation depicted a precision of 0.86 and a recall of 0.88 of the model. The F1-Score and accuracy are respectively 0.87 and 0.88, and specificity for a bad neurological prognosis is 0.99.\n\n**CONCLUSION**: MIRA\u201129 strength lies on its ability to reliably identify patients with extremely high probability of poor neurological outcome, while being based on four simple clinical variables. The prospective validation of MIRA-29 in the clinical setting may evaluate its impact on clinical decision making.",
+      "title": "Early prehospital prediction of neurological outcome after out-of-hospital cardiac arrest: Derivation and external validation of the MIRA-29 score.",
+      "abstract": "**INTRODUCTION**: Out-of-hospital cardiac (OHCA) arrest is a frequent emergency, and few patients will survive with good neurological outcome. Identification of patients with a low likelihood of meaningful recovery represents a major clinical challenge. Numerous scores have been developed to guide decision-making after OHCA, with variable goals and targets, but most of them have been validated on small cohorts, integrates variables not available in the prehospital field, or do have low prediction values. MIRA-29 score aimed to only rely on simple clinical variables, available in the prehospital setting. We hypothetized that such score will provide incremental neurological prognosis value at an early-stage following OHCA.\n\n**METHODS**: MIRA-29 score was derived and internally validated over a five-year period on a prospective cohort of 1099 adult patients, including all OHCA treated by our territory dispatch center. Multivariate analysis identified independent variables within the database, that were used to optimize the prediction model using machine-learning and genetic algorithms. The score was subsequently validated externally on 82,696 patients extracted from the French national cardiac arrest registry (R\u00e9AC).\n\n**RESULTS**: Out from the 1099 patients, 85 patients (7.7%) had a favorable neurological outcome. Multivariate analysis identified five independent variables associated with neurological outcome: age, low-flow duration, number of external electric shock, epinephrine dose, and the OHCA site (street, public facility, home). After model optimization and machine-learning, age was not retained within the final model. External validation depicted a precision of 0.86 and a recall of 0.88 of the model. The F1-Score and accuracy are respectively 0.87 and 0.88, and specificity for a bad neurological prognosis is 0.99.\n\n**CONCLUSION**: MIRA\u201129 strength lies on its ability to reliably identify patients with extremely high probability of poor neurological outcome, while being based on four simple clinical variables. The prospective validation of MIRA-29 in the clinical setting may evaluate its impact on clinical decision making.",
       "journal": "Resuscitation",
       "authors": [
         "Querellou GE",
@@ -8437,116 +8867,6 @@
       "keyword_matches": [],
       "has_strong_match": false,
       "link": "https://pubmed.ncbi.nlm.nih.gov/42967397/"
-    },
-    {
-      "pmid": "42966241",
-      "title": "Province-wide assessment of emergency care capacity and skills in a rural provincial health system: A facility-based cross-sectional assessment in Battambang, Cambodia.",
-      "abstract": "**BACKGROUND**: Emergency care capacity remains critically limited in low- and middle-income countries (LMICs), particularly in rural areas where specialists and infrastructure are scarce. In Cambodia, stroke and ischemic heart disease are leading causes of mortality, and trauma burdens are increasing alongside rapid infrastructure development. Evidence on emergency equipment availability and frontline provider skills at the facility level in rural provinces remains limited.\n\n**METHODS**: A facility-based cross-sectional assessment was conducted across all seven public referral hospitals in Battambang Province, Cambodia, in January 2023. Emergency equipment availability was evaluated through structured interviews and direct visual confirmation against the World Health Organization (WHO) Guidelines for Essential Trauma Care. Clinical skill examinations were administered to physicians (two scenario-based cases: acute stroke with airway compromise; traumatic injury with tension pneumothorax and intra-abdominal bleeding) and nurses (a Basic Life Support [BLS] scenario assessed in pairs). Hospitals were stratified by Complementary Package of Activities (CPA) level: CPA1 (basic care only), CPA2 (including surgery and intensive care), and CPA3 (highest provincial level).\n\n**RESULTS**: At Complementary Package of Activities (CPA)1 (basic care only) hospitals, intubation equipment and 12-lead electrocardiogram were each available in only 25% of facilities. None had a crash cart, blood transfusion capacity, basic metabolic panel, or coagulation testing. In the stroke scenario, airway patency was confirmed by 28.6% of physicians at CPA1 hospitals, compared with 70.0% at CPA2 hospitals (including surgery and intensive care), 57.1% at the CPA3 hospital (highest provincial level), and 75.0% at the Provincial Health Department. In the trauma scenario, no physician at CPA1 hospitals correctly performed spinal immobilization with the spine kept straight or thoracentesis at the correct anatomical location. Among 38 nurse pairs, 97.4% initiated chest compressions promptly, but only 21.1% demonstrated correct compression technique, and 13.2% provided effective bag-valve-mask ventilation. Deficiencies in equipment and clinical skills were most pronounced at CPA1 hospitals.\n\n**CONCLUSIONS**: Emergency care capacity in Battambang Province was substantially limited, with the greatest deficiencies at CPA1 hospitals. Recurrent low-cost training and targeted strengthening of basic emergency care should be prioritized at lower-level facilities.",
-      "journal": "Injury",
-      "authors": [
-        "Takaiso H",
-        "Nomura K",
-        "Watanabe T",
-        "Nitta Y",
-        "Heak A",
-        "Im S",
-        "Okubo Y",
-        "Miyachi T"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113794",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Haemorrhage",
-        "Spine",
-        "Thoracic"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "traumatic",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "pneumothorax",
-          "strength": "weak",
-          "topic": "Thoracic"
-        },
-        {
-          "keyword": "blood transfusion",
-          "strength": "weak",
-          "topic": "Haemorrhage"
-        },
-        {
-          "keyword": "spinal immobilisation",
-          "strength": "weak",
-          "topic": "Spine"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42966241/"
-    },
-    {
-      "pmid": "42966240",
-      "title": "A scoping review evaluating artificial intelligence applications across various injury prevention domains.",
-      "abstract": "**INTRODUCTION**: Artificial intelligence (AI) has become increasingly utilized for injury prevention across diverse clinical and community settings including machine learning (ML). This scoping review aimed to synthesize the current literature on the applications and predictive performance of AI across multiple injury prevention domains.\n\n**METHODS**: This scoping review searched five major databases, including PubMed, Embase, ScienceDirect, ProQuest, and the Cochrane Library, to identify studies evaluating AI applications for injury prevention published through May 2026. Eligible studies included original U.S.-based, English-language research across self-harm and suicide, abuse and violence, fall prevention, and sports injury prediction. Studies were excluded if they lacked measurable prevention outcomes or sufficient methodological detail, or focused on injury treatment rather than prevention, to ensure relevant and interpretable evidence for synthesis.\n\n**RESULTS**: Nineteen studies met the inclusion criteria. ML models generally outperformed or matched traditional screening methods for self-harm and suicide prediction (AUC 0.81-0.82), while multimodal approaches achieved the highest predictive accuracy (AUC 0.90). In abuse and violence prevention, AI predicted intimate partner violence with an AUC of 0.88 and identified cases before formal disclosure. AI also improved fall risk assessment by accurately categorizing patient risk levels, predicting future falls, and mitigating fall injuries through wearable airbag technology. ML models predicted future sports-related injuries (AUC 0.76-0.84), while identifying modifiable risk factors including workload, strength deficits, prior injury burden, and concussion history.\n\n**CONCLUSION**: ML-based prediction showed promise for risk stratification in self-harm, suicide, intimate partner violence, and recurrent victimization. Additionally, AI predicted fall risk and identified athletes at risk for future sports-related injuries while detecting modifiable risk factors, including workload, prior injury burden, and strength deficits. Although these findings suggest that AI and ML may have potential applications in supporting earlier risk identification, informing targeted prevention strategies, and facilitating more personalized approaches to injury prevention, the limited available evidence warrants careful interpretation.",
-      "journal": "Injury",
-      "authors": [
-        "Othman Y",
-        "Kasabwala D",
-        "Jayagopi K",
-        "Lemoine J",
-        "Park D",
-        "Hamza D",
-        "Elkbuli A"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113816",
-      "tier": "filtered",
-      "topics": [
-        "Systems/QI",
-        "TBI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "concussion",
-          "strength": "weak",
-          "topic": "TBI"
-        },
-        {
-          "keyword": "injury prevention",
-          "strength": "strong",
-          "topic": "Systems/QI"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42966240/"
-    },
-    {
-      "pmid": "42966239",
-      "title": "Enhanced wound healing potential of a carboxymethyl cellulose/gelatin-based hydrogel containing decellularized amniotic membrane and Matricaria chamomilla extract: A multifunctional composite dressing.",
-      "abstract": "**BACKGROUND**: Chronic wound healing remains a complex biological process influenced by excessive inflammation, oxidative stress, microbial invasion, and insufficient tissue regeneration. Therefore, the design of multifunctional biomaterials that integrate structural support with biological regulation has emerged as a promising strategy in advanced wound care. This study sought to develop a composite hydrogel incorporating decellularized amniotic membrane (dAM)-derived extracellular matrix components alongside Matricaria chamomilla extract, with the goal of achieving enhanced regenerative and therapeutic outcomes.\n\n**METHODS**: A CMC/GEL-Chamomilla-dAM hydrogel was prepared using decellularized dAM and subsequently evaluated in terms of its physicochemical and biological characteristics. The effectiveness of the decellularization process and preservation of ECM components were first examined, followed by characterization of hydrogel morphology, rheological properties, swelling and degradation behavior, and pH stability. Its biological performance was further assessed through hemocompatibility, cytocompatibility, antioxidant, anti-inflammatory, and antibacterial assays, as well as a full-thickness wound model.\n\n**RESULTS**: Incorporation of dAM and chamomile extract resulted in a stable hydrogel with favorable physicochemical and biological characteristics. The decellularization procedure removed 97.9% of the DNA. The resulting composite hydrogel exhibited an average pore size of 78.3\u202f\u00b1\u202f9.8\u202f\u00b5m, and all hydrogel formulations showed hemolysis rates below the 5% threshold accepted for blood-contacting biomaterials, with values ranging from 3.8% to 4.5%. The composite hydrogel also supported enhanced fibroblast viability (109.6\u202f\u00b1\u202f11.3%) and demonstrated antioxidant, anti-inflammatory, and antibacterial activities against wound-associated pathogens. In vivo, treatment with CMC/GEL-Chamomilla-dAM accelerated wound closure (85.7\u202f\u00b1\u202f6.3% at day 14) and supported tissue regeneration, outperforming both the dAM-containing hydrogel (78.9\u202f\u00b1\u202f9.9%) and the commercial DuoDERM dressing (58.9\u202f\u00b1\u202f4.5%), as evidenced by improved re-epithelialization, collagen deposition, angiogenesis, and early signs of tissue remodeling.\n\n**CONCLUSION**: The CMC/GEL-Chamomilla-dAM hydrogel combines a dAM-containing extracellular matrix scaffold with chamomile-derived bioactive compounds, creating a favorable microenvironment for tissue repair. The addition of chamomile extract to the dAM-containing scaffold was associated with improved wound closure and tissue regeneration. While the present study design does not permit a definitive assessment of synergy between dAM and chamomile, these findings support the potential of this formulation as a multifunctional biomaterial platform for advanced wound healing applications.",
-      "journal": "Injury",
-      "authors": [
-        "Zamani S",
-        "Ghorbani M",
-        "Molzemi S",
-        "Farahani MK",
-        "Raei M"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113831",
-      "tier": "filtered",
-      "topics": [],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42966239/"
     }
   ]
 }
