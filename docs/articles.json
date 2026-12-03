@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T15:51:56.707672Z",
-  "total_articles": 212,
+  "generated": "2026-12-03T20:21:35.201613Z",
+  "total_articles": 208,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -379,6 +379,24 @@
   },
   "articles": [
     {
+      "pmid": "43126048",
+      "title": "A simulation study for the secondary fracture on patients fractured vertebral column using CT-FEM.",
+      "abstract": "**INTRODUCTION**: Secondary vertebral fractures are an important concern after an initial vertebral compression fracture. This study investigated the mechanical characteristics associated with secondary fracture occurrence using patient-specific computed tomography-based finite element modeling (CT-FEM).\n\n**METHODS**: Three patient-specific seven-vertebra CT-FEM models, each centered on a previously fractured vertebra, were reconstructed from CT images of three patients (mean age, 84 years). Whole-spine compression simulations were performed under uniformly distributed loading of up to 2000\u202fN to evaluate secondary fracture occurrence. In addition, four vertebrae from each case were subjected to isolated compression simulations to determine their compressive strength and stiffness. The displacement at peak constraint reaction force (CRF) was compared with the displacement at fracture initiation.\n\n**RESULTS**: Secondary fracture initiation occurred at 1100, 1020, and 1200\u202fN in Cases 1-3, respectively. In the isolated vertebral analyses, simulated fracture loads and stiffness values were within previously reported experimental ranges. The compressive strengths of weakest vertebra in the isolated vertebral analyses were 1816\u202fN, 1908\u202fN, 1742\u202fN in Cases 1-3, respectively. Vertebrae that fractured in the whole-spine analyses were generally among the mechanically weaker vertebrae, while differences between isolated and whole-spine fracture behavior indicated an additional contribution from spine geometry and bending.\n\n**CONCLUSIONS**: Patient-specific vertebral compressive strength was associated with the location of secondary fracture in these CT-FEM models, but vertebral strength alone did not fully determine fracture occurrence. Whole-spine geometry, boundary conditions, and bending should also be considered when evaluating secondary vertebral fracture mechanics.",
+      "journal": "Injury",
+      "authors": [
+        "Wang T",
+        "Todo M",
+        "Morimoto T"
+      ],
+      "date": "2026 Nov 26",
+      "doi": "10.1016/j.injury.2026.113900",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43126048/"
+    },
+    {
       "pmid": "43120611",
       "title": "Artificial intelligence-assisted point-of-care ultrasound training in novice learners: a systematic review and quality appraisal of controlled trials.",
       "abstract": "**PURPOSE**: Point-of-care ultrasound (POCUS) is an essential skill for modern medical practice. Its operator-dependent nature presents two structurally distinct training challenges: the high burden of supervised hands-on practice required to achieve competency, and a critical shortage of credentialed POCUS instructors. Artificial intelligence (AI) has emerged as a potential solution to both barriers, but its impact on the novice learning curve has not been systematically evaluated.\n\n**METHODS**: A systematic search of PubMed, Embase, and the Cochrane Central Register of Controlled Trials (CENTRAL), supplemented by ClinicalTrials.gov and the WHO International Clinical Trials Registry Platform (ICTRP), was conducted for studies published between 1 January 2020 and 20 May 2026. The review was prospectively registered in PROSPERO (CRD42025267700) prior to data extraction. Risk of bias was assessed using RoB 2 and ROBINS-I; certainty of evidence was graded using the GRADE framework.\n\n**RESULTS**: From 6,871 identified records, 28 full-text articles were assessed for eligibility and six studies (4 randomised controlled trials (RCTs), 2 non-randomised studies; N\u2009=\u2009293 participants) met inclusion criteria. In the single low-risk-of-bias trial, a non-inferiority RCT restricted to focused cardiac ultrasound, AI-assisted training met the pre-specified 5-point RACE margin (AI 13.39 [SD 2.79] vs. Traditional 15.77 [SD 1.89]; mean difference [Traditional\u2009-\u2009AI] 2.38 points; upper limit of the one-sided 95% CI 3.60; p\u2009<\u20090.001), with the traditional group numerically higher at every time point. A second RCT, in which AI was withdrawn before assessment, reported faster apical 4-chamber acquisition (57\u00a0s vs. 85\u00a0s; p\u2009=\u20090.01) and higher image quality (modified RACE 4.5 vs. 2; p\u2009<\u20090.01). Benefit concentrated in the technically demanding apical views. In the non-inferiority trial, significantly fewer AI-trained participants produced images adequate to permit interpretation of left and right ventricular function, pericardial effusion and volume status (50.0% vs. 81.8%, p\u2009=\u20090.026) despite non-inferior acquisition scores. One trial assessed interpretation, using idealised images rather than participants' own scans; none assessed clinical decision-making. A high-risk-of-bias RCT (Aronovitz 2024) reported AI superiority, but this finding is substantially confounded by 40% post-allocation exclusions and is presented as exploratory only. Skill retention at three months was comparable between groups. No study reported cost-effectiveness data, and no study adequately assessed clinical decision-making competency. GRADE certainty was low for overall skill acquisition and very low for diagnostic consistency.\n\n**CONCLUSIONS**: AI-assisted training matches or improves upon conventional instruction for cardiac image acquisition by novices, with benefit concentrated in technically demanding views. The evidence is confined to cardiac applications assessed on healthy or standardised subjects. Learners' interpretation of their own images, clinical decision-making and cost-effectiveness remain unevidenced, and trials differ in whether AI remained available at assessment, and therefore estimate different constructs. Until higher-certainty evidence is available, AI-assisted training should be regarded as a complement to, rather than a replacement for, expert-supervised instruction within competency-based POCUS curricula.\n\n**PROSPERO**: CRD42025267700 (registered prior to data extraction; no protocol amendments, confirmed by comparison of the final manuscript with the PROSPERO registration record).",
@@ -451,7 +469,7 @@
         "Harthi N"
       ],
       "date": "2026 Sep 11",
-      "doi": "10.3389/femer.2025.1636285",
+      "doi": "10.1186/s12873-025-01274-0",
       "tier": "filtered",
       "topics": [
         "General Trauma",
@@ -7205,7 +7223,7 @@
         "Den Hartog D",
         "Gommers D"
       ],
-      "date": "2026 Nov 07",
+      "date": "2026 Dec 03",
       "doi": "10.1056/NEJMoa2602919",
       "tier": "filtered",
       "topics": [
@@ -8253,185 +8271,6 @@
       ],
       "has_strong_match": false,
       "link": "https://pubmed.ncbi.nlm.nih.gov/42983565/"
-    },
-    {
-      "pmid": "42982638",
-      "title": "Influencing factors of the long-term predictive accuracy of the ocular trauma score.",
-      "abstract": "**PURPOSE**: To evaluate the performance of the Ocular Trauma Score (OTS) in predicting long-term visual outcomes after mechanical ocular trauma and to identify the key factors influencing its accuracy.\n\n**METHODS**: This retrospective study enrolled 106 patients with mechanical ocular trauma, with a median follow-up of 14 months. Retrieved variables included demographic characteristics and clinical data after the injury. The distribution of final best-corrected visual acuity (BCVA) was compared between the actual outcomes and the OTS-predicted outcomes. A weighted average predicted BCVA was calculated based on the BCVA probability distribution for each OTS category to classify patients into Better (actual BCVA better than OTS predicted) and Non-Better groups. Factors associated with OTS prediction discrepancies were identified using univariate analyses. Multivariable Firth logistic regression with bootstrap internal validation was performed to identify factors independently associated with better-than-predicted outcomes.\n\n**RESULTS**: The OTS demonstrated a clear severity-dependent predictive pattern. Predictive accuracy was highest for mild injuries (OTS category 5) but showed a systematic pessimistic bias in severe injuries (OTS category 1), overestimating poor outcomes (NLP) and underestimating recovery potential (BCVA grades 3-5). For intermediate injuries (OTS categories 2-3), the likelihood of achieving moderate vision (20/200-20/50) was underestimated. Multiple surgeries were associated with better-than-predicted outcomes in the univariate analysis (p\u202f=\u202f0.021). In the multivariable analysis, endophthalmitis (odds ratio [OR] = 2.95, 95% confidence interval [CI]: 1.08-8.29, p\u202f=\u202f0.034) and penetrating injury (OR = 3.71, 95% CI: 1.17-12.94, p\u202f=\u202f0.026) were independently associated with better-than-predicted outcomes, whereas initial BCVA grade 2, despite a significant univariate association, did not retain statistical significance after adjustment (OR = 2.01, 95% CI: 0.79-5.10, p\u202f=\u202f0.144).\n\n**CONCLUSION**: The OTS remains a useful prognostic tool but demonstrates limited accuracy in severe mechanical ocular trauma. Endophthalmitis and penetrating injury were identified as independent modifiers, while initial BCVA grade 2 and multiple surgeries were associated with better-than-predicted outcomes in the univariate analysis. Contextualising its predictions with contemporary surgical factors and clinical modifiers may improve the individualised application of the OTS.",
-      "journal": "Injury",
-      "authors": [
-        "Li W",
-        "Fan N",
-        "Mei Z",
-        "Liu R",
-        "Peng Q"
-      ],
-      "date": "2026 Nov 04",
-      "doi": "10.1016/j.injury.2026.113881",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Penetrating"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "penetrating injury",
-          "strength": "weak",
-          "topic": "Penetrating"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42982638/"
-    },
-    {
-      "pmid": "42982428",
-      "title": "Focus Where It Matters: Design and Implementation of a Physiology-Based Care Pathway for Traumatic Shock.",
-      "abstract": "**OBJECTIVE**: Traumatic shock lacks a consensus definition, and in blunt-predominant systems its causes are heterogeneous. Simple physiological parameters remain the most universally available basis for early recognition. We describe the design and staged implementation of a physiology-based care pathway for traumatic shock and evaluate its implementation through staff experience.\n\n**METHODS**: Single-centre quality-improvement and implementation project at an Australian Level 1 trauma centre, reported per SQUIRE 2.0. The pathway comprised physiology-based activation (systolic blood pressure\u2009\u2264\u200990\u2009mmHg, shock index\u2009>\u20091, prehospital blood or senior clinician concern), structured pre-arrival preparation, trauma bay and equipment standardisation, task-based team roles, prioritised life-saving interventions and senior-led disposition, supported by simulation and embedded quality improvement. Components were implemented between June and November 2022. Evaluation comprised pre-intervention (2021) and post-implementation (2025) staff surveys, summarised as top-box favourability, with cross-sectional characterisation of the shocked cohort. Clinical effectiveness was not assessed.\n\n**RESULTS**: Of 3667 major trauma patients, 324 (8.8%) met shocked trauma criteria; these patients were younger, more severely injured and had markedly higher mortality (emergency department death 6.8% vs. 0.4%). Favourable ratings of trauma bay equipment and environment rose from approximately one-quarter to 87.0%. Post-implementation, staff reported high favourability for timely life-saving interventions (88.9%), pathway embedding (85.2%) and role confidence (86.5%). Leadership clarity, communication and reliable debriefing did not improve and were identified as ongoing targets.\n\n**CONCLUSIONS**: A physiology-based traumatic shock pathway was feasibly implemented and embedded, with high staff-reported readiness and clear targets for refinement. Effectiveness remains to be established.",
-      "journal": "Emerg Med Australas",
-      "authors": [
-        "Noonan M",
-        "Mathew J",
-        "Hendel S",
-        "Underhill A",
-        "Miller JP",
-        "Cass A",
-        "Thomson H",
-        "Bannon-Murphy H",
-        "Fitzgerald M"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1111/1742-6723.13306",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Haemorrhage",
-        "Prehospital",
-        "Systems/QI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "traumatic",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "major trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "trauma centre",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        },
-        {
-          "keyword": "prehospital blood",
-          "strength": "weak",
-          "topic": "Haemorrhage"
-        },
-        {
-          "keyword": "prehospital",
-          "strength": "weak",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42982428/"
-    },
-    {
-      "pmid": "42981910",
-      "title": "Lumbopelvic fixation for high-energy sacral fractures and spinopelvic dissociation: A systematic review and meta-analysis of complications, unplanned revision and implant removal.",
-      "abstract": "**INTRODUCTION**: Secondary procedures after lumbopelvic fixation (LPF) include planned implant removal, removal for symptoms and revision for complications. Their differing indications, together with limited comparative evidence, complicate counselling and surgical planning.\n\n**METHODS**: PubMed, Embase, Scopus and Cochrane CENTRAL were searched to May 2026 (PROSPERO CRD420251036375) for comparative and single-arm studies (\u226510 LPF patients). High-energy injuries and fragility fractures were considered separately. Random-effects models summarised complications, unplanned revision, implant removal and within-study comparisons of surgical approaches and fixation strategies.\n\n**RESULTS**: Twenty-five studies were included (22 high-energy, 3 fragility). Across 19 high-energy LPF cohorts (564 patients), pooled surgical-site infection was 9.3% (95% CI 6.1-14.1), implant loosening or failure was 5.3%, nonunion occurred in 4 of 389 patients (1.0%) and loss of reduction in 2 of 355. Pooled unplanned revision was 11.9% (95% CI 8.7-16.0; prediction interval 5.3-24.3), most often for infection or wound complications. Implant removal was 79.0% in routine-removal series and 17.3% in selective-removal series. Four studies compared minimally invasive and open LPF. Pooling three studies showed less blood loss with minimally invasive LPF (mean difference -271\u202fmL, 95% CI -367 to -175) and shorter operative time (-51\u202fmin, -97 to -5); the operative-time association did not persist with Hartung-Knapp adjustment. Infection (OR 0.41, 95% CI 0.09-1.83) and revision (OR 0.35, 95% CI 0.09-1.43) estimates were inconclusive. Four cohorts comparing LPF with posterior pelvic-ring fixation alone reported higher odds of revision after LPF (OR 3.96, 95% CI 1.63-9.60), with substantial potential for confounding by indication. Certainty was very low.\n\n**CONCLUSIONS**: Nonunion and loss of reduction were infrequent after LPF, while unplanned revision most often involved infection or wound complications. Implant removal varied with institutional policy and warrants separate counselling. Minimally invasive LPF was associated with less blood loss, but comparative evidence remains insufficient to establish lower complication rates, equivalent mechanical outcomes or superiority of either fixation strategy.",
-      "journal": "Injury",
-      "authors": [
-        "Patel HA",
-        "Patel S",
-        "Suresh RI",
-        "Yang E",
-        "Lindley AK",
-        "Kidd G",
-        "Schneider MB",
-        "Zareef U",
-        "Padovano A",
-        "Bivona LJ",
-        "Cavanaugh DL",
-        "Koh EY",
-        "Hashmi SZ",
-        "France JC",
-        "O'Toole RV",
-        "Ludwig SC",
-        "Jauregui JJ"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113807",
-      "tier": "filtered",
-      "topics": [],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42981910/"
-    },
-    {
-      "pmid": "42981909",
-      "title": "Impact of sarcopenic obesity phenotype on long-term survival in geriatric trauma: A nationwide cohort study using weight-adjusted waist index.",
-      "abstract": "**BACKGROUND**: As the global population ages, identifying effective prognostic markers for elderly trauma patients has become crucial. While Body Mass Index (BMI) is commonly used, its utility is limited by the \"obesity paradox,\" failing to differentiate between muscle and fat. This study aimed to evaluate the Weight-Adjusted Waist Index (WWI), a surrogate marker for sarcopenic obesity, as a predictor of 20-year mortality following heavy trauma in the elderly.\n\n**METHODS**: We analyzed a nationwide cohort of 18,366 elderly patients (age\u226765) from the National Health Insurance Service-National Sample Cohort (NHIS-NSC) who experienced heavy trauma (hospitalization, surgery, or ICU admission) between 2002 and 2022. Patients were categorized into WWI tertiles. Multivariable Cox proportional hazards models were used to estimate hazard ratios (HRs) for 20-year mortality, adjusting for demographics, lifestyle factors, comorbidities, and laboratory findings.\n\n**RESULTS**: During the 20-year follow-up, the highest WWI tertile (T3) was associated with significantly higher mortality compared to the lowest tertile (T1). In the fully adjusted model, the HR for 20-year mortality in the T3 group was 1.72 (95% CI 1.55-1.91). Notably, the risk was more pronounced in obese patients (BMI\u226725\u202fkg/m2, HR 2.15) and those with low physical activity. Furthermore, high WWI was associated with a higher prevalence of hip and femur fractures (26.0% vs. 15.0%) and prolonged ICU stays.\n\n**CONCLUSIONS**: WWI is a superior and independent predictor of long-term mortality compared to BMI in elderly trauma patients. By effectively identifying the high-risk sarcopenic obesity phenotype, WWI provides a practical and powerful tool for risk stratification in geriatric trauma management.",
-      "journal": "Injury",
-      "authors": [
-        "Kim HG",
-        "Ju UC",
-        "Kim JY",
-        "Jung E"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113848",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42981909/"
-    },
-    {
-      "pmid": "42981758",
-      "title": "Tachycardia and rhabdomyolysis after use of melanotan and an uncommon synthetic cannabinoid receptor agonist.",
-      "abstract": "Various medicinal and non-medicinal substances are available on the internet for a variety of intended effects such as recreational use, performance enhancement, and modification of body appearance. Melanotans are synthetic agonists of melanocyte stimulating hormone (a-MSH) used to promote tanning. We describe a young adult male presenting to the ED with tachycardia and tremors reportedly following melanotan injection. Clinical suspicion and laboratory confirmation led to detection of an undisclosed synthetic cannabinoid receptor agonist (SCRA) seldom reported in the US. We discuss the likely contributions of both substances to the findings in this case.",
-      "journal": "Am J Emerg Med",
-      "authors": [
-        "Mullins ME",
-        "Pentecost G",
-        "Li JL"
-      ],
-      "date": "2026 Oct 25",
-      "doi": "10.1016/j.ajem.2026.10.034",
-      "tier": "filtered",
-      "topics": [
-        "Orthopaedic"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "rhabdomyolysis",
-          "strength": "strong",
-          "topic": "Orthopaedic"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42981758/"
     }
   ]
 }
