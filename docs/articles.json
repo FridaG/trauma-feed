@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T20:21:35.201613Z",
-  "total_articles": 208,
+  "generated": "2026-12-05T02:09:47.107098Z",
+  "total_articles": 190,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -378,6 +378,204 @@
     "Cochrane Database Syst Rev": "filtered"
   },
   "articles": [
+    {
+      "pmid": "43132669",
+      "title": "External validation of the Burn Mortality Prediction, Abbreviated Burn Severity Index, Baux and revised Baux scores in adults with major burns.",
+      "abstract": "Burn mortality equations are developed in broad burn populations and then applied to severe burns, yet validation studies report discrimination far more often than calibration. Discrimination establishes only that a score ranks patients correctly within the population at hand; it is the predicted probability that is used for audit, benchmarking and discussion of prognosis. We externally validated the Burn Mortality Prediction (BUMP) and revised Baux equations as probability models, with Baux and the Abbreviated Burn Severity Index (ABSI) as ranking scores, in 172 consecutive adults with acute thermal burns of at least 20% total body surface area admitted to a tertiary burn centre in Bulgaria between 24 January 2019 and 18 July 2026. Published coefficients were applied without refitting. The cohort differed substantially from the BUMP development registry: median total body surface area was 27.5% against 7%, and in-hospital mortality was 37.2% (64 deaths) against 8.8%. Both equations nonetheless tracked observed risk. Mean predicted mortality was 32.7% for revised Baux and 32.3% for BUMP, observed-to-expected ratios were 1.14 (95% confidence interval, 0.88-1.45) and 1.15 (0.89-1.47), calibration slopes were 1.05 (0.73-1.38) and 1.03 (0.71-1.36), and Brier scores were 0.142 and 0.150. Areas under the receiver operating characteristic curve were 0.878 for ABSI, 0.870 for revised Baux, 0.859 for BUMP and 0.827 for Baux. The prespecified comparison of the six-input BUMP score with the three-variable revised Baux score gave a difference of -0.011 (-0.041 to 0.019), excluding any BUMP advantage larger than 0.019. In this single-centre cohort of major burns, both equations showed acceptable calibration and the more complex model gave no clear advantage, but these results need confirmation in larger, multicentre data.",
+      "journal": "Injury",
+      "authors": [
+        "Tachev R",
+        "Todorova H"
+      ],
+      "date": "2026 Nov 27",
+      "doi": "10.1016/j.injury.2026.113942",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43132669/"
+    },
+    {
+      "pmid": "43132668",
+      "title": "Traumatic brain injury patterns after e-bike and e-scooter injuries: The role of helmet use and collision mechanism.",
+      "abstract": "**INTRODUCTION**: Electric micromobility injuries are increasing nationally, but differences in traumatic brain injury (TBI) risk and neurosurgical intervention between riders, and the roles of helmet use and collision mechanism, are unclear. We examined differences in TBI risk and neurosurgical intervention between e-bike and e-scooter injuries by helmet use and collision mechanism.\n\n**METHODS**: This retrospective study used the National Trauma Data Bank (NTDB, 2022-2024). Adult (\u226518\u202fyrs) e-bike and e-scooter injuries were identified using ICD-10 external cause codes. Multivariable logistic regression estimated odds of any TBI, stratified by collision mechanism, and odds of neurosurgical intervention.\n\n**RESULTS**: 20,999 patients were included; 11,332 (54%) e-bike and 9667 (46%) e-scooter riders. E-bike riders were older (median 46 vs. 36 years), more frequently male (83% vs. 74%), more often injured in collision events (58% vs. 43%), and more likely to be helmeted (32% vs. 13%; all p\u202f<\u202f0.001). Despite greater overall injury severity among e-bike riders (median ISS 9 vs. 6, p\u202f<\u202f0.001), e-scooter injuries were associated with slightly more TBIs (34% vs. 31%, p\u202f<\u202f0.001). E-scooter riders more frequently sustained skull and facial fractures (30% vs. 24%, p\u202f<\u202f0.001) and epidural hematomas (3% vs. 2%, p\u202f<\u202f0.001). TBI risk did not differ by device type in collision events (aOR 1.00, 95% CI 0.91-1.09, p\u202f=\u202f0.94); however, in non-collision events, e-scooter riders had significantly higher odds of TBI than e-bike riders (1.20, 1.09-1.31, p\u202f<\u202f0.001). Helmet use was independently protective in both collision (0.57, 0.51-0.63) and non-collision events (0.62, 0.55-0.70; both p\u202f<\u202f0.001). E-scooter riders had significantly higher odds of neurosurgical intervention after adjustment (1.66, 1.26-2.18, p\u202f<\u202f0.001), despite lower overall injury severity.\n\n**CONCLUSIONS**: E-scooter riders had higher TBI risk in non-collision events and higher odds of neurosurgical intervention despite lower overall injury severity. Helmet use was strongly protective against TBI in both collision and non-collision events and remained critically underutilized, supporting targeted helmet legislation and prevention strategies for micromobility users.",
+      "journal": "Injury",
+      "authors": [
+        "Glass CM",
+        "Palacio CH",
+        "Jarvis S",
+        "Williams B",
+        "Banton K",
+        "Madayag R",
+        "Sudbeck C",
+        "Bar-Or D"
+      ],
+      "date": "2026 Nov 27",
+      "doi": "10.1016/j.injury.2026.113936",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Systems/QI",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "injury severity",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        },
+        {
+          "keyword": "traumatic brain injury",
+          "strength": "strong",
+          "topic": "TBI"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43132668/"
+    },
+    {
+      "pmid": "43131869",
+      "title": "Should we nail or plate displaced midshaft humeral fractures that fail nonoperative care?",
+      "abstract": "",
+      "journal": "Injury",
+      "authors": [
+        "Rutherford M",
+        "Tarrant S",
+        "Buckley R"
+      ],
+      "date": "2026 Nov 26",
+      "doi": "10.1016/j.injury.2026.113935",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43131869/"
+    },
+    {
+      "pmid": "43131868",
+      "title": "Preperitoneal pelvic packing versus angioembolization for haemodynamically unstable pelvic fractures: a systematic review and meta-analysis.",
+      "abstract": "**BACKGROUND**: Preperitoneal pelvic packing (PPP) and angioembolization (AE) are the two principal haemorrhage-control strategies for haemodynamically unstable pelvic fractures, but their relative priority remains contested. Previous meta-analyses pooled raw counts without distinguishing how intervention groups were defined. We aimed to incorporate the latest prospective evidence, compare mortality, and explore sources of heterogeneity.\n\n**METHODS**: PubMed, Embase, Cochrane CENTRAL and Web of Science were searched from inception to 2 August 2026 for studies directly comparing PPP with AE. The primary outcome was in-hospital or 28-day all-cause mortality; the secondary outcome was haemorrhage-related mortality. Risk ratios (RR) were pooled with random-effects models (restricted maximum likelihood for \u03c4\u00b2, Hartung-Knapp adjustment). Subgroup analyses examined the intervention-assignment rule (first vs single intervention) and study design; sensitivity analyses included leave-one-out, alternative estimators and substitution of overlapping registry cohorts. Risk of bias was assessed with ROBINS-I and certainty with GRADE. The protocol was registered prospectively (CRD420261537873).\n\n**RESULTS**: Eight studies with 1108 patients (AE 703, PPP 405) were included. All-cause mortality did not differ (RR 0.88, 95% CI 0.52-1.49, P\u202f=\u202f0.60; 95% prediction interval 0.25-3.10; I\u00b2 = 69.0%). Omitting Harfouche 2026 reduced RR to 0.98 (95% CI 0.63-1.53) and I\u00b2 to 25.4%. Studies assigning by first intervention favoured PPP (RR 1.29, 95% CI 0.68-2.46), whereas those excluding combined-intervention patients favoured AE (RR 0.57, 95% CI 0.21-1.53; P for subgroup difference = 0.020). Haemorrhage-related mortality was consistent (I\u00b2 = 0%) but imprecise (RR 1.46, 95% CI 0.82-2.61; six studies, n\u202f=\u202f284). All nine studies assessed, including one used only in sensitivity analysis, were at serious overall risk of bias, and certainty was very low for both outcomes.\n\n**CONCLUSIONS**: Current observational evidence does not show a difference in all-cause mortality between AE and PPP, but certainty is very low and the pooled effect depends heavily on how intervention groups were defined. Consistent haemorrhage-related mortality suggests that differences in overall mortality more likely reflect patient selection than a large difference in haemostatic efficacy, although this outcome was underpowered. Prospective studies of physiology-based sequential strategies are needed.",
+      "journal": "Injury",
+      "authors": [
+        "Yang X",
+        "Zhang J",
+        "Liu Z",
+        "Cheng P",
+        "Peng L"
+      ],
+      "date": "2026 Nov 26",
+      "doi": "10.1016/j.injury.2026.113925",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43131868/"
+    },
+    {
+      "pmid": "43131867",
+      "title": "Association between sensory recovery and foot function following reconstruction of foot and ankle soft-tissue defects using sensate anterolateral thigh flaps.",
+      "abstract": "This retrospective study investigated the association between sensory recovery and foot function after reconstruction of combined dorsal and plantar foot soft-tissue defects using a sensate anterolateral thigh (ALT) free flap incorporating the fascia lata and lateral femoral cutaneous nerve. Forty-three patients were included, and recipient sensory nerve coaptation was performed in 38. At final follow-up, sensory recovery and foot function were assessed using the British Medical Research Council (BMRC) sensory scale, the American Orthopaedic Foot and Ankle Society (AOFAS) score, and the Lower Extremity Functional Scale (LEFS). All 43 flaps survived, and 32 patients (74.4%) achieved BMRC sensory grade S2 or higher. Median AOFAS and LEFS scores were 79 and 61, respectively. BMRC sensory grade correlated positively with both AOFAS and LEFS scores (rs = 0.439, P\u202f=\u202f0.003; rs = 0.381, P\u202f=\u202f0.012), and these associations persisted after adjustment for confounders. Sensory recovery was positively associated with foot function, suggesting that sensory status may serve as a reference for evaluating functional outcomes, although causality remains to be established.",
+      "journal": "Injury",
+      "authors": [
+        "Bian Y",
+        "Liu Y",
+        "Xia F",
+        "Li J",
+        "Zhou H"
+      ],
+      "date": "2026 Nov 28",
+      "doi": "10.1016/j.injury.2026.113944",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43131867/"
+    },
+    {
+      "pmid": "43131735",
+      "title": "Prediction model for neurological outcome in pediatric out-of-hospital cardiac arrest before ICU admission.",
+      "abstract": "**BACKGROUND**: Neurological outcomes after pediatric out-of-hospital cardiac arrest (OHCA) remain difficult to predict but are clinically important. We aimed to develop a pediatric-specific prediction model for good neurological outcomes using initial post-resuscitation assessment obtained before intensive care unit admission.\n\n**METHODS**: We conducted a retrospective cohort study using data from the Japanese Association for Acute Medicine-OHCA Registry (2014-2022). Pediatric patients aged <18\u202fyears who achieved return of spontaneous circulation (ROSC), excluding traumatic arrest and extracorporeal cardiopulmonary resuscitation, were included. The outcome was good neurological outcomes (Pediatric Cerebral Performance Category \u22642) at 1\u202fmonth. Candidate predictors were selected across multiply imputed datasets, and a final model was developed using multivariable logistic regression. Internal validity was assessed using bootstrap optimism correction, and geographic generalizability was assessed using leave-one-region-out cross-validation. Performance was compared with that of the revised Cardiac Arrest Score for Therapeutic Hypothermia (rCAST).\n\n**RESULTS**: Among 344 patients (55 with good outcomes, 289 with poor outcomes), the model retained four predictors: initial shockable rhythm, prehospital ROSC, Glasgow Coma Scale motor score, and serum pH. Discrimination was excellent (optimism-corrected area under the curve [AUC], 0.944), with strong calibration (calibration slope, 1.036). Performance remained consistent across three geographic regions (AUC, 0.892-0.966). Discrimination was significantly higher than that of rCAST (integrated discrimination improvement, 0.118; p\u202f=\u202f0.0009). Decision curve analysis showed favorable net benefit across relevant thresholds.\n\n**CONCLUSION**: A four-variable model accurately predicted good neurological outcomes in pediatric OHCA, with consistent performance across geographic regions. External validation is warranted before clinical implementation.",
+      "journal": "Am J Emerg Med",
+      "authors": [
+        "Yasuda M",
+        "Kawano R",
+        "Kashiura M",
+        "Kishihara Y",
+        "Yasuda H",
+        "Amagasa S"
+      ],
+      "date": "2026 Nov 27",
+      "doi": "10.1016/j.ajem.2026.11.035",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Prehospital"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "prehospital",
+          "strength": "weak",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43131735/"
+    },
+    {
+      "pmid": "43131734",
+      "title": "Angiography for suspected hepatic pseudoaneurysm in a 9-month-old infant with blunt liver injury: a case report.",
+      "abstract": "A 9-month-old boy presented to the emergency department with suspected nonaccidental blunt abdominal trauma. On arrival, he was critically ill with a blood pressure of 56/29\u202fmmHg, heart rate of 160 beats/min, and a prolonged capillary refill time of >3\u202fs. Focused assessment with sonography for trauma showed free fluid in the Morison's pouch and perisplenic space. After the initial fluid resuscitation, the patient's hemodynamic status stabilized. Contrast-enhanced computed tomography showed American Association for the Surgery of Trauma grade III liver injury with a suspected 8 \u00d7 7 \u00d7 5 mm hepatic pseudoaneurysm. Given the relatively large size of the suspected pseudoaneurysm in the 9-month-old infant and the perceived risk of rupture, angiography was performed 12\u202fh after arrival. However, the lesion was no longer visible and embolization was not performed. The patient was subsequently managed nonoperatively and recovered without major complications. Follow-up imaging revealed healing of the liver injury without recurrent pseudoaneurysm or biloma formation. Although angiography and transcatheter arterial embolization are increasingly used to treat vascular complications in pediatric liver trauma, experience in infants remains limited. This case suggests that angiography may be a feasible diagnostic option even in infants when clinically significant vascular complications are suspected.",
+      "journal": "Am J Emerg Med",
+      "authors": [
+        "Wang TH",
+        "Akiyama S",
+        "Sonoda M",
+        "Sato M",
+        "Hirakawa A"
+      ],
+      "date": "2026 Nov 27",
+      "doi": "10.1016/j.ajem.2026.11.034",
+      "tier": "filtered",
+      "topics": [
+        "Abdominal",
+        "General Trauma",
+        "Imaging"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "blunt abdominal",
+          "strength": "weak",
+          "topic": "Abdominal"
+        },
+        {
+          "keyword": "focused assessment with sonography",
+          "strength": "weak",
+          "topic": "Imaging"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43131734/"
+    },
     {
       "pmid": "43126048",
       "title": "A simulation study for the secondary fracture on patients fractured vertebral column using CT-FEM.",
@@ -3826,8 +4024,8 @@
     },
     {
       "pmid": "43056149",
-      "title": "What's Blood Got to Do with It? Identifying MPDS\u00ae Dispatch Codes Most Commonly Associated with Prehospital Blood Administration.",
-      "abstract": "**OBJECTIVES**: This study aimed to identify Medical Priority Dispatch System (MPDS\u00ae) codes most frequently associated with prehospital blood utilization.\n\n**METHODS**: We examined Delaware's prehospital blood database to determine dispatch codes where low titer group O positive whole blood (LTOWB) was administered. We calculated the number of blood units under each dispatch code within the study period (May 2023- February 2026). Using this data, we identified the MPDS\u00ae codes associated with the highest number of blood units, including the top five codes overall, top medical codes, and as well as blood utilization rates for penetrating versus blunt traumas.\n\n**RESULTS**: The most frequent blood utilization came from the following dispatch codes: 29D02 (traffic collision, high mechanism) 32 patients, 27D04G (penetrating trauma with central wounds) 32 patients, 29D02M (auto versus pedestrian) 28 patients, 29D05 (traffic collision with entrapment) 24 patients, and 29D02L (auto versus bicycle/motorcycle) 20 patients. These five dispatch codes accounted for 29% of all prehospital LTOWB utilized within the 33-month study period. Analyzing blood utilization for non-traumatic dispatch codes revealed: 21D04/21D04M (dangerous hemorrhage, medical) 18 patients, 21D03/21D03M (hemorrhage, not alert, medical) 13 patients, 9E01/M9E01/M9E02 (cardiac or respiratory arrest/death, not breathing) 13 patients, and 21D05/21D05M (hemorrhage, abnormal breathing, medical) 7 patients. These four dispatch codes accounted for 11% (51 patients) of LTOWB utilization. When performing odds ratio analysis to determine odds of blood administration, we found 27D04G, 29D02M, and 29D02L to be statistically significant with 95% confidence intervals of [0.35- 0.87], [2.42- 5.72], [1.47- 3.91], and odds ratios of 0.55, 3.72, and 2.40, respectively. Additionally, our analysis demonstrated that patients with MPDS\u00ae coding for penetrating trauma with a delta level priority (27D) have higher likelihood of prehospital blood administration than delta priority high mechanism traffic incidents (29D). This comparison showed an OR of 10.40 that blood would be given to the penetrating trauma patient with a 95% confidence interval of [7.93- 13.66].\n\n**CONCLUSIONS**: Specific MPDS\u00ae codes are strongly associated with prehospital blood utilization. Identifying these patterns offers a unique opportunity for emergency medical services systems to implement automatic blood dispatch protocols based on dispatch code.",
+      "title": "What's Blood Got to Do with It? Identifying MPDS",
+      "abstract": "**OBJECTIVES**: This study aimed to identify Medical Priority Dispatch System (MPDS\n\n**METHODS**: We examined Delaware's prehospital blood database to determine dispatch codes where low titer group O positive whole blood (LTOWB) was administered. We calculated the number of blood units under each dispatch code within the study period (May 2023- February 2026). Using this data, we identified the MPDS\n\n**RESULTS**: The most frequent blood utilization came from the following dispatch codes: 29D02 (traffic collision, high mechanism) 32 patients, 27D04G (penetrating trauma with central wounds) 32 patients, 29D02M (auto versus pedestrian) 28 patients, 29D05 (traffic collision with entrapment) 24 patients, and 29D02L (auto versus bicycle/motorcycle) 20 patients. These five dispatch codes accounted for 29% of all prehospital LTOWB utilized within the 33-month study period. Analyzing blood utilization for non-traumatic dispatch codes revealed: 21D04/ 21D04M (dangerous hemorrhage, medical) 18 patients, 21D03/ 21D03M (hemorrhage, not alert, medical) 13 patients, 9E01/ M9E01/ M9E02 (cardiac or respiratory arrest/death, not breathing) 13 patients, and 21D05/ 21D05M (hemorrhage, abnormal breathing, medical) 7 patients. These four dispatch codes accounted for 11% (51 patients) of LTOWB utilization. When performing odds ratio analysis to determine odds of blood administration, we found 27D04G, 29D02M, and 29D02L to be statistically significant with 95% confidence intervals of [0.35- 0.87], [2.42- 5.72], [1.47- 3.91], and odds ratios of 0.55, 3.72, and 2.40, respectively. Additionally, our analysis demonstrated that patients with MPDS\n\n**CONCLUSIONS**: Specific MPDS",
       "journal": "Prehosp Emerg Care",
       "authors": [
         "Khan S",
@@ -3844,7 +4042,7 @@
         "Snyder R",
         "Rosenbaum R"
       ],
-      "date": "2026 Nov 19",
+      "date": "2026 Dec 03",
       "doi": "10.1080/10903127.2026.2767093",
       "tier": "filtered",
       "topics": [
@@ -3871,16 +4069,16 @@
         },
         {
           "keyword": "prehospital blood",
-          "strength": "strong",
+          "strength": "weak",
           "topic": "Haemorrhage"
         },
         {
           "keyword": "prehospital",
-          "strength": "strong",
+          "strength": "weak",
           "topic": "Prehospital"
         }
       ],
-      "has_strong_match": true,
+      "has_strong_match": false,
       "link": "https://pubmed.ncbi.nlm.nih.gov/43056149/"
     },
     {
@@ -4233,16 +4431,16 @@
       "authors": [
         "Spencer Netto F",
         "Afifi I",
-        "ElMenyar A",
+        "El-Menyar A",
         "Alahmad M",
         "Khan N",
         "Kloub A",
         "Abdelrahman H",
-        "AlHassani A",
+        "Al-Hassani A",
         "AlMadani A",
         "Peralta R",
         "Rizoli S",
-        "AlThani H"
+        "Al-Thani H"
       ],
       "date": "2026 Nov 18",
       "doi": "10.1016/j.injury.2023.111303",
@@ -5234,8 +5432,8 @@
     },
     {
       "pmid": "43038421",
-      "title": "Cost-effectiveness of paramedic-administered prehospital thrombolysis for ST elevation myocardial infarction.",
-      "abstract": "**OBJECTIVES**: Guidelines recommend prehospital thrombolysis for ST-segment elevation myocardial infarction (STEMI) if trained clinicians can interpret 12-lead electrocardiogram (ECG) on site. The Queensland Ambulance Service (QAS) has a well-established prehospital reperfusion program under which all paramedics are trained in prehospital STEMI diagnosis on 12-lead ECG and administering thrombolysis in the field to eligible patients. Whilst the clinical benefits of this treatment are proven, its cost-effectiveness remains to be established.\n\n**METHODS**: We developed a decision-analytic microsimulation model to evaluate the cost-effectiveness of paramedic-administered thrombolysis for prehospital STEMI in the state of Queensland, Australia. The comparator was a hypothetical counterfactual group of patients who were clinically eligible for prehospital thrombolysis but received an alternate treatment pathway. The analysis was conducted from a health provider (Queensland Government) perspective. A lifetime time horizon was used. Input values of the acute phase were derived from our prehospital and linked hospital database of all STEMI patients receiving prehospital thrombolysis from QAS paramedics between January 2022 and December 2024. Input values of the long-term phase were obtained from published literature. Cost was expressed in Australian dollars (AUD) and United States dollars (USD) in 2026 value, and effectiveness in quality-adjusted life years (QALYs).\n\n**RESULTS**: Prehospital thrombolysis improved outcomes at a cost of AUD 16,750.22 per QALY gained (95% uncertainty range AUD 15,477.48 - 18,422.84) or USD 11,725.15 (USD 10,834.24 - 12,895.99). In the sensitivity analysis, the cost-effectiveness of prehospital thrombolysis was robust to changes in input values.\n\n**CONCLUSIONS**: Paramedic-administered thrombolysis in the field for prehospital STEMI, compared with no such treatment, represents value for money.",
+      "title": "Cost-Effectiveness of Paramedic-Administered Prehospital Thrombolysis for ST Elevation Myocardial Infarction.",
+      "abstract": "**OBJECTIVES**: Guidelines recommend prehospital thrombolysis for ST-segment elevation myocardial infarction (STEMI) if trained clinicians can interpret 12-lead electrocardiogram (ECG) on site. The Queensland Ambulance Service (QAS) has a well-established prehospital reperfusion program under which all paramedics are trained in prehospital STEMI diagnosis on 12-lead ECG and administering thrombolysis in the field to eligible patients. Whilst the clinical benefits of this treatment are proven, its cost-effectiveness remains to be established.\n\n**METHODS**: We developed a decision-analytic microsimulation model to evaluate the cost-effectiveness of paramedic-administered thrombolysis for prehospital STEMI in the state of Queensland, Australia. The comparator was a hypothetical counterfactual group of patients who were clinically eligible for prehospital thrombolysis but received an alternate treatment pathway. The analysis was conducted from a health provider (Queensland Government) perspective. A lifetime time horizon was used. Input values of the acute phase were derived from our prehospital and linked hospital database of all STEMI patients receiving prehospital thrombolysis from QAS paramedics between January 2022 and December 2024. Input values of the long-term phase were obtained from published literature. Cost was expressed in Australian dollars (AUD) and United States dollars (USD) in 2026 value, and effectiveness in quality-adjusted life years (QALYs).\n\n**RESULTS**: Prehospital thrombolysis improved outcomes at a cost of AUD 16750.22 per QALY gained (95% uncertainty range AUD 15477.48-18422.84) or USD 11725.15 (USD 10834.24-12895.99). In the sensitivity analysis, the cost-effectiveness of prehospital thrombolysis was robust to changes in input values.\n\n**CONCLUSIONS**: Paramedic-administered thrombolysis in the field for prehospital STEMI, compared with no such treatment, represents value for money.",
       "journal": "Prehosp Emerg Care",
       "authors": [
         "Doan TN",
@@ -5246,7 +5444,7 @@
         "Bertenshaw C",
         "Bosley E"
       ],
-      "date": "2026 Nov 16",
+      "date": "2026 Dec 03",
       "doi": "10.1080/10903127.2026.2764803",
       "tier": "filtered",
       "topics": [
@@ -5265,7 +5463,7 @@
     {
       "pmid": "43038405",
       "title": "A Lighter Approach to Language Access: Virtual Interpreter Utilization in Emergency Medical Services (EMS).",
-      "abstract": "**OBJECTIVES**: Limited English Proficiency (LEP) may create communication barriers during prehospital care. Although on-demand interpreter services are often available to emergency medical services (EMS) clinicians, utilization may be limited by device accessibility, workflow barriers, and clinician adoption. Our objective was to evaluate whether implementation of agency-issued lightweight clinician-carried smartphones was associated with increased utilization of virtual interpreter services during prehospital care.\n\n**METHODS**: We conducted an observational retrospective pre-post cohort study of virtual interpreter service utilization within a large multistate Midwest EMS agency. On June 1, 2025, the agency issued smartphones (Apple iPhone 16, \u223c6 ounces) to all clinicians, providing continuous access to virtual audio and video interpreter services (LanguageLine Solutions). Previously, interpreter services were accessed using large Toughbook laptops (\u223c6.1 pounds). Interpreter utilization was compared between pre-implementation (October 30, 2024, to May 31, 2025) and post-implementation (June 1, 2025, to December 31, 2025) periods. Interpreter requests per 100 encounters were compared using rate ratios (RRs) with 95% confidence intervals (CIs).\n\n**RESULTS**: Interpreter requests increased from 104 pre-implementation (0.19 per 100 encounters, 95% CI: 0.15-0.23) to 326 post-implementation (0.57 per 100 encounters, 95% CI: 0.51-0.63; RR= 3.04, 95% CI: 2.44-3.79; p\u2009<\u20090.001). Audio requests increased from 68 calls (0.12 per 100 encounters) to 271 calls (0.47 per 100 encounters; RR = 3.86, 95% CI: 2.96-5.03; p\u2009<\u20090.001). Video requests increased from 36 calls (0.06 per 100 encounters) to 55 calls (0.10 per 100 encounters), although the observed increase did not reach statistical significance (RR= 1.48, 95% CI: 0.97-2.25; p\u2009=\u20090.066). The most commonly requested languages were Spanish (n\u2009=\u2009153, 36%), Somali (n\u2009=\u2009146, 34%), and Arabic (n\u2009=\u200941, 10%).\n\n**CONCLUSIONS**: Implementation of agency-issued lightweight clinician-carried smartphones was associated with a threefold increase in virtual interpreter utilization. This increase was driven primarily by audio interpretation, while the observed increase in video utilization did not reach statistical significance. These findings suggest that improving point-of-care accessibility of interpreter services through lightweight mobile devices may facilitate greater utilization during prehospital encounters with patients with LEP.",
+      "abstract": "**OBJECTIVES**: Limited English Proficiency (LEP) may create communication barriers during prehospital care. Although on-demand interpreter services are often available to emergency medical services (EMS) clinicians, utilization may be limited by device accessibility, workflow barriers, and clinician adoption. Our objective was to evaluate whether implementation of agency-issued lightweight clinician-carried smartphones was associated with increased utilization of virtual interpreter services during prehospital care.\n\n**METHODS**: We conducted an observational retrospective pre-post cohort study of virtual interpreter service utilization within a large multistate Midwest EMS agency. On June 1, 2025, the agency issued smartphones (Apple iPhone 16, \u223c6 ounces) to all clinicians, providing continuous access to virtual audio and video interpreter services (LanguageLine Solutions). Previously, interpreter services were accessed using large Toughbook laptops (\u223c6.1 pounds). Interpreter utilization was compared between pre-implementation (October 30, 2024, to May 31, 2025) and post-implementation (June 1, 2025, to December 31, 2025) periods. Interpreter requests per 100 encounters were compared using rate ratios (RRs) with 95% confidence intervals (CIs).\n\n**RESULTS**: Interpreter requests increased from 104 pre-implementation (0.19 per 100 encounters, 95% CI: 0.15-0.23) to 326 post-implementation (0.57 per 100 encounters, 95% CI: 0.51-0.63; RR= 3.04, 95% CI: 2.44-3.79; \n\n**CONCLUSIONS**: Implementation of agency-issued lightweight clinician-carried smartphones was associated with a threefold increase in virtual interpreter utilization. This increase was driven primarily by audio interpretation, while the observed increase in video utilization did not reach statistical significance. These findings suggest that improving point-of-care accessibility of interpreter services through lightweight mobile devices may facilitate greater utilization during prehospital encounters with patients with LEP.",
       "journal": "Prehosp Emerg Care",
       "authors": [
         "Warrington CE",
@@ -5273,7 +5471,7 @@
         "Mullan AF",
         "McGuire SS"
       ],
-      "date": "2026 Nov 16",
+      "date": "2026 Dec 03",
       "doi": "10.1080/10903127.2026.2764155",
       "tier": "filtered",
       "topics": [
@@ -5681,15 +5879,15 @@
     },
     {
       "pmid": "43024742",
-      "title": "Effect of airway assistant training on intubation time during simulated prehospital airway management: A pilot study.",
-      "abstract": "**OBJECTIVES**: Challenging airways are common in the out-of-hospital setting, where delays or failure to secure the airway can result in significant morbidity and mortality. Therefore, this pilot study aimed to determine whether training paramedics in the role of airway assistant improves intubation time during a simulated regurgitating airway using suction-assisted laryngoscopy and airway decontamination (SALAD).\n\n**METHODS**: Twelve qualified paramedics were randomly allocated to one of two groups (n\u2009=\u20096) and paired with intensive care paramedics (ICPs). Airway assistants in Group 1 completed a one-hour airway assistant training program, whereas airway assistants in Group 2 received no training. Participants completed a standardized, timed simulation using a continuously regurgitating mannequin designed to replicate the challenges of out-of-hospital intubation. The primary outcome was time to successful intubation, defined as passage of the endotracheal tube through the vocal cords with cuff inflation.\n\n**RESULTS**: Airway assistant training significantly reduced intubation time. The untrained group recorded a median intubation time of 102.5\u2009seconds (IQR 36), compared with 53\u2009seconds (IQR 19) in the trained group. Group comparisons demonstrated a statistically significant reduction in intubation time (\n\n**CONCLUSIONS**: In this pilot study, training paramedics to perform the airway assistant role significantly reduced intubation time in a simulated regurgitating airway. These preliminary findings suggest that incorporating structured airway assistant training into prehospital education programs may improve airway management performance in challenging environments. Given the small sample size and simulated setting, larger studies are required to confirm these findings and determine whether the observed benefits translate to clinical practice.",
+      "title": "Effect of Airway Assistant Training on Intubation Time During Simulated Prehospital Airway Management: A Pilot Study.",
+      "abstract": "**OBJECTIVES**: Challenging airways are common in the out-of-hospital setting, where delays or failure to secure the airway can result in significant morbidity and mortality. Therefore, this pilot study aimed to determine whether training paramedics in the role of airway assistant improves intubation time during a simulated regurgitating airway using suction-assisted laryngoscopy and airway decontamination (SALAD).\n\n**METHODS**: Twelve qualified paramedics were randomly allocated to one of two groups (\n\n**RESULTS**: Airway assistant training significantly reduced intubation time. The untrained group recorded a median intubation time of 102.5\u2009s (IQR 36), compared with 53\u2009s (IQR 19) in the trained group. Group comparisons demonstrated a statistically significant reduction in intubation time (\n\n**CONCLUSIONS**: In this pilot study, training paramedics to perform the airway assistant role significantly reduced intubation time in a simulated regurgitating airway. These preliminary findings suggest that incorporating structured airway assistant training into prehospital education programs may improve airway management performance in challenging environments. Given the small sample size and simulated setting, larger studies are required to confirm these findings and determine whether the observed benefits translate to clinical practice.",
       "journal": "Prehosp Emerg Care",
       "authors": [
         "Bogaerts C",
         "Micalos PS",
         "Deravin LM"
       ],
-      "date": "2026 Nov 13",
+      "date": "2026 Dec 03",
       "doi": "10.1080/10903127.2026.2761043",
       "tier": "filtered",
       "topics": [
@@ -6673,7 +6871,7 @@
     {
       "pmid": "43008208",
       "title": "Prehospital Whole Blood Resuscitation in Pediatric Patients: A San Antonio Cohort Descriptive.",
-      "abstract": "**OBJECTIVES**: The objective of this study is to describe the demographic, clinical, and prehospital care characteristics of pediatric patients receiving whole blood (WB) resuscitation by San Antonio Fire Department (SAFD).\n\n**METHODS**: We conducted an observational retrospective cohort study to evaluate pediatric patients who received prehospital low-titer group O positive WB transfusion through the SAFD prehospital blood program between October 2018 and June 2025. The objective was to characterize patient demographics, injury patterns, resuscitative interventions, shock physiology, and outcomes among pediatric recipients in a mature civilian emergency medical services WB program.\n\n**RESULTS**: Of 1703\u2009WB transfusions, 73 (4.3%) were pediatric. Most patients were male (76%), age range 1-17 years old with a mode of 17 years, adolescents represented 78%. Trauma accounted for 96% of cases, firearm injury (74%); all penetrating (84%), blunt (12%), with the remainder classified as medical/unknown. Vascular access was intravenous (73%), intraosseous (26%). Tranexamic acid was co-administered in 39%; 12% received ceftriaxone. When analyzed using age-adjusted Shock Index Pediatric Age-Adjusted (SIPA) thresholds (>1.2 for 1-6 years, >1.0 for 7-12 years, and >0.9 for 13-17 years), based on the initial available prehospital heart rate and systolic blood pressure, 45% of patients had an elevated SIPA, 22% had a normal SIPA, 20% were pulseless and therefore could not undergo SIPA calculation, and 14% lacked sufficient vital-sign data for classification. Survival was 50%; died 39%, and unknown outcomes 11%. Mean delta shock index values were most negative in toddlers (1-4 years) -0.97\u2009\u00b1\u20091.29, followed by children (5-11 years) -0.76\u2009\u00b1\u20091.07 and adolescents (12-17 years) -0.16\u2009\u00b1\u20090.46, indicating a greater physiologic response to resuscitation among younger pediatric patients.\n\n**CONCLUSIONS**: Pediatric WB recipients were predominantly adolescent males who sustained penetrating trauma and presented with moderate-to-severe shock. Younger age groups had larger descriptive decreases in shock index during the prehospital encounter; however, these findings should be interpreted cautiously given the small subgroup sizes and observational design.",
+      "abstract": "**OBJECTIVES**: The objective of this study is to describe the demographic, clinical, and prehospital care characteristics of pediatric patients receiving whole blood (WB) resuscitation by San Antonio Fire Department (SAFD).\n\n**METHODS**: We conducted an observational retrospective cohort study to evaluate pediatric patients who received prehospital low-titer group O positive WB transfusion through the SAFD prehospital blood program between October 2018 and June 2025. The objective was to characterize patient demographics, injury patterns, resuscitative interventions, shock physiology, and outcomes among pediatric recipients in a mature civilian emergency medical services WB program.\n\n**RESULTS**: Of 1703\u2009WB transfusions, 73 (4.3%) were pediatric. Most patients were male (76%), age range 1-17\u2009years old with a mode of 17\u2009years, adolescents represented 78%. Trauma accounted for 96% of cases, firearm injury (74%); all penetrating (84%), blunt (12%), with the remainder classified as medical/unknown. Vascular access was intravenous (73%), intraosseous (26%). Tranexamic acid was co-administered in 39%; 12% received ceftriaxone. When analyzed using age-adjusted Shock Index Pediatric Age-Adjusted (SIPA) thresholds (>1.2 for 1-6\u2009years, >1.0 for 7-12\u2009years, and >0.9 for 13-17\u2009years), based on the initial available prehospital heart rate and systolic blood pressure, 45% of patients had an elevated SIPA, 22% had a normal SIPA, 20% were pulseless and therefore could not undergo SIPA calculation, and 14% lacked sufficient vital-sign data for classification. Survival was 50%; died 39%, and unknown outcomes 11%. Mean delta shock index values were most negative in toddlers (1-4\u2009years) -0.97\u2009\u00b1\u20091.29, followed by children (5-11\u2009years) -0.76\u2009\u00b1\u20091.07 and adolescents (12-17\u2009years) -0.16\u2009\u00b1\u20090.46, indicating a greater physiologic response to resuscitation among younger pediatric patients.\n\n**CONCLUSIONS**: Pediatric WB recipients were predominantly adolescent males who sustained penetrating trauma and presented with moderate-to-severe shock. Younger age groups had larger descriptive decreases in shock index during the prehospital encounter; however, these findings should be interpreted cautiously given the small subgroup sizes and observational design.",
       "journal": "Prehosp Emerg Care",
       "authors": [
         "Danboise B",
@@ -6682,7 +6880,7 @@
         "Wampler D",
         "Winckler C"
       ],
-      "date": "2026 Nov 10",
+      "date": "2026 Dec 04",
       "doi": "10.1080/10903127.2026.2759767",
       "tier": "filtered",
       "topics": [
@@ -7358,919 +7556,6 @@
       ],
       "has_strong_match": true,
       "link": "https://pubmed.ncbi.nlm.nih.gov/42998080/"
-    },
-    {
-      "pmid": "42994387",
-      "title": "Administered opioids and benzodiazepines and the interpretation of positive trauma urine drug screens.",
-      "abstract": "**BACKGROUND**: Urine drug screening (UDS) is routine in trauma care, and results populate trauma registries, quality review, and research. Trauma patients receive opioids and benzodiazepines before urine is collected, so a positive class-matched screen may reflect administered drug rather than pre-injury use. We estimated the magnitude of this effect by drug class and its impact on reported prevalence.\n\n**METHODS**: Retrospective cohort of all trauma patients at a Level II center, 2023-2024 (n\u00a0=\u00a02538), of whom 1420 (55.9%) underwent UDS. Medication administration was matched to the corresponding immunoassay channel, with fentanyl analyzed against its dedicated assay and opiate-assay-matched opioid against the opiate assay. Logistic regression adjusted for age, sex, Injury Severity Score, activation, intubation, and substance use disorder. Treatment-associated positives were estimated by g-computation with bootstrap confidence intervals; cannabinoids, amphetamines, and cocaine were negative controls.\n\n**RESULTS**: Class-matched positivity greatly exceeded unexposed positivity: 70.0% versus 12.5% for the fentanyl assay (adjusted odds ratio [aOR] 15.3, 95% CI 11.5-20.4), 59.0% versus 19.0% for the opiate assay given an opiate-assay-matched opioid (aOR 5.9), and 51.6% versus 8.9% for benzodiazepines (aOR 6.1). Restricting exposure to pre-hospital administration, which necessarily precedes collection, preserved the effect (fentanyl aOR 19.9). Negative controls showed minimal association (amphetamine aOR 1.1). By g-computation, an estimated 62.8% (56.9-68.6) of fentanyl-assay positives, 33.7% of opiate positives, and 29.3% of benzodiazepine positives were associated with administered drug. Any-positive prevalence was 64.4% overall and 37.3% among patients given neither class.\n\n**CONCLUSIONS**: Administered fentanyl was associated with a model-estimated majority of positive fentanyl-assay screens; administered opiates and benzodiazepines were associated with smaller shares of their corresponding positive screens. Class-matched results should be interpreted alongside the medication record. These findings do not establish the source or analytical validity of an individual positive result.",
-      "journal": "Am J Emerg Med",
-      "authors": [
-        "Potts C",
-        "Ali A",
-        "Gandhi S",
-        "Ghafoor M",
-        "May D"
-      ],
-      "date": "2026 Oct 01",
-      "doi": "10.1016/j.ajem.2026.09.051",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Systems/QI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "injury severity",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42994387/"
-    },
-    {
-      "pmid": "42994069",
-      "title": "Does greater orthoplastic integration reduce deep infection after open tibial fracture? A systematic review and meta-analysis.",
-      "abstract": "**OBJECTIVE**: Combined orthoplastic management of open tibial fractures is widely recommended, but existing evidence has not quantified whether the degree of care-pathway integration, beyond a binary orthoplastic-versus-orthopaedic distinction, is associated with a graded difference in outcome. This systematic review and meta-analysis quantified deep infection and secondary outcome rates across four care-pathway models of increasing team continuity.\n\n**METHODS**: MEDLINE, Embase, Cochrane CENTRAL, and grey literature were searched in collaboration with a specialist medical librarian. Studies were classified into four care-pathway groups: Group 1, single-setting simultaneous fixation and soft tissue coverage; Group 2, staged care with continuous orthoplastic team involvement; Group 3, discontinuous or delayed plastic surgical involvement; Group 4, purely orthopaedic management. Random-effects meta-analysis pooled deep infection, limb salvage, reoperation, and non-union rates per group. Comparative meta-analyses used genuine within-study comparator arms. Confounding was assessed via meta-regression and subgroup analysis. Risk of bias was assessed using ROBINS-I and certainty of evidence was rated using GRADE.\n\n**RESULTS**: Fifty-eight studies (81 classified arms) were included. Pooled deep infection rates rose progressively with decreasing care-pathway integration: 8% (95% CI 5-12%) in Group 1, 16% (9-24%) in Group 2, 28% (11-49%) in Group 3, and 37% (25-50%) in Group 4. A similar gradient was observed for non-union (4-26% across groups). Limb salvage was near-universal (94-99%) and did not discriminate between pathways. Leave-one-out and sensitivity analyses confirmed robustness for Groups 1, 2, and 4; Group 3's estimate was substantially influenced by a single Critical-risk-of-bias study, with deep infection rates attenuating from 28% to 23% on exclusion. No significant publication bias was detected. Certainty of evidence, per GRADE, was Very Low for majority of the pooled estimates, reflecting serious risk of bias and inconsistency, and Low where heterogeneity was minimal.\n\n**CONCLUSION**: Progressive care-pathway integration is associated with a consistent, graded reduction in deep infection and non-union risk following open tibial fracture, independent of injury mechanism. These findings support continued investment in combined orthoplastic care, including partial integration models where single-setting surgery is not achievable.",
-      "journal": "Injury",
-      "authors": [
-        "Choi B",
-        "Ghaie S",
-        "Shah A",
-        "Boriani F"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113853",
-      "tier": "filtered",
-      "topics": [
-        "Orthopaedic"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "tibial fracture",
-          "strength": "strong",
-          "topic": "Orthopaedic"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42994069/"
-    },
-    {
-      "pmid": "42994068",
-      "title": "Osteoporosis treatment gaps and risk of recurrent hip fracture following initial fragility fracture: Insights from over one million cases.",
-      "abstract": "**INTRODUCTION**: Patients who sustain a hip fracture are at high risk of a second hip fracture, yet most do not receive osteoporosis pharmacotherapy. We evaluated the association between bone-health medication initiation after a first hip fracture and the risk of a second hip fracture.\n\n**METHODS**: This retrospective cohort study used Epic Cosmos, a de-identified multi-institutional electronic health record database. Adults who underwent surgery for a first femoral neck, intertrochanteric or subtrochanteric hip fracture were classified as having no bone-health medication, as baseline users (medication documented at admission), or as initiators within six months of the index fracture. Second hip fracture was assessed over fixed 1-, 2- and 5-year horizons. We estimated absolute risks, cumulative incidence accounting for death as a competing risk, and multivariable cause-specific Cox proportional hazards models.\n\n**RESULTS**: Overall, 1,051,020 patients were eligible for the 5-year analysis: 705,059 (67.1%) had no medication, 83,452 (7.9%) were baseline users and 262,509 (25.0%) initiated medication within six months. Five-year cumulative incidence of second hip fracture was 17.2% (95% confidence interval [CI] 17.1-17.3) with no medication, 14.1% (95% CI 13.8-14.4) among baseline users and 8.9% (95% CI 8.8-9.1) among initiators. In adjusted models, the hazard of second hip fracture was lower among baseline users (hazard ratio [HR] 0.71, 95% CI 0.69-0.73) and initiators (HR 0.38, 95% CI 0.37-0.39) than among patients with no medication.\n\n**CONCLUSIONS**: Initiation of bone-health medication within six months of a first hip fracture was associated with a lower risk of a second hip fracture. Baseline users had intermediate risk, which may reflect confounding by indication, agent selection or adherence. These findings support early, coordinated post-fracture osteoporosis treatment; the observational design precludes causal inference.",
-      "journal": "Injury",
-      "authors": [
-        "Laurore C",
-        "Lezak BA",
-        "Xie J",
-        "Avila A",
-        "Hong C",
-        "Yassin S",
-        "Ganta A",
-        "Egol KA",
-        "Konda SR"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113865",
-      "tier": "filtered",
-      "topics": [],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42994068/"
-    },
-    {
-      "pmid": "42994067",
-      "title": "Aspirin is safe and effective for prevention of deep vein thrombosis following acetabular fracture surgery.",
-      "abstract": "**BACKGROUND**: Patients with acetabular fractures are at significant risk for venous thromboembolism (VTE), yet the optimal chemoprophylactic agent remains undefined. Emerging evidence from elective arthroplasty and general orthopaedic trauma populations suggests that aspirin (ASA) may be a safe and effective alternative to traditional anticoagulants. The purpose of this study was to evaluate the safety and efficacy of ASA compared to other anticoagulants for deep vein thrombosis (DVT) prevention following acetabular fracture surgery.\n\n**METHODS**: A retrospective cohort analysis was performed using a global, web-based health research network that provides on-demand access to de-identified, real-world data from electronic health records and claims. Adult patients (\u226518 years) who underwent surgical treatment for acetabular fractures between January 2014 and December 2025 and received VTE prophylaxis within 14 days of surgery were identified. Patients were stratified into ASA (n\u202f=\u202f1189) and other anticoagulant (n\u202f=\u202f5478) cohorts. Propensity score matching (1:1) was performed to balance baseline characteristics, yielding 1174 patients per cohort. Rates and odds of DVT, emergency department (ED) visits, deep infection, stroke, and readmission were assessed at 14-, 30-, and 90-day postoperative intervals. Temporal trends in VTE prophylaxis utilization were also analyzed.\n\n**RESULTS**: Compared to other anticoagulants, ASA was associated with significantly lower odds of DVT at 14 days (1.11% vs. 2.22%; odds ratio [OR]: 0.494; 95% confidence interval [CI]: 0.253-0.967; P\u202f=\u202f0.036), 30 days (1.45% vs. 2.73%; OR: 0.524; 95% CI: 0.290-0.950; P\u202f=\u202f0.030), and 90 days (2.56% vs. 4.34%; OR: 0.577; 95% CI: 0.365-0.913; P\u202f=\u202f0.018). ASA was also associated with significantly lower odds of ED visits at 90 days (OR: 0.741; 95% CI: 0.570-0.963; P\u202f=\u202f0.024). There were no significant differences in deep infection, stroke, or readmission rates. ASA utilization increased from 7.2% in 2014-39.5% in 2025.\n\n**CONCLUSIONS**: ASA is safe and effective for DVT prevention following acetabular fracture surgery and is associated with fewer ED visits compared to other anticoagulants. These findings support the growing adoption of ASA as a VTE prophylactic agent in the acetabular fracture population.",
-      "journal": "Injury",
-      "authors": [
-        "Dinesh A",
-        "Poursalehian M",
-        "Billow D",
-        "Peirish RW",
-        "Cereijo C",
-        "Padubidri A",
-        "Patterson B",
-        "Vallier HA"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113877",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Orthopaedic"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "orthopaedic trauma",
-          "strength": "weak",
-          "topic": "Orthopaedic"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42994067/"
-    },
-    {
-      "pmid": "42994066",
-      "title": "Surgical anatomy of the Over-the-Rectus Extrapelvic (OREX) approach defines safe zones for W-plate fixation of the anterior pelvic ring.",
-      "abstract": "**OBJECTIVES**: To define the procedure-specific surgical anatomy of the pre-symphyseal region relevant to W-plate fixation by characterizing the soft-tissue layers, identifying critical neurovascular structures, and defining quantitative safe zones for dissection and plate placement.\n\n**METHODS**: Fresh-frozen adult cadavers underwent standardized low Pfannenstiel dissections reproducing the Over-the-Rectus Extrapelvic (OREX) exposure required for W-plate fixation. Pre-symphyseal soft-tissue layers were sequentially dissected from the skin to the anterior pubic symphysis. The locations of critical neurovascular structures relative to the pubic midline and pubic tubercles were recorded, together with anatomical layers, dimensions of the prepubic ligamentous-aponeurotic complex, soft-tissue thickness, sex-related anatomical differences, and surgical safe zones.\n\n**RESULTS**: Three reproducible anatomical layers were identified in ten specimens. The superficial layer contained the pre-symphyseal fat pad and superficial epigastric vessels. The intermediate layer contained the spermatic cord or round ligament, ilioinguinal and genitofemoral nerves, and suprapubic artery, with these critical structures located at a mean distance of approximately 3.2\u202fcm from the midline. The deep layer was consistently formed by the Pyramidalis-anterior pubic Ligament-Adductor longus Complex (PLAC), which covered the anterior pubic symphysis and measured a mean of 4.6\u202f\u00d7\u202f3.1\u202fcm. No critical neurovascular structure crossed the central trajectory corresponding to W-plate placement. Female specimens demonstrated greater preperitoneal soft-tissue thickness, whereas lateral surgical safe zones were narrower in male specimens.\n\n**CONCLUSION**: The pre-symphyseal region demonstrated a reproducible three-layer surgical anatomy with a predictable distribution of critical neurovascular structures. Quantitative anatomic mapping defined procedure-specific safe zones for extrapelvic W-plate fixation and provided practical guidancefor surgical exposure, implant positioning, and avoidance of iatrogenic injury.\n\n**LEVEL OF EVIDENCE**: Level IV, therapeutic study.",
-      "journal": "Injury",
-      "authors": [
-        "Da Cunha Q",
-        "Hellwinkel JE",
-        "Mauffrey C",
-        "David G"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113889",
-      "tier": "filtered",
-      "topics": [
-        "Pelvic"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "pelvic ring",
-          "strength": "strong",
-          "topic": "Pelvic"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42994066/"
-    },
-    {
-      "pmid": "42994065",
-      "title": "Common acetabular fracture patterns in patients with femoroacetabular impingement.",
-      "abstract": "**INTRODUCTION**: The incidence of acetabular fractures is rising, affecting both younger and elderly patient populations. Developmental abnormalities such as femoroacetabular impingement (FAI) and hip dysplasia alter hip biomechanics, potentially predisposing younger patients to fracture. FAI, resulting from a cam and/or pincer deformity, is common, affecting 25% of asymptomatic males and 5% of asymptomatic females, and has been linked to hip pain and early osteoarthritis. However, the relationship between FAI morphology and acetabular fracture pattern remains unclear.\n\n**METHODS**: Patients, 18-55 years old, treated between 2005 and 2023 for acetabular fracture, hip dislocation, or femoral head fracture were reviewed for FAI morphology using the Judet and Letournel classification systems. Statistical comparisons were conducted using Fisher's exact tests and unpaired t-tests, with significance set at p\u202f<\u202f0.05.\n\n**RESULTS**: A total of 294 patients (72%) exhibited plain radiographic FAI morphology, while 115 (28%) served as controls. The most common fracture pattern in both groups was posterior wall (PW) fractures (23.1% FAI, 31.3% control). Male FAI patients were significantly more likely to experience transverse fractures (p\u202f=\u202f0.032, OR=4.6) and posterior column plus PW fractures (p\u202f=\u202f0.035, OR=2.5) than controls. Among FAI patients, posterior column fractures were significantly more likely to occur in females (p\u202f=\u202f0.011, OR=19). A total of 31 (27.0%) control patients and 63 (21.4%) FAI patients experienced complications.\n\n**CONCLUSIONS**: In our data set, FAI patients accounted for 72% of patients undergoing acetabular fracture ORIF. FAI patients most commonly sustained posterior wall fractures, but male FAI patients had a significantly higher rate of transverse and posterior column plus PW. FAI patients experienced a complication rate of 21.4% compared to 27.0% in non-FAI patients.",
-      "journal": "Injury",
-      "authors": [
-        "Garlapaty AR",
-        "Townsley S",
-        "Touhey DC",
-        "Walz JW",
-        "Duren D",
-        "Cook JL",
-        "Crist BD"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113878",
-      "tier": "filtered",
-      "topics": [],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42994065/"
-    },
-    {
-      "pmid": "42994064",
-      "title": "Robotic navigation-assisted versus conventional freehand placement of the infra-acetabular screw in acetabular fracture surgery: A retrospective comparative study.",
-      "abstract": "**BACKGROUND**: The infra-acetabular screw (IAS) is an important component of fixation constructs for complex acetabular fractures, but accurate freehand placement is technically demanding, and evidence on robotic navigation-assisted IAS placement remains limited. This study compared robotic navigation-assisted (RA) and conventional fluoroscopic freehand (CF) IAS placement in acetabular fracture surgery.\n\n**METHODS**: In this retrospective study, 53 patients with acetabular fractures who underwent IAS fixation between June 2022 and July 2024 were included, 28 underwent RA placement using the HoloSight robotic navigation system and 25 underwent CF placement. The primary outcome was screw-placement accuracy, graded on postoperative CT according to the Lonstein criteria. Secondary outcomes included the number of guide-wire adjustments, fluoroscopy frequency, IAS insertion time, total operative time, intraoperative blood loss, fracture reduction quality, hip function, and complications.\n\n**RESULTS**: The grade 0 (no cortical penetration) rate was higher in the RA group than in the CF group (96.4% [27/28] vs. 60.0% [15/25], p\u202f=\u202f0.005). RA placement was associated with fewer guide-wire adjustments (0.07\u202f\u00b1\u202f0.26 vs. 3.60\u202f\u00b1\u202f1.15), fewer fluoroscopies (9.32\u202f\u00b1\u202f1.66 vs. 21.28\u202f\u00b1\u202f3.18), shorter IAS insertion time (10.36\u202f\u00b1\u202f2.50 vs. 26.68\u202f\u00b1\u202f4.11\u202fmin), shorter total operative time (134.54\u202f\u00b1\u202f15.46 vs. 155.80\u202f\u00b1\u202f18.48\u202fmin), and less intraoperative blood loss (468.21\u202f\u00b1\u202f84.68 vs. 588.40\u202f\u00b1\u202f80.76\u202fmL) (all p\u202f<\u202f0.001). The mean follow-up duration was 15.7\u202f\u00b1\u202f2.0 months (range, 13-22 months). Reduction quality, hip function, and complication rates did not differ significantly between the two groups.\n\n**CONCLUSIONS**: Robotic navigation-assisted IAS placement was associated with significantly higher screw-placement accuracy and greater procedural efficiency than the conventional freehand technique, without compromising fracture reduction quality, hip function, or safety.",
-      "journal": "Injury",
-      "authors": [
-        "Cao W",
-        "Chen Z",
-        "Liu H",
-        "Zhan N",
-        "He J",
-        "Qi L",
-        "Li J",
-        "Zheng Y",
-        "Tang J",
-        "Li M",
-        "Chen H"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113875",
-      "tier": "filtered",
-      "topics": [],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42994064/"
-    },
-    {
-      "pmid": "42994063",
-      "title": "Risk factors for complications following surgical fixation of pelvic ring fractures: a retrospective cohort study.",
-      "abstract": "**BACKGROUND**: Surgical fixation of pelvic ring fractures carries a substantial risk of postoperative complications, particularly surgical site infection, yet the relative contribution of fracture pattern and associated soft tissue injury to this risk remains incompletely defined.\n\n**OBJECTIVE**: To describe the rate and spectrum of complications following surgical fixation of pelvic ring fractures and to identify factors independently associated with these complications, with particular attention to acute surgical site infection.\n\n**METHODS**: Retrospective, single-center cohort study of 126 patients who underwent surgical fixation of pelvic ring fractures between December 2014 and November 2024, reported in accordance with the STROBE statement. Candidate demographic, injury-related, and treatment-related exposures were compared against a composite primary outcome (any postoperative complication) and against acute infection using Fisher's exact test, Pearson chi-square test, the Mann-Whitney U test, and multivariable logistic regression.\n\n**RESULTS**: Overall, 39 of 126 patients (31.0%) experienced at least one postoperative complication; chronic pain (22.2%) and acute surgical site infection (16.7%) were the most frequent individual components. In bivariate analysis, the presence of a Morel-Lavall\u00e9e lesion at baseline was significantly associated with both the composite outcome (OR 12.65, 95% CI 1.42-112.27, p\u202f=\u202f0.011) and acute infection (OR 12.12, 95% CI 2.06-71.37, p\u202f=\u202f0.007); Young-Burgess fracture pattern was also associated with infection (p\u202f=\u202f0.018). After multivariable adjustment for infection, a Morel-Lavall\u00e9e lesion (adjusted OR 17.69, 95% CI 2.46-126.95, p\u202f=\u202f0.004) and combined-mechanism fracture pattern (adjusted OR 8.25 versus anteroposterior compression, 95% CI 1.91-35.58, p\u202f=\u202f0.005) remained independently associated with infection. Neither the presence, technique, nor surgical approach of posterior ring fixation was associated with any complication type, and time from injury to definitive fixation (median 13 days) showed no significant association with either outcome.\n\n**CONCLUSION**: A Morel-Lavall\u00e9e lesion identified at initial evaluation was associated with postoperative complications in bivariate analysis and, together with a combined-mechanism fracture pattern, remained an independent predictor of surgical site infection after multivariable adjustment. No statistically significant association was identified between posterior fixation technique and complication risk.\n\n**LEVEL OF EVIDENCE**: III, retrospective cohort study.",
-      "journal": "Injury",
-      "authors": [
-        "Kojima KE",
-        "Argotte PLP",
-        "Esteves DS",
-        "Guimar\u00e3es MGV",
-        "Medina R",
-        "Abe Puccetti VLY",
-        "de Camargo Leonhardt M",
-        "Santos Silva JD"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113876",
-      "tier": "filtered",
-      "topics": [
-        "Pelvic"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "pelvic ring",
-          "strength": "strong",
-          "topic": "Pelvic"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42994063/"
-    },
-    {
-      "pmid": "42994062",
-      "title": "Long-term functional and orthopaedic outcomes in patients with severe pelvic ring injury requiring REBOA: A two-center matched cohort study.",
-      "abstract": "**BACKGROUND**: Resuscitative endovascular balloon occlusion of the aorta (REBOA) is used for life-threatening hemorrhage, but evidence has largely focused on acute outcomes. Long-term functional and orthopaedic outcomes among survivors treated with REBOA remain poorly characterized.\n\n**METHODS**: This retrospective two-center matched cohort included 98 adults with severe, hemodynamically unstable pelvic ring injuries who survived at least 24\u202fh; hospital survivors required at least 12 months of follow-up. Forty-nine REBOA-treated patients were matched 1:1 to 49 non-REBOA patients by major Young-Burgess category, Injury Severity Score, and age. The primary outcome was functional status among hospital survivors, categorized as good/fair/poor. Deep surgical site infection (SSI) after definitive pelvic fixation was the key secondary outcome, and nonunion was exploratory. Main models used a propensity-score linear predictor based on age, Injury Severity Score, initial systolic blood pressure, and lactate.\n\n**RESULTS**: Seventy-five patients survived hospitalization (30 REBOA; 45 non-REBOA); median follow-up was 19 months. Good/fair/poor outcomes were 16.7%/46.7%/36.7% in REBOA survivors and 51.1%/37.8%/11.1% in non-REBOA survivors. REBOA exposure was associated with worse functional status after adjustment (common odds ratio [cOR], 3.14; 95% CI, 1.11-8.92; P\u202f=\u202f0.032). Among 68 definitive-fixation survivors, deep SSI occurred in 44.0% versus 9.3% (adjusted OR, 7.01; 95% CI, 1.88-31.07; P\u202f=\u202f0.003); all observed events occurred within 60 days. Nonunion occurred in 26.7% versus 6.7% (adjusted OR, 9.09; 95% CI, 2.00-53.71; P\u202f=\u202f0.004). Sensitivity analyses for deep SSI were directionally consistent.\n\n**CONCLUSIONS**: Among hospital survivors, REBOA exposure was associated with poorer long-term functional recovery and a higher burden of deep SSI. Nonunion was more frequent but remained exploratory. These findings characterize a high-risk orthopaedic survivor phenotype but do not establish a direct causal effect of REBOA.",
-      "journal": "Injury",
-      "authors": [
-        "Yoon YC",
-        "Song HK"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113872",
-      "tier": "filtered",
-      "topics": [
-        "Haemorrhage",
-        "Pelvic",
-        "Systems/QI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "injury severity",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        },
-        {
-          "keyword": "pelvic ring",
-          "strength": "strong",
-          "topic": "Pelvic"
-        },
-        {
-          "keyword": "REBOA",
-          "strength": "strong",
-          "topic": "Haemorrhage"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42994062/"
-    },
-    {
-      "pmid": "42994061",
-      "title": "The prevalence of mental health service use after long-term minor-to-moderate motor vehicle crash injury: a retrospective cohort study.",
-      "abstract": "**BACKGROUND**: Minor to moderate motor vehicle crash (MVC) injuries can lead to persistent psychological distress, yet evidence regarding mental health service (MHS) use is limited. This study aimed to estimate the prevalence and characterise the determinants of MHS use after minor to moderate MVC injury.\n\n**METHODS**: This retrospective cohort study examined Australians with work-related, MVC injuries and workers' compensation claims exceeding 24 months duration. Claims and services data were linked with healthcare records to capture MHS use before and after injury. The injured group was divided into severity sub-groups based on hospital admission status (hospitalised, non-hospitalised). A community comparator group was matched to the non-hospitalised group based on gender and injury year. The primary outcome was MHS period prevalence within 24 months. Determinants of MHS were identified through binomial logistic regression.\n\n**RESULTS**: There were 574 non-hospitalised, 293 hospitalised, and 8294 community comparators included in the study cohort. The prevalence of MHS use at 24 months post injury was highest for the hospitalised group (36.9%), followed by the non-hospitalised group (31.5%) and community comparators (13.5%). The non-hospitalised group had 3.14 times greater odds (95% CI 2.53, 3.88) of MHS use compared to community comparators, and had the highest prevalence of publicly-funded MHS (18.8%). Hospitalised participants (28.3%) had a higher prevalence of workers' compensation funded MHS compared to non-hospitalised participants (19.3%). The adjusted odds of MHS use were higher among females (OR 2.05 [1.42, 2.97]), and people who had used MHS in the 12 months prior to injury (OR 4.66 [2.41, 9.50]).\n\n**CONCLUSION**: People with non-hospitalised MVC injuries had a significantly higher prevalence of MHS use compared with their matched community comparator group, and people with hospitalised MVC injuries had the highest prevalence at 24 months-follow up. The highest proportion of people assessing publicly funded MHS was by people in the non-hospitalised group. These findings highlight the ongoing mental health needs of people with minor to moderate MVC injury. Monitoring for the early post injury psychological signs and symptoms, and timely referral to MHS, could reduce psychological burden following MVC injury.",
-      "journal": "Injury",
-      "authors": [
-        "Yu S",
-        "Griffiths D",
-        "Armfield N",
-        "Gray S",
-        "Di Donato M",
-        "Collie A"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113839",
-      "tier": "filtered",
-      "topics": [],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42994061/"
-    },
-    {
-      "pmid": "42993951",
-      "title": "Progressive outer midbrain lesion associated with repetitive mild traumatic brain injury: a study of 52 professional wrestlers.",
-      "abstract": "**OBJECTIVE**: Finite element modeling studies suggest that the midbrain is susceptible to mechanical strain during mild traumatic brain injury (mTBI), but clinical neuroimaging characterization of midbrain alterations associated with mTBI remains limited. In 2018, the authors identified lesions on T2-weighted MRI consistently localized in the lateral midbrain tegmentum of some veteran professional Japanese wrestlers. These lesions were termed outer midbrain lesions (OMLs). This study aimed to elucidate the relationship between mTBI and OMLs.\n\n**METHODS**: The study included 52 male Japanese professional wrestlers who underwent brain MRI examinations in 2022. An OML was defined as a lesion with a diameter \u2265 2 mm. Longitudinal changes in OMLs were examined in wrestlers who had undergone MRI before 2022. As a control group, brain MRI data from 91 patients with spinal cord injury or central poststroke pain from the authors' prior study were reviewed for the presence of OMLs. Wrestling career length was investigated as a surrogate for the period of repetitive head impact. Histories of concussion and symptomatic mTBI were reviewed from the records maintained by exclusive trainers.\n\n**RESULTS**: OMLs were identified in 12 wrestlers (23.1%). Traumatic lesions were not observed in other parts of the brain. OMLs were identified only in wrestlers older than 40 years, whereas they were absent in the control group, even among older individuals. OMLs exhibited progressive growth over time on longitudinal MRI. The presence of OMLs was not associated with a documented history of symptomatic mTBI, but with career length. Each additional year of participation in professional wrestling was associated with a 14% increase in the prevalence of OMLs (prevalence ratio 1.14, 95% CI 1.08-1.19).\n\n**CONCLUSIONS**: OMLs are neural structural alterations strongly suggested to be associated with repeated asymptomatic mTBI. To the best of the authors' knowledge, this is the first study to demonstrate the susceptibility of the midbrain to mTBI based on real-world clinical findings.",
-      "journal": "J Neurosurg",
-      "authors": [
-        "Yamamoto A",
-        "Sasaki M",
-        "Hijikata Y",
-        "Ninomiya K",
-        "Hosomi K",
-        "Shimono T",
-        "Asamoto S",
-        "Kishima H"
-      ],
-      "date": "2026 Nov 06",
-      "doi": "10.3171/2026.6.JNS252700",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Spine",
-        "TBI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "traumatic",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "traumatic brain injury",
-          "strength": "strong",
-          "topic": "TBI"
-        },
-        {
-          "keyword": "concussion",
-          "strength": "weak",
-          "topic": "TBI"
-        },
-        {
-          "keyword": "spinal cord injury",
-          "strength": "weak",
-          "topic": "Spine"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42993951/"
-    },
-    {
-      "pmid": "42993689",
-      "title": "Calculating trauma undertriage rates: Are we using the wrong formula-and the wrong definition?",
-      "abstract": "**BACKGROUND**: Undertriage (UT) is central to trauma center quality improvement, yet UT definitions vary, and no data-driven consensus target exists for interfacility benchmarking. We compared facility-level UT rates across four methods and assessed the impact on facility benchmarking.\n\n**METHODS**: This retrospective study included patients aged 18 to 89 from Level I & II trauma centers in the ACS TQP Files (2021-2023). Facility-level UT was calculated using the Cribari Matrix Method (CMM), modified Cribari Matrix Method (mCMM), Standardized Triage Assessment Tool (STAT), and High-Intensity Time-Sensitive (HITS) intervention-based definition representing trauma team actions. Paired facility-level UT rates were compared across methods. To estimate benchmarking impact, we calculated within-facility rank change (higher rank = higher UT) relative to CMM.\n\n**RESULTS**: 2,643,881 patients and 515 facilities were included. Median facility-level UT significantly differed by method: CMM 11% [interquartile range: 9-14], mCMM 60% [50-67], STAT 6% [5-8], and HITS 30% [22-40] (all P<0.001). At individual hospitals, the median range of maximum UT values between methods was 53% [44-60]. The median absolute facility rank change between the CMM method and other tools was 129 [54.5-236.5] for mCMM, 48 [17-90] for STAT, and 142 [62.5-252.5] for HITS.\n\n**CONCLUSIONS**: These UT data highlight a concerning level of variation and uncertainty in the calculation and interpretation of a key trauma center performance metric. Until a UT definition is standardized and data-driven UT target goals established, cross-center benchmarking using UT should be interpreted cautiously and may be better suited for within-center trending.\n\n**LEVEL OF EVIDENCE**: Level III, therapeutic/care management.",
-      "journal": "J Trauma Acute Care Surg",
-      "authors": [
-        "Scott T",
-        "Orlando A",
-        "Shen Y",
-        "Mazumder H",
-        "Fakhry SM"
-      ],
-      "date": "2026 Nov 06",
-      "doi": "10.1097/TA.0000000000005231",
-      "tier": "core",
-      "topics": [
-        "General Trauma",
-        "Prehospital",
-        "Systems/QI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "trauma centre",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        },
-        {
-          "keyword": "trauma team",
-          "strength": "weak",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42993689/"
-    },
-    {
-      "pmid": "42989388",
-      "title": "Bougie guided versus Endotracheal tube with Stylet guided intubation in critically injured patients with Difficult airway characteristics (BEST trial): randomised clinical trial.",
-      "abstract": "**BACKGROUND**: Emergency airway management in critically injured trauma patients is frequently complicated by distorted anatomy, airway contamination, cervical spine immobilisation, and prior airway manipulation. Although bougie and stylet are commonly used adjuncts for tracheal intubation, evidence comparing their effectiveness in difficult trauma airways remains limited. We aimed to compare first-pass intubation success between bougie-guided and stylet-guided tracheal intubation in critically injured trauma patients with predefined difficult airway characteristics.\n\n**METHODS**: In this prospective randomised clinical trial, 188 adult critically injured trauma patients requiring emergency tracheal intubation and having at least one predefined difficult airway characteristic were randomised to bougie-guided intubation (Group B, n\u2009=\u200994) or stylet-guided intubation (Group S, n\u2009=\u200994). All first-attempt intubations were performed by trauma anaesthesia senior residents using video laryngoscopy and a standardised drug-assisted delayed sequence intubation protocol. The primary outcome was first-pass intubation success. Secondary outcomes included time to intubation, rescue airway interventions, need for alternate adjunct or front-of-neck access, and peri-intubation complications.\n\n**RESULTS**: First-pass intubation success was achieved in 67 of 94 patients (71.3%) in Group B and 63 of 94 patients (67.0%) in Group S, corresponding to an absolute difference of 4.3% points (95% CI, -\u20098.9 to 17.2; p\u2009=\u20090.53). Time to successful first-attempt intubation was similar between groups (39.55\u2009\u00b1\u200911.72\u00a0s in Group B versus 37.97\u2009\u00b1\u200913.54\u00a0s in Group S; mean difference 1.58\u00a0s, 95% CI\u2009-\u20092.80 to 5.97; p\u2009=\u20090.48). Emergency front-of-neck access was required in one patient in Group B. Oesophageal intubation occurred in five patients (5.3%) in Group S and in none in Group B; this difference did not reach statistical significance using Fisher's exact test (p\u2009=\u20090.059). On multivariable logistic regression, polytrauma with facial fractures was associated with increased odds of first-pass intubation failure (adjusted OR 2.54, 95% CI 1.10-5.83; p\u2009=\u20090.028).\n\n**CONCLUSION**: In selected trauma patients with predefined difficult-airway characteristics undergoing protocolised delayed sequence intubation with video laryngoscopy, no statistically significant difference in first-pass success was observed between bougie-guided and stylet-guided intubation. Oesophageal intubation occurred only in the stylet group, an exploratory finding that requires confirmation in larger studies.\n\n**TRIAL REGISTRATION**: The trial was approved by the Institute Ethics Committee (IEC-INT-2022/MD-543) and registered with the Clinical Trials Registry of India (CTRI/2022/11/047043).",
-      "journal": "Scand J Trauma Resusc Emerg Med",
-      "authors": [
-        "Goyal A",
-        "Kacchap S",
-        "Singla K",
-        "Samra T",
-        "Bhatia N",
-        "Kant KR",
-        "Jain K"
-      ],
-      "date": "2026 Aug 10",
-      "doi": "10.1111/j.1365-2044.2011.06964.x",
-      "tier": "core",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "polytrauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42989388/"
-    },
-    {
-      "pmid": "42989366",
-      "title": "Development and validation of methods to predict ground- and helicopter-based emergency medical service travel times.",
-      "abstract": "**BACKGROUND**: Helicopter-based Emergency Medical Services (EMS) are a costly and finite resource and should only be deployed when they provide substantial benefits to patients. One such benefit is a more rapid response to incidents and transport to hospital compared to Ground-based EMS. This study evaluates methods for estimating travel times for the purpose of optimizing the selection of helicopter vs. ground EMS.\n\n**METHODS**: Ground EMS travel times were estimated using an open-source routing tool, the estimates of which were adjusted using linear regression and gradient boosting models based on historical travel times. Helicopter travel times were similarly estimated based on great circle distances adjusted by historical data. Models were evaluated using several measures of predictive accuracy to enable comparison with other studies.\n\n**RESULTS**: In validation data collected after finalization of the methods, the best performing prediction models for Ground EMS travel times explained a substantial portion of variation in drive times to location and to hospital (R2 0.79 and 0.70 respectively), and less for helicopter flight times (R2 0.46 and 0.38 respectively). Mean average percentage error was 18-20% for all investigated estimation techniques and time intervals.\n\n**CONCLUSION**: Integrating tools based on the open-source code provided with this study has the potential to improve the ability of dispatchers to estimate relative travel times and assess the potential time benefit of directing the most appropriate resources to a given patient.",
-      "journal": "Scand J Trauma Resusc Emerg Med",
-      "authors": [
-        "Spangler D",
-        "Sheffield J",
-        "Alm J",
-        "Smekal D",
-        "Tenhunen J",
-        "Tenhunen AB"
-      ],
-      "date": "2026 Nov 02",
-      "doi": "10.1016/j.amj.2023.07.005",
-      "tier": "core",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42989366/"
-    },
-    {
-      "pmid": "42988654",
-      "title": "The association of ABO Rh blood groups with 30-day mortality following traumatic injury - A retrospective observational study in the East of England.",
-      "abstract": "**BACKGROUND**: ABO and RhD antigens are expressed on the surface of red blood cells; ABO antigens are also expressed on the surface of endothelial and some epithelial cells. Associations between ABO blood groups and disease have been reported in numerous areas of medicine. Recently there have been conflicting reports of an association between blood group O and mortality following trauma, none of which examine a combination of ABO and RhD groups. The aim of our study was to identify associations between all ABO RhD groups and trauma mortality.\n\n**METHODS**: A retrospective analysis of trauma patients \u2265\u202f16-years-old admitted to the East of England Major Trauma Centre, and who were included in the Trauma, Audit, & Research Network (TARN) database, 2016-2019. The primary outcome was a comparison of 30-day all-cause mortality between all eight ABO RhD groups. Secondary outcomes included injury pattern analysis on outcome.\n\n**RESULTS**: 4188 patients were included; median age 59.3 [IQR 39.0-77.9] years old, and 2634 (62.9%) were male. The median injury severity score was 19.0 [10.0-25.0]. 30-day mortality was 9.3%, and there were significant differences in mortality across groups (p\u202f=\u202f0.0094). O negative was associated with greater 30-day mortality compared to all other seven ABO RhD groups combined: 15.1% vs 8.8%; relative risk (RR) 1.7 (95%CI 1.3-2.2), p\u202f=\u202f0.0002.\n\n**CONCLUSIONS**: In this UK study we have demonstrated that blood group O negative is associated with a greater risk of 30-day all-cause mortality in undifferentiated trauma patients. Future trauma studies should consider including ABO RhD blood group as a baseline characteristic to ensure this does not confound results.",
-      "journal": "Injury",
-      "authors": [
-        "Li J",
-        "Bell R",
-        "Basheer B",
-        "Boyle A",
-        "Barnard E",
-        "Bowman J",
-        "Barrett L"
-      ],
-      "date": "2026 Oct 31",
-      "doi": "10.1016/j.injury.2026.113856",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Systems/QI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "traumatic",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "major trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "injury severity",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        },
-        {
-          "keyword": "trauma centre",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        },
-        {
-          "keyword": "trauma mortality",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42988654/"
-    },
-    {
-      "pmid": "42988384",
-      "title": "Thoracic epidural versus paravertebral blockade for reducing chronic post-thoracotomy pain (TOPIC-2): open label, parallel group, superiority, multicentre, randomised controlled trial.",
-      "abstract": "**OBJECTIVES**: To evaluate the effectiveness of paravertebral blockade versus thoracic epidural during the perioperative period in reducing chronic post-thoracotomy pain.\n\n**DESIGN**: Open label, parallel group, superiority, multicentre, randomised controlled trial.\n\n**SETTING**: 15 thoracic centres in the UK.\n\n**PARTICIPANTS**: Adult patients undergoing thoracotomy randomised (1:1) to either paravertebral blockade or thoracic epidural using a web based service between January 2019 and September 2023.\n\n**INTERVENTIONS**: Participants in the paravertebral group received three single-shot paravertebral injections of local anaesthetic before incision \n\n**MAIN OUTCOME MEASURE**: The primary outcome was incidence of chronic post-thoracotomy pain at six months after randomisation, defined as a 100 mm visual analogue score greater than or equal to 40 mm (indicating moderate pain) when considering worst chest pain over the past week. Secondary outcomes included acute pain (visual analogue score of 100 mm) and complications.\n\n**RESULTS**: 770 patients were enrolled, of which 428 (56%) were male (mean (standard deviation, SD) age 66.6 (11.0) years). After 33 exclusions of patients after randomisation who did not proceed to thoracotomy, 737 remained in the modified intention-to-treat population (364 in the paravertebral group, 373 in the epidural group). Six months after randomisation, 59 (22%) of 272 participants in the paravertebral group and 47 (16%) of 292 participants in the epidural group developed chronic post-thoracotomy pain (adjusted risk ratio 1.32 (95% confidence interval (CI) 0.93 to 1.86), adjusted risk difference 0.05 (95% CI -0.01 to 0.11), P=0.12). During the acute phase, worst and average pain was greater on day 1 with paravertebral blockade (adjusted mean difference 7.7 mm (95% CI 2.8 to 12.5 mm) and 7.0 mm (95% CI 2.7 to 11.2 mm), respectively), but no different on days 2-3. Hypotension was less common in the paravertebral group than the epidural group (12% \n\n**CONCLUSIONS**: Paravertebral blockade did not reduce chronic post-thoracotomy pain at six month follow-up compared to thoracic epidural. Thoracic epidural provided marginally better acute pain relief one day after the operation, but showed no difference thereafter. Postoperative complications were comparable between groups. The findings support the ongoing use of both techniques.\n\n**TRIAL REGISTRATION**: ClinicalTrials.gov NCT03677856.",
-      "journal": "BMJ",
-      "authors": [
-        "Shelley B",
-        "Middleton L",
-        "Boyles R",
-        "Gilbert M",
-        "Goebel A",
-        "Goldsmith I",
-        "Grant S",
-        "Jackson L",
-        "Javed M",
-        "Kumar S",
-        "Marczin N",
-        "McCall P",
-        "Mehta R",
-        "Melody T",
-        "Naidu B",
-        "Rathinam S",
-        "Summers H",
-        "Szentgyorgyi L",
-        "Tearne S",
-        "Watkins B",
-        "Wilson M",
-        "Worrall A",
-        "Yeung J",
-        "Smith FG"
-      ],
-      "date": "2026 Nov 05",
-      "doi": "10.1136/bmj-2026-101114",
-      "tier": "filtered",
-      "topics": [
-        "Thoracic"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "thoracotomy",
-          "strength": "strong",
-          "topic": "Thoracic"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42988384/"
-    },
-    {
-      "pmid": "42987463",
-      "title": "Is surgeon technique a modifiable risk factor for heterotopic ossification after posterior acetabular fracture fixation? A multi-surgeon study.",
-      "abstract": "**INTRODUCTION**: Heterotopic ossification (HO) is a well-recognized complication following operative fixation of acetabular fractures through a posterior approach. Established risk factors largely reflect nonmodifiable patient and injury characteristics. Whether surgeon-controlled aspects of operative technique influence HO remains poorly defined. The purpose of this study was to determine if the individual surgeon and specific technique variables are associated with HO after accounting for established patient and injury factors.\n\n**METHODS**: We retrospectively reviewed 1292 patients who underwent acetabular fracture fixation through a Kocher-Langenbeck approach at two Level 1 trauma centers between 2010 and 2025 by 14 fellowship-trained orthopaedic traumatologists. Patients receiving any form of HO prophylaxis were excluded. Four surgeon-controlled variables were examined: aggressiveness of gluteus minimus debridement, trochanteric osteotomy, thrombin gel use, and closed suction drainage. HO was graded on final radiographs by two independent reviewers using the Brooker classification, with third-reader adjudication for disagreements, and categorized as little-to-no (grade 0-I), moderate (grade II), or severe (grade III-IV). Mixed-effects logistic regression models with surgeon as a random effect were used to assess the associations between patient, injury, and surgeon-controlled technique variables, as well as the individual surgeon, with severe and moderate HO formation.\n\n**RESULTS**: Little-to-no HO occurred in 1132 patients (87.6%), moderate HO in 96 (7.4%), and severe HO in 64 (5.0%). Aggressive gluteus minimus debridement was not associated with HO severity. For severe HO, the surgeon did not contribute meaningfully to model performance, and no surgeon-controlled technique variables were significant; severe head injury, mechanical ventilation beyond 72\u202fh, African-American race, and dual surgical approaches were associated with severe HO. For moderate HO, the surgeon contributed moderately, and both trochanteric osteotomy (odds ratio [OR] 3.7, 95% confidence interval [CI] 1.1-12) and closed suction drainage (OR 1.8, 95% CI 1.0-3.1) were associated with increased odds of moderate HO.\n\n**CONCLUSION**: Severe HO following posterior acetabular fracture fixation is predominantly driven by patient and injury characteristics rather than surgeon technique. Aggressive gluteus minimus debridement does not appear to reduce HO risk, and prevention efforts should prioritize patient-level risk stratification.",
-      "journal": "Injury",
-      "authors": [
-        "Kumar DS",
-        "Luther L",
-        "Schaffer NE",
-        "Litten RM",
-        "Traven SA",
-        "Moore RS",
-        "Moreno-Diaz AF",
-        "Velasco-Castro J",
-        "Maxson R",
-        "Sumpter AE",
-        "Agarwal A",
-        "Boyce RH",
-        "Collinge CA",
-        "Evans JM",
-        "Jahangir AA",
-        "Johnson JP",
-        "Mir HR",
-        "Perdue AM",
-        "Quade JH",
-        "Sethi MK",
-        "Spitler C",
-        "Stinner DJ",
-        "Tatman LM",
-        "Mitchell PM"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113874",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "TBI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "head injury",
-          "strength": "weak",
-          "topic": "TBI"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42987463/"
-    },
-    {
-      "pmid": "42987442",
-      "title": "Association between mechanical ventilation with positive end-expiratory pressure and outcomes in out-of-hospital cardiac arrest.",
-      "abstract": "**AIM**: The effect of positive end-expiratory pressure (PEEP) during intermittent positive pressure ventilation in patients undergoing cardiopulmonary resuscitation (CPR) on outcome is unknown. The aim of this study was to evaluate the association between the use of PEEP during cardiopulmonary resuscitation and clinical outcomes in out-of-hospital cardiac arrest (OHCA) patients.\n\n**METHODS**: We conducted a single-centre observational cohort study using a retrospective analysis of data collected prospectively within a dedicated research registry of adult OHCA patients managed by a physician-staffed prehospital emergency medical team. All included patients were intubated and ventilated either with mechanical ventilation using PEEP or with manual ventilation without PEEP. Intratracheal pressure was continuously recorded via a catheter connected to a portable device, allowing objective verification of PEEP application and ventilation rate. The association between mechanical ventilation with PEEP use and clinical outcomes was evaluated using multivariable logistic regression adjusted for relevant confounders.\n\n**RESULTS**: 362 patients were included, with a median age of 65\u202fyears (54-79), of whom 250 (69.1%) were male. Median ventilation rate was 15 breaths/min (10-19). Of all patients, 149 (41.2%) achieved Return Of Spontaneous Circulation (ROSC) and 31 (8.6%) survived to hospital discharge. The adjusted odds ratio (OR) of mechanical ventilation with PEEP for achieving ROSC was 1.58 (95% CI 1.01-2.50, p\u202f=\u202f0.048). The unadjusted OR of mechanical ventilation with PEEP for survival to hospital discharge was 2.22 (95% CI 1.03-4.78; p\u202f=\u202f0.037).\n\n**CONCLUSION**: The use of mechanical ventilation with PEEP during CPR in OHCA patients was associated with higher likelihood of ROSC.",
-      "journal": "Am J Emerg Med",
-      "authors": [
-        "Duchatelet C",
-        "Tackaert T",
-        "Vanwulpen M",
-        "Hachimi-Idrissi S"
-      ],
-      "date": "2026 Oct 31",
-      "doi": "10.1016/j.ajem.2026.10.026",
-      "tier": "filtered",
-      "topics": [
-        "Prehospital"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "prehospital",
-          "strength": "weak",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42987442/"
-    },
-    {
-      "pmid": "42987231",
-      "title": "Calcium in trauma resuscitation: Transfusion volume or measurement-guided replacement?",
-      "abstract": "",
-      "journal": "J Trauma Acute Care Surg",
-      "authors": [
-        "Hibberd O",
-        "Karageorgos S"
-      ],
-      "date": "2026 Nov 05",
-      "doi": "10.1097/TA.0000000000005230",
-      "tier": "core",
-      "topics": [
-        "General Trauma",
-        "Prehospital"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "trauma resuscitation",
-          "strength": "strong",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42987231/"
-    },
-    {
-      "pmid": "42987225",
-      "title": "PIEZO1 activation alters membrane remodeling and aggregability of stored red blood cells.",
-      "abstract": "**BACKGROUND**: Transfused red blood cells (RBCs) actively contribute to post-injury hemostasis due to surface phosphatidylserine (PS) exposure. We hypothesized that storage sensitizes erythrocytes to the PIEZO1-induced, calcium\u2011dependent, PS externalization through calcium and protein kinase C (PKC) dependent activation of the phospholipid scramblase TMEM16F.\n\n**METHODS**: Five units of type O whole blood were obtained for analysis at days 21 and 42 of storage. RBC PS was quantified by annexin V staining on flow cytometry at increasing extracellular CaCl\u2082 concentrations (0, 0.5, 1.0, 2.0, and 5.0\u00a0mmol/L), with and without the PIEZO1 agonist Yoda1 (0.2\u00a0\u03bcM), PKC agonist Phorbol 12-myristate 13-acetate (PMA; 6\u00a0\u03bcM) and antagonist chelerythrine chloride (CC; 10\u00a0\u03bcM), and the TMEM16 family inhibitor niclosamide (2\u00a0\u03bcM). RBC aggregometry was assessed by multiplate. Data were analyzed by analysis of variance and mixed-effects modeling.\n\n**RESULTS**: PS exposure increased in a Ca\u00b2\u207a\u2011dependent manner in both day 21 and 42 RBCs (p<0.001). PIEZO1 stimulation enhanced this response to a greater extent in day 42 RBCs, with greater change in PS at 1\u00a0mmol/L (2.21% vs. -0.44%, p=0.021), 2\u00a0mmol/L (7.36% vs. 0.53%, p<0.001), and 5\u00a0mmol/L (12.09% vs. 6.40%, p<0.001) CaCl2. Compared with calcium alone, Yoda1 and PMA (+61.3%, p<0.001 for both) produced similar increases in PS externalization, whereas PKC inhibition (-45.6%, p=0.009) and TMEM16F inhibition (-4.6%, p=0.99) negated the PIEZO1 response. Yoda1 agonism preserved RBC aggregability after 42 days of storage (51.2\u00b139.0 vs. 2.0\u00b13.5 area under the curve, p<0.001).\n\n**CONCLUSION**: Storage sensitizes RBCs to PIEZO1-mediated, calcium-dependent, PS externalization through PKC- and TMEM16F-dependent signaling. Given its endogenous mechanosensitive properties, pharmacologic PIEZO1 activation highlights a potential mechanism by which mechanical stress encountered during trauma and transfusion through the injured microcirculation may promote erythrocyte phospholipid membrane remodeling and aggregability, contributing to the procoagulant activity of transfused RBCs.",
-      "journal": "J Trauma Acute Care Surg",
-      "authors": [
-        "Wetmore GC",
-        "Wattley LJ",
-        "Becker ER",
-        "Beyeler JT",
-        "Moore AN",
-        "Buisson EM",
-        "Pritts TA",
-        "Goodman MD"
-      ],
-      "date": "2026 Nov 05",
-      "doi": "10.1097/TA.0000000000005224",
-      "tier": "core",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42987225/"
-    },
-    {
-      "pmid": "42987187",
-      "title": "Persistent gaps in health-related quality of life measures for older adult trauma patients: A systematic review.",
-      "abstract": "**BACKGROUND**: Older adults experience persistent functional and psychosocial consequences after trauma, but it remains unclear whether commonly used health-related quality of life (HRQoL) instruments adequately measure recovery in this population. This systematic review appraised psychometric evidence and risk of bias for HRQoL instruments used in United States trauma cohorts that included adults aged 65 years or older.\n\n**METHODS**: MEDLINE, EMBASE, and CINAHL were searched from inception through January 28, 2026. Two reviewers independently screened studies and extracted data. Risk of bias was evaluated using an adapted Risk of Bias in Non-randomized Studies-of Interventions (ROBINS-I) assessment. Studies evaluating an HRQoL instrument as the target measure underwent Consensus-based Standards for the Selection of Health Measurement Instruments (COSMIN) Risk of Bias assessment for each reported measurement property. Results were rated as sufficient, insufficient, or indeterminate and synthesized by instrument.\n\n**RESULTS**: Of 17,195 records, 19 studies were included. Studies most often examined isolated orthopedic trauma (n=7, 36.8%), spinal cord injury (n=6, 31.6%), other injury populations (n=3, 15.8%), polytrauma or systemic injury (n=2, 10.5%), and burns (n=1, 5.3%). Frequently evaluated domains included physical functioning (n=16), emotional or mental health (n=13), overall life satisfaction (n=13), social functioning (n=11), and physical symptoms (n=10). Although all studies used at least one previously developed patient-reported measure, none explicitly adapted or comprehensively validated an eligible HRQoL instrument for older adult trauma patients. Ten studies evaluated a target HRQoL instrument, contributing 33 COSMIN measurement property assessments: 19 sufficient, 10 indeterminate, and 4 insufficient. Overall risk of bias was low in six studies, moderate in eight, serious in three, and unclear in two.\n\n**CONCLUSIONS**: Existing studies show that HRQoL instruments have been used in trauma cohorts including older adults, but they do not establish validity for older adult trauma patients specifically. Future studies should evaluate promising instruments in cohorts designed around older adults' recovery priorities and clinical characteristics after trauma.\n\n**LEVEL OF EVIDENCE**: Systematic Review; Level III.",
-      "journal": "J Trauma Acute Care Surg",
-      "authors": [
-        "Haines KL",
-        "Park E",
-        "Shin GJ",
-        "Swain S",
-        "Fontenot T",
-        "Lin S",
-        "Singhania S",
-        "Khan A",
-        "Grisel B",
-        "Cantrell S",
-        "Freeman J",
-        "Tripoli T",
-        "Agarwal S",
-        "Cox CE",
-        "Schmader K",
-        "Corneli A",
-        "Reeve BB"
-      ],
-      "date": "2026 Nov 05",
-      "doi": "10.1097/01.BRS.0000062007.95197.08",
-      "tier": "core",
-      "topics": [
-        "General Trauma",
-        "Orthopaedic",
-        "Spine"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "polytrauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "spinal cord injury",
-          "strength": "weak",
-          "topic": "Spine"
-        },
-        {
-          "keyword": "orthopaedic trauma",
-          "strength": "weak",
-          "topic": "Orthopaedic"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42987187/"
-    },
-    {
-      "pmid": "42987173",
-      "title": "Blood-Based Biomarkers and Traumatic Intracranial Hypertension: A Transforming Research and Clinical Knowledge in Traumatic Brain Injury Study.",
-      "abstract": "**BACKGROUND AND OBJECTIVES**: The role of blood-based biomarkers in guiding the acute management of patients with established traumatic brain injury is unclear. We sought to determine whether concentrations of glial fibrillary acid protein (GFAP) or ubiquitin C-terminal hydrolase L1 (UCH-L1) on hospital day 1 are associated with intracranial pressure (ICP) and therapeutic intensity level (TIL).\n\n**METHODS**: We conducted a retrospective cohort study using the Transforming Research and Clinical Knowledge in Traumatic Brain Injury data set, including patients age 17 years and older with traumatic brain injury and invasive ICP monitoring, excluding those undergoing decompressive craniectomy on admission. Patients were stratified into biomarker quartiles, and the relationships with ICP and TIL were analyzed descriptively. Multivariable linear regressions were performed to test the hypothesis that GFAP and UCH-L1 concentrations were independently associated with ICP and TIL after adjusting for a priori defined covariates.\n\n**RESULTS**: Two hundred twenty-nine patients with a median age of 39 years (IQR 26-56) were included. Geometric mean concentrations for GFAP and UCH-L1 were 4423 and 989 pg/mL, respectively. Patients in the lowest GFAP quartile had a median of 7.3% of ICP readings >22 mm Hg vs 23.2% in the highest quartile (P < .001); secondary decompressive craniectomy was performed in 16% of the lowest quartile, compared with 39% of the highest quartile (P = .008). After adjusting for covariates, GFAP was significantly associated with ICP burden (B = 8.05, P = .014) and median TIL over 5 days (B = 1.65, P = .009). No significant relationship was seen for UCH-L1.\n\n**CONCLUSION**: Day 1 blood concentration of GFAP is associated with elevated ICP and may be a useful adjunct when risk-stratifying patients for intracranial hypertension.",
-      "journal": "Neurosurgery",
-      "authors": [
-        "Bonow RH",
-        "Temkin N",
-        "Barber J",
-        "Foreman B",
-        "Baird-Daniel E",
-        "Kelly-Hedrick M",
-        "Buckley RT",
-        "Mac Donald CL",
-        "Chesnut RM",
-        "Korley FK",
-        "Diaz-Arrastia RR",
-        "Puccio A",
-        "Okonkwo DO",
-        "Robertson CS",
-        "Manley GT"
-      ],
-      "date": "2026 Nov 05",
-      "doi": "10.1227/neu.0000000000004266",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "TBI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "traumatic",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "traumatic brain injury",
-          "strength": "strong",
-          "topic": "TBI"
-        },
-        {
-          "keyword": "decompressive craniectomy",
-          "strength": "weak",
-          "topic": "TBI"
-        },
-        {
-          "keyword": "ICP monitoring",
-          "strength": "weak",
-          "topic": "TBI"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42987173/"
-    },
-    {
-      "pmid": "42983831",
-      "title": "Severity and resource utilisation among trauma patients undergoing trauma team activation in four Danish trauma units: a prospective cohort study.",
-      "abstract": "**BACKGROUND**: Evidence on trauma epidemiology and outcomes largely originates from major trauma centres, while data from regional trauma units remain limited. The aim of this study was to describe the epidemiology, management, and outcomes of patients undergoing trauma team activation in the trauma units of Region Zealand, Denmark.\n\n**METHODS**: We conducted a prospective multicentre observational study across four regional trauma units in Region Zealand, Denmark, between 1 March 2024 and 28 February 2025. All consecutive patients undergoing trauma team activation were included. Data included demographics, injury mechanisms, injury severity, in-hospital management, and mortality. Analyses were descriptive.\n\n**RESULTS**: A total of 1611 patients were included. Median age was 38\u2009years [IQR 20-58], and 60.5% were male. The most common injury mechanisms were traffic-related injuries (53%), falls (22%), and equestrian-related accidents (13%). Median Injury Severity Score was 1 [IQR 0-5] and 94% had Injury Severity Score\u2009<\u200916. Secondary transfer to a major trauma centre occurred in 3.8% of cases, and 90-day mortality was 2.6%. Trauma admissions occurred predominantly outside regular daytime workflow, with a peak in the late afternoon and early evening. Median TTA duration was 58\u2009minutes [IQR 43-76] and CT imaging was performed in 86.7% of cases. Following trauma team activation, 55.2% of patients were discharged directly and 4.6% required intensive care unit admission.\n\n**CONCLUSIONS**: Most patients undergoing trauma team activation in regional trauma units had minor injuries, were discharged directly from the emergency department, and infrequently required intensive care unit admission or secondary transfer. Despite this, trauma team activation had a median duration around one hour and showed marked diurnal variation, with a peak in the late afternoon and early evening when staffing and clinical resources are typically more limited. These findings highlight opportunities to optimise trauma team activation criteria and organisational structures to better align resource utilisation with patient acuity.\n\n**TRIAL REGISTRATION**: Not applicable.",
-      "journal": "Scand J Trauma Resusc Emerg Med",
-      "authors": [
-        "M\u00f8ller TP",
-        "Ipsen E\u00d8",
-        "Thiele-Nygaard AE",
-        "Lauritzen ER",
-        "King S",
-        "Andersen IL",
-        "Engelund OH",
-        "Andersen JH",
-        "Jensen HR",
-        "Larsen TG",
-        "Rokamp KZ",
-        "Medici RB",
-        "Danker JK",
-        "H\u00e4gi-Pedersen D"
-      ],
-      "date": "2026 Aug 08",
-      "doi": "10.1016/j.jemermed.2025.03.003",
-      "tier": "core",
-      "topics": [
-        "General Trauma",
-        "Prehospital",
-        "Systems/QI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "major trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "injury severity",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        },
-        {
-          "keyword": "trauma centre",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        },
-        {
-          "keyword": "trauma team",
-          "strength": "strong",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42983831/"
-    },
-    {
-      "pmid": "42983577",
-      "title": "Physiological determinants of piperacillin and cefazolin clearance in septic and trauma patients.",
-      "abstract": "**BACKGROUND**: Physiological alterations in patients with sepsis and trauma can influence antibiotic clearance, yet reliable predictors remain poorly defined. We aimed to investigate the determinants of piperacillin and cefazolin clearance in these populations to identify bedside indicators of subtherapeutic exposure.\n\n**METHODS**: Prospective physiological and pharmacokinetic study in patients receiving piperacillin/tazobactam for sepsis or prophylactic cefazolin post-trauma. Patients also received intravenous sinistrin. Intensive pharmacokinetic sampling, cardiac output (CO) monitoring and four urinary creatinine clearance (\n\n**RESULTS**: We enrolled 49 septic and 28 trauma patients. Trauma patients were younger (33.5 vs. 46.5 years) and had higher \n\n**CONCLUSIONS**: In sepsis, low sickness severity and a hyperdynamic state with high cardiac output lead to increased ",
-      "journal": "Crit Care",
-      "authors": [
-        "Ulldemolins M",
-        "Abdul-Aziz MH",
-        "Hern\u00e1ndez-Mitre MP",
-        "Mohd Sazlly Lim S",
-        "Udy AA",
-        "Colmenero M",
-        "Kruger P",
-        "Kirkpatrick CMJ",
-        "Roberts MS",
-        "Wallis SC",
-        "Paterson DL",
-        "Lipman J",
-        "Roberts JA"
-      ],
-      "date": "2026 Aug 06",
-      "doi": "10.1007/BF01709751",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42983577/"
-    },
-    {
-      "pmid": "42983565",
-      "title": "Eleven questions on Hantavirus cardiopulmonary syndrome management in the ICU.",
-      "abstract": "Hantavirus cardiopulmonary syndrome (HCPS) due to Andes virus (ANDV) is a fulminant yet potentially reversible cause of respiratory and circulatory failure requiring timely critical care. This article addresses eleven practical questions on ICU management, drawing on clinical experience and research from the Chilean healthcare system. The recommendations cover early recognition, diagnostic workup, haemodynamic monitoring, cautious fluid and vasoactive support, respiratory management, VA-ECMO referral, daily ICU care, recovery, common pitfalls, and therapies with limited evidence. Because no antiviral or immunomodulatory therapy has consistently improved outcomes, survival relies on early suspicion, physiology-guided supportive care, and rapid escalation to ECMO-capable centres when severe cardiopulmonary failure develops.",
-      "journal": "Crit Care",
-      "authors": [
-        "Pavez N",
-        "Fern\u00e1ndez P",
-        "Ferr\u00e9s M",
-        "Retamal J",
-        "Reyes LF",
-        "Kattan E",
-        "Bruhn A"
-      ],
-      "date": "2026 Aug 09",
-      "doi": "10.1002/jmv.26930",
-      "tier": "filtered",
-      "topics": [
-        "Cardiac Arrest"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "ECMO",
-          "strength": "weak",
-          "topic": "Cardiac Arrest"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42983565/"
     }
   ]
 }
