@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T02:09:47.107098Z",
-  "total_articles": 190,
+  "generated": "2026-12-06T01:21:14.335426Z",
+  "total_articles": 192,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -378,6 +378,75 @@
     "Cochrane Database Syst Rev": "filtered"
   },
   "articles": [
+    {
+      "pmid": "43140182",
+      "title": "Fatalities in Swedish mountains.",
+      "abstract": "**BACKGROUND**: The incidence of fatalities in Swedish mountains appears to be on the rise, and a similar trend has been observed in other mountainous countries, e.g. Italy. Previous investigations of fatalities in mountains have mainly drawn their conclusions from police and rescue registry data, rather than from medical or autopsy data. Thus, knowledge of causal medical factors for mountain fatalities is lacking. The aim of this study is to describe causes of death according to autopsy reports from Swedish mountain incidents between 2018 and 2023, to form a basis for future preventive measures.\n\n**METHODS**: A descriptive retrospective study was conducted on search and rescue data from the Swedish Police Registry on Mountain Rescue concerning Swedish Mountain Rescue Services missions resulting in fatalities, between 2018 and 2023 in the counties of Norrbotten, V\u00e4sterbotten, J\u00e4mtland and Dalarna, and of all available autopsy reports from these cases.\n\n**RESULTS**: There were 46 fatalities in the mountains in the specified period, with autopsy reports available for 26 of the cases. According to these 26 autopsy reports, drowning (n = 7) and traumatic injuries (n = 7) were the predominant causes of death in the Swedish mountains during this period, followed by suffocation (n = 4), hypothermia (n = 4), disease (n = 3) and intoxication (n = 1). Males accounted for 25 of the 26 fatalities. In half (n = 13) of all fatalities, the individual was alone when the fatal event occurred.\n\n**CONCLUSION**: The results of this study indicate that several preventive measures such as life jackets and alcohol ignition interlocks on snowmobiles could be beneficial for saving lives in the Swedish mountains. Additional autopsies of mountain fatalities are needed to identify clinically relevant medical conditions and injury patterns. Conclusions should be drawn with caution, as the sample is limited.\n\n**TRIAL REGISTRATION**: N/A.",
+      "journal": "Scand J Trauma Resusc Emerg Med",
+      "authors": [
+        "J\u00e4hnke G",
+        "Malmsborg R",
+        "Hylander J",
+        "Bj\u00f6rnstig J",
+        "Westman A"
+      ],
+      "date": "2026 Nov 18",
+      "doi": "10.1016/S0140-6736(00)01021-7",
+      "tier": "core",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "drowning",
+          "strength": "weak",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43140182/"
+    },
+    {
+      "pmid": "43140161",
+      "title": "Triple innovations in acute critical illness management: integrating AI early warning, precision biomarkers, and telemedicine.",
+      "abstract": "**BACKGROUND**: Emergency medicine, as a critical component of the modern healthcare system, is tasked with the rapid diagnosis and treatment of patients with acute critical illnesses and time-sensitive medical emergencies. However, traditional emergency management models face numerous challenges, including disease complexity, uneven resource allocation, and time sensitivity.\n\n**MAIN BODY**: In recent years, artificial intelligence (AI), precision medicine, and telemedicine have driven substantial innovation in acute critical illness management. AI early-warning systems integrate multisource data to support risk stratification across time-sensitive cardiovascular, infectious, traumatic, and toxicological conditions. Precision biomarker testing can accelerate diagnosis and inform targeted treatment, while multimarker strategies may improve diagnostic discrimination. Telemedicine, including 5G-enabled emergency networks and longitudinal management loops, can extend specialist expertise across prehospital, emergency department, and inpatient settings.\n\n**CONCLUSIONS**: Despite these advances, implementation remains constrained by limited prospective validation, variable actionability, workflow integration, interoperability, and equity. This narrative review examines how AI early warning, precision biomarkers, and telemedicine can be integrated across acute critical illness management, with emphasis on cardiovascular and cerebrovascular emergencies, infectious diseases, trauma, and poisoning, and identifies priorities for clinically meaningful evaluation.",
+      "journal": "Scand J Trauma Resusc Emerg Med",
+      "authors": [
+        "Liu R",
+        "Wang J"
+      ],
+      "date": "2026 Sep 14",
+      "doi": "10.1001/jamasurg.2024.0429",
+      "tier": "core",
+      "topics": [
+        "General Trauma",
+        "Prehospital"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "prehospital",
+          "strength": "weak",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43140161/"
+    },
     {
       "pmid": "43132669",
       "title": "External validation of the Burn Mortality Prediction, Abbreviated Burn Severity Index, Baux and revised Baux scores in adults with major burns.",
