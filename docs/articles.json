@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T01:21:14.335426Z",
-  "total_articles": 192,
+  "generated": "2026-12-07T01:37:42.963559Z",
+  "total_articles": 196,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -378,6 +378,210 @@
     "Cochrane Database Syst Rev": "filtered"
   },
   "articles": [
+    {
+      "pmid": "43144441",
+      "title": "Defying expiration: plasma rescued from expiring whole blood retains hemostatic function during storage.",
+      "abstract": "**INTRODUCTION**: Implementation of whole blood for trauma resuscitation may be limited by inventory concerns about the relatively short storage period. We hypothesized that plasma rescued from expired whole blood would maintain coagulation potential during subsequent storage.\n\n**METHODS**: After IRB approval, human whole blood units stored in CPD were centrifuged to produce standard plasma that was frozen (FFP) or liquid plasma. Aliquots were stored as whole blood for 21 days before plasma separation to generate rescued FFP and liquid plasma. Standard and rescued plasma was stored for an additional 21 days for 42 days of total storage. Thrombin generation was assessed by calibrated automated thrombogram, coagulation potential by rotational thromboelastometry (ROTEM), microvesicle accumulation by flow cytometry, and coagulation factors by immunoassay. Endothelial response was evaluated by real-time cell impedance analysis and supernatant cytokine measurements on days 1, 21, and 42 of plasma storage.\n\n**RESULTS**: Rescued plasma was comparable to standard plasma with similar coagulation potential. Rescued plasma stored as FFP exhibited higher peak thrombin on day 21 (154.1\u00b150.2\u00a0nM vs. 76.6\u00b116.06\u00a0nM, p<0.05) and 42 of storage (250.1\u00b130.7\u00a0nM vs. 115.2\u00b126.0\u00a0nM, p<0.05). ROTEM analysis demonstrated similar coagulation function in rescued plasma, with shorter clotting time and higher alpha angles in NATEM assays when compared with standard plasma. In addition, rescued plasma contained higher concentrations of erythrocyte- and platelet-derived microvesicles and increased tissue factor-bearing microvesicles, while key coagulation factor concentrations remained unchanged. The endothelial response to rescued plasma demonstrated increased cellular impedance despite some increase in inflammatory activation.\n\n**CONCLUSIONS**: Our data demonstrate that plasma rescued from expiring whole blood retains hemostatic function and may provide a practical strategy to reduce whole blood product waste while expanding plasma availability for trauma resuscitation.\n\n**STUDY TYPE**: Original research, laboratory study.\n\n**LEVEL OF EVIDENCE**: Laboratory study; Level II.",
+      "journal": "J Trauma Acute Care Surg",
+      "authors": [
+        "Moore AN",
+        "Wattley L",
+        "Wetmore G",
+        "Buisson E",
+        "Beyeler J",
+        "Schuster R",
+        "Goodman MD",
+        "Pritts TA"
+      ],
+      "date": "2026 Dec 02",
+      "doi": "10.1097/TA.0000000000005254",
+      "tier": "core",
+      "topics": [
+        "General Trauma",
+        "Haemorrhage",
+        "Prehospital"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "ROTEM",
+          "strength": "weak",
+          "topic": "Haemorrhage"
+        },
+        {
+          "keyword": "blood product",
+          "strength": "weak",
+          "topic": "Haemorrhage"
+        },
+        {
+          "keyword": "trauma resuscitation",
+          "strength": "weak",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43144441/"
+    },
+    {
+      "pmid": "43143424",
+      "title": "Incidence and predictors of long-term opioid prescription in adult survivors of traumatic injuries: A retrospective, multi-centre, observational data linkage study.",
+      "abstract": "**INTRODUCTION**: The aim was to investigate the incidence and predictors for long-term opioid prescription in adult survivors of traumatic injuries. The secondary aim was to investigate incidence and predictors for continuous long-term opioid prescription in a subgroup of opioid na\u00efve survivors of traumatic injuries.\n\n**METHODS**: A retrospective, multi-centre, observational data linkage study design was used. All patients aged \u2265\u202f18 years, with a primary diagnosis of traumatic injury admitted to hospital between January 2010 and December 2022, alive at 720-days post-injury were included. Patient and injury characteristics, demographic and clinical care processes were investigated. Multivariable logistic regression analysis was used to investigate predictors of long-term opioid prescription.\n\n**RESULTS**: A total of 166,127 patients were included, of which 51% were female, with a median age of 53 years. 24% of patients were prescribed at least one opioid and 7% had opioids prescribed continuously during the follow-up period. In opioid na\u00efve patients, 1.3% (1853 / 141,485) were reported to have continuous opioid prescriptions during the 720-days post-injury, of which 58.7% were female with a median age of 61 years. A number of predictors for long-term opioid prescription in adult survivors of traumatic injuries and an opioid na\u00efve sub-group were reported.\n\n**CONCLUSIONS**: Our findings suggest that pre-injury and demographic variables influence long-term opioid prescription, lasting up to two years post-hospital discharge. Whilst not all predictors reported are modifiable, the results provide important information that can guide targeted follow-up care. With increased understanding of the negative outcomes associated with long-term opioid use, there is an urgent need to reduce their use in patients surviving traumatic injuries.",
+      "journal": "Injury",
+      "authors": [
+        "Battle C",
+        "Walters A"
+      ],
+      "date": "2026 Dec 03",
+      "doi": "10.1016/j.injury.2026.113964",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "strong",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43143424/"
+    },
+    {
+      "pmid": "43142941",
+      "title": "Scooter-related trauma: Age differences, fracture patterns, and hospital payment burden.",
+      "abstract": "**BACKGROUND**: Scooter injuries span different age groups and mechanisms, but trauma-center burden varies by device. We assessed age, injury patterns, and estimated inpatient payments.\n\n**METHODS**: This retrospective cohort used 2017-2024 National Trauma Data Bank (NTDB) records. External-cause codes identified kick-scooter rider falls, other-mechanism kick-scooter injuries, and standing electric-scooter or micro-mobility injuries; skateboards and longboards were not included. Age comparisons used 2021-2024, when all codes were available. Outcomes included fractures, traumatic brain injury (TBI), admission, and Medicare-allowed inpatient payments (the US federal insurer's allowed amount, not total cost) estimated in 2024 US dollars with a random principal diagnosis.\n\n**RESULTS**: Among 9369,420 NTDB admissions, 20,647 scooter-related encounters were identified; 11,058 (53.6%) involved the electric scooter or micro-mobility category. Patients in this category were older than those with kick-scooter rider falls (median 31 vs 11 years; Hodges-Lehmann difference, 15 years; 95% CI, 14-15; P\u202f<\u202f.001). Overall, 16,541 patients (80.1%) sustained fractures, 5703 (27.6%) sustained TBI, and 15,829 (76.7%) were admitted. Median age in other-mechanism kick-scooter injuries increased 2.80 years annually (95% CI, 1.90-3.71; Holm-adjusted P\u202f<\u202f.001). Upper-extremity fractures predominated in kick-scooter rider falls (48.0% of fracture cases) and electric scooter or micro-mobility injuries (36.0%). The median estimated Medicare-allowed payment was $14,518 per admitted encounter (interquartile range, $9340-18,298). Payments totaled $275.7 million ($255.3-287.7 million across the assumptions we tested), including $77.3 million in 2024. Recorded encounters rose from 655 (2017) to 5666 (2024); prespecified tests did not establish significant encounter-rate or payment trends after multiplicity correction.\n\n**CONCLUSIONS**: Scooter-related trauma spans predominantly pediatric kick-scooter rider falls and older micro-mobility patients, with substantial orthopedic and neurologic injury and illustrative inpatient payment burden. This category includes other conveyances. Age- and code-specific surveillance may inform prevention and trauma-service planning.",
+      "journal": "Injury",
+      "authors": [
+        "Salman SG",
+        "Phadke RA",
+        "Anand KK",
+        "Dawson JR"
+      ],
+      "date": "2026 Nov 27",
+      "doi": "10.1016/j.injury.2026.113938",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic brain injury",
+          "strength": "weak",
+          "topic": "TBI"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43142941/"
+    },
+    {
+      "pmid": "43142940",
+      "title": "Epidemiological, clinical, and psychosocial characteristics of traumatic flexor tendon injuries: A retrospective series of 473 patients in Turkey.",
+      "abstract": "**PURPOSE**: Traumatic flexor tendon injuries result not only in functional impairment but also in psychological consequences such as depression, anxiety, and compromised self-esteem. This study aimed to evaluate the epidemiological, clinical, and psychosocial aspects of flexor tendon injuries in a large patient series.\n\n**METHODS**: A total of 473 patients who presented to the hand rehabilitation outpatient clinic following flexor tendon repair between 2014 and 2021 were retrospectively reviewed. Demographic data, injury mechanisms, zone distribution, concomitant injuries, injury severity (Modified Hand Injury Severity Score [MHISS]), complications, and psychosocial parameters - including the Beck Depression Inventory (BDI), Beck Anxiety Inventory (BAI), Social Appearance Anxiety Scale (SAAS), and Rosenberg Self-Esteem Scale (RSES) - were recorded.\n\n**RESULTS**: The majority of patients were male (79.7%), with a mean age of 37.4\u202f\u00b1\u202f15.1 years. Injuries were most commonly caused by sharp objects (71.2%) and predominantly involved the dominant hand (52.6%). Zone II (34.2%) and Zone V (28.7%) were the most frequently affected regions. Digital nerve injury was the most common concomitant lesion (24.5%). The mean MHISS was 55.6\u202f\u00b1\u202f42.2. Table 1 presents the demographic and injury characteristics of patients. Complications included adhesion formation (11.4%), tendon rupture (6.1%), and complex regional pain syndrome (CRPS) (3.0%). Higher MHISS scores were significantly and positively correlated with depression (r\u202f=\u202f0.34), anxiety (r\u202f=\u202f0.29), and social appearance anxiety (r\u202f=\u202f0.27) (p\u202f<\u202f0.05).\n\n**CONCLUSION**: Flexor tendon injuries are serious traumatic events affecting predominantly young, working-age individuals, and are associated with considerable psychosocial sequelae, including depression, anxiety, and social appearance anxiety, in addition to functional deficits. The findings of this study underscore the importance of recognizing the psychological burden in this patient population. Accordingly, the treatment approach should extend beyond surgical repair and rehabilitation to encompass comprehensive psychosocial assessment and support.",
+      "journal": "Injury",
+      "authors": [
+        "Bilgin MN",
+        "Baykal T",
+        "Bilgin M"
+      ],
+      "date": "2026 Dec 03",
+      "doi": "10.1016/j.injury.2026.113948",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Systems/QI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "injury severity",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43142940/"
+    },
+    {
+      "pmid": "43142939",
+      "title": "Timing and risk factors in staged management of open intercondylar femur fractures: A treatment strategy and decision-making analysis.",
+      "abstract": "**PURPOSE**: The management of open intercondylar femur fractures (OIFFs), especially high-energy Gustilo type II/III injuries, demands a nuanced, multi-stage strategy balancing infection risk and functional recovery. This study aims to present a single-center treatment algorithm and analyze critical decision points, particularly the timing and preconditions for converting external fixation (EF) to internal fixation (IF).\n\n**METHODS**: A retrospective analysis of 100 OIFF patients (2016-2023) was conducted. Patients were managed according to a severity-based pathway: Primary IF for low-energy injuries (Group A, n\u202f=\u202f15), staged EF-to-IF conversion for high-energy injuries (Early: \u22642 weeks, Group B, n\u202f=\u202f45; Delayed: 3-6 months, Group C, n\u202f=\u202f30), and definitive EF for selected patients in whom conversion to internal fixation was considered unsuitable because of injury severity, local soft-tissue conditions, or overall clinical status (Group D, n\u202f=\u202f10). We describe outcomes (infection, union, HSS score) along this pathway and, within the staged cohort (Groups B&C, n\u202f=\u202f75), analyzed factors associated with post-conversion infection.\n\n**RESULTS**: The overall deep infection rate was 22% (22/100). The distribution highlighted the pathway logic: the primary IF group (A), comprised mainly of Gustilo I fractures (80%), had a low infection rate (7%). Among staged high-energy fractures (B&C), delayed conversion (Group C) was associated with a lower infection rate (17%) compared to early conversion (36%). Functional outcomes were best in Groups A (100% excellent/good HSS) and C (83%). In the staged cohort, a restricted multivariable model showed that unhealed pin tracts (adjusted OR 6.948, 95% CI 1.499-32.194; p\u202f=\u202f0.013) and higher log-transformed CRP (adjusted OR 4.642, 95% CI 1.232-17.489; p\u202f=\u202f0.023) were associated with increased odds of post-conversion infection, whereas diabetes was not statistically significant after adjustment.\n\n**CONCLUSION**: Successful management of OIFFs requires a patient-tailored, stepwise approach. For high-energy Gustilo II/III fractures, a staged protocol with deliberate delay before conversion is prudent. The decision to convert should be guided not by a fixed timeline but may be informed by objective indicators of biological readiness, such as normalized systemic inflammation (CRP) and fully healed pin tracts. This framework prioritizes infection control as the cornerstone of functional reconstruction.",
+      "journal": "Injury",
+      "authors": [
+        "Jiang W",
+        "Liu H",
+        "Zhou F",
+        "Wang J",
+        "Chen H",
+        "Cai L"
+      ],
+      "date": "2026 Dec 03",
+      "doi": "10.1016/j.injury.2026.113956",
+      "tier": "filtered",
+      "topics": [
+        "Systems/QI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "injury severity",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43142939/"
+    },
+    {
+      "pmid": "43142938",
+      "title": "The protective effect of cephalomedullary screws against future pertrochanteric femur fractures.",
+      "abstract": "**PURPOSE**: Options for proximal locking during antegrade intramedullary nailing (IMN) of a femur shaft fracture include oblique/transverse screws (standard locking-STL) or the use of cephalomedullary fixation (CML) with 1 or 2 screws placed into the femoral head. The objective of this study was to compare the protective effects of CML versus STL fixation against a future pertrochanteric femur fracture in a simulated lateral fall model.\n\n**METHODS**: Ten matched pairs of elderly cadaveric femurs (3 male, 7 female) with an average age of 71.1 (range, 51-94) and an average neck T-score of -2.3 (\u00b11.0) were procured. Fixation was randomized with standard locking STL (5\u202fmm screws x 2) on one side, and CML (6.5\u202fmm screws x 2) on the other. Femurs were instrumented with a 300\u202fmm\u00d7\u202f11\u202fmm diameter trochanteric entry IMN. A mechanical testing frame simulated a lateral fall on the trochanter. Adduction angle at impact was set at 15\u00ba with loading at 100\u202fmm/s. Peak load and energy at fracture were calculated from the load-displacement curves. Specimens were then imaged by plane radiograph and CT scan.\n\n**RESULTS**: The mean peak force at fracture was 2482\u202fN (SD +/-1557) in the CML group and 1985\u202fN (SD+/-1343) in the STL group (p\u202f=\u202f0.03). The energy to fracture was 13.97 joules (SD+/-10.73) in the CML group and 6.27 joules (SD +/-5.4) in the STL group (p\u202f=\u202f0.016). Radiographic evaluation showed displaced basi-cervical/intertrochanteric fractures in the STL group while CML fractures were nondisplaced.\n\n**CONCLUSION**: Cephalomedullary fixation resulted in 20% more force to fracture and 55% more energy to fracture and resulted in minimal fracture displacement. CML fixation should be considered when placing an antegrade IMN to treat a femoral shaft fracture, particularly in elderly patients at risk for future lateral fall.",
+      "journal": "Injury",
+      "authors": [
+        "Reid JS",
+        "Mellen J",
+        "Staub J",
+        "Nentwig M",
+        "Rodenhouse A",
+        "Hudak C",
+        "Garner M",
+        "Lewis G",
+        "Koroneos Z"
+      ],
+      "date": "2026 Nov 26",
+      "doi": "10.1016/j.injury.2026.113937",
+      "tier": "filtered",
+      "topics": [
+        "Orthopaedic"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "femur fracture",
+          "strength": "weak",
+          "topic": "Orthopaedic"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43142938/"
+    },
     {
       "pmid": "43140182",
       "title": "Fatalities in Swedish mountains.",
@@ -1762,8 +1966,8 @@
     },
     {
       "pmid": "43098503",
-      "title": "Reversed airflow during asynchronous volume controlled mechanical ventilation in Out-of-Hospital Cardiac Arrest: a physiological observational study.",
-      "abstract": "**AIM**: Chest compressions during the inspiratory phase of a ventilation can force air out of the lungs, so-called reversed airflow. Human data on this phenomenon during mechanical ventilation are lacking. We aimed to quantify its frequency and magnitude during asynchronous mechanical ventilation in intubated adult out-of-hospital cardiac arrest patients receiving continuous chest compressions.\n\n**METHODS**: This single-centre descriptive cross-sectional study used prospectively collected data from patients treated by a physician-staffed prehospital team. After tracheal intubation, patients were ventilated with an Oxylog 3000 transport ventilator in volume-controlled mode without positive end-expiratory pressure, during continuous manual chest compressions. Intratracheal pressures recorded via two catheters allowed calculation of airflow and ventilation parameters during the first minute after intubation. Reversed airflow was defined as expiratory airflow during the inspiratory phase of a mechanical breath. Continuous data are reported as median (first-third quartile).\n\n**RESULTS**: Twelve patients were included (median age 68 years [62-75]; 7 [58.3%] male), of whom 5 (41.7%) achieved sustained return of spontaneous circulation. Reversed airflow occurred in 10 (83.3%; 95% CI 55.2-95.3) patients and in 141 of 172 (82.0%; 95% CI 75.6-87.0) analysed ventilations. The median reversed-airflow volume was 61 mL [42-80] per episode. Median ventilation rate was 14 breaths/min [13-16], gross inspiratory tidal volume 324 mL [305-345], minute ventilation 4.8 L/min [3.8-5.9], and peak inspiratory pressure 46 cmH\n\n**CONCLUSION**: Reversed airflow occurred frequently during asynchronous volume-controlled mechanical ventilation with the Oxylog 3000 in intubated out-of-hospital cardiac arrest patients receiving continuous manual chest compressions. Its physiological and clinical implications require further investigation.",
+      "title": "Reversed airflow during asynchronous volume controlled mechanical ventilation in out-of-hospital cardiac arrest: a physiological observational study.",
+      "abstract": "**AIM**: Chest compressions during the inspiratory phase of a ventilation can force air out of the lungs, so-called reversed airflow. Human data on this phenomenon during mechanical ventilation are lacking. We aimed to quantify its frequency and magnitude during asynchronous mechanical ventilation in intubated adult out-of-hospital cardiac arrest patients receiving continuous chest compressions.\n\n**METHODS**: This single-centre descriptive cross-sectional study used prospectively collected data from patients treated by a physician-staffed prehospital team. After tracheal intubation, patients were ventilated with an Oxylog 3000 transport ventilator in volume-controlled mode without positive end-expiratory pressure, during continuous manual chest compressions. Intratracheal pressures recorded via two catheters allowed calculation of airflow and ventilation parameters during the first minute after intubation. Reversed airflow was defined as expiratory airflow during the inspiratory phase of a mechanical breath. Continuous data are reported as median (first-third quartile).\n\n**RESULTS**: Twelve patients were included (median age 68\u00a0years [62-75]; 7 [58.3%] male), of whom 5 (41.7%) achieved sustained return of spontaneous circulation. Reversed airflow occurred in 10 (83.3%; 95% CI 55.2-95.3) patients and in 141 of 172 (82.0%; 95% CI 75.6-87.0) analysed ventilations. The median reversed-airflow volume was 61\u00a0mL [42-80] per episode. Median ventilation rate was 14 breaths/min [13-16], gross inspiratory tidal volume 324\u00a0mL [305-345], minute ventilation 4.8\u00a0L/min [3.8-5.9], and peak inspiratory pressure 46\u00a0cmH\n\n**CONCLUSION**: Reversed airflow occurred frequently during asynchronous volume-controlled mechanical ventilation with the Oxylog 3000 in intubated out-of-hospital cardiac arrest patients receiving continuous manual chest compressions. Its physiological and clinical implications require further investigation.",
       "journal": "Resuscitation",
       "authors": [
         "Duchatelet C",
@@ -7543,88 +7747,6 @@
       "keyword_matches": [],
       "has_strong_match": false,
       "link": "https://pubmed.ncbi.nlm.nih.gov/43000421/"
-    },
-    {
-      "pmid": "42998459",
-      "title": "Association of tranexamic acid with early death or massive transfusion after severe pelvic ring fractures: A nationwide registry-based cohort study.",
-      "abstract": "**INTRODUCTION**: Evidence for tranexamic acid during emergency treatment of severe pelvic ring fractures is limited. We examined its association with early death or massive transfusion.\n\n**METHODS**: We studied adults in the Japan Trauma Data Bank from 2019 to 2023 with blunt pelvic ring fractures of Abbreviated Injury Scale severity 3 or higher. Exposure was any in-hospital tranexamic acid. The primary outcome was death within 24\u202fh after arrival or transfusion of at least 20 Japanese red blood cell units within 24\u202fh after injury. We used multiple imputation, propensity-score overlap weighting, and hospital-clustered standard errors.\n\n**RESULTS**: Among 5288 patients, 1985 (37.5%) received tranexamic acid. The weighted primary-outcome risks were 13.0% with tranexamic acid and 18.1% without it (risk ratio 0.72, 95% confidence interval 0.60-0.87). The association was driven by 24-hour mortality (risk ratio 0.62, 95% confidence interval 0.48-0.80); massive transfusion alone (risk ratio 0.94, 95% confidence interval 0.73-1.21) and mean red blood cell use did not differ. Any red blood cell transfusion was more frequent with tranexamic acid (risk ratio 1.20, 95% confidence interval 1.11-1.30). The primary-outcome risk ratio was 0.76 (0.62-0.93) after excluding deaths within 2\u202fh and 0.81 (0.65-1.00) when both components were assessed within 24\u202fh after injury.\n\n**CONCLUSION**: The mortality association was not accompanied by lower transfusion requirements and weakened when outcome time origins were aligned. Because treatment timing was unavailable, these findings do not establish an independent survival benefit and provide no corroborating transfusion evidence of a pelvic-specific hemostatic benefit.",
-      "journal": "Injury",
-      "authors": [
-        "Matsumoto S",
-        "Aoki M",
-        "Shimizu M"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113871",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Haemorrhage",
-        "Pelvic"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "pelvic ring",
-          "strength": "strong",
-          "topic": "Pelvic"
-        },
-        {
-          "keyword": "massive transfusion",
-          "strength": "strong",
-          "topic": "Haemorrhage"
-        },
-        {
-          "keyword": "tranexamic acid",
-          "strength": "strong",
-          "topic": "Haemorrhage"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42998459/"
-    },
-    {
-      "pmid": "42998080",
-      "title": "Survival From Traumatic Cardiac Arrest After Sequential Decompression of Dual-Tension Thoracic Physiology Without Chest Compressions.",
-      "abstract": "Traumatic pulseless electrical activity arrest from simultaneous dual-tension thoracic physiology-bilateral tension pneumothorax and tension pneumomediastinum-with concurrent oropharyngeal hematoma causing airway obstruction has not been described as a unified presentation in the published literature. We report a 28-year-old male who sustained penetrating machete injuries producing this presentation and arrested in pulseless electrical activity on arrival. A sequential surgical resuscitation was performed without external chest compressions: hemostasis and evacuation of an oropharyngeal hematoma restored ventilation, with return of peripheral photoplethysmographic signal consistent with pseudo-pulseless electrical activity physiology; bilateral finger thoracostomies achieved pleural decompression; digital exploration through the manubrial wound vented tension pneumomediastinum, producing an audible air rush, immediate resolution of jugular venous distension, and confirmed return of spontaneous circulation. The patient ambulated independently within hours of arrest and was discharged neurologically intact on day 7. This case illustrates that mechanically mediated pulseless electrical activity arrest from dual thoracic obstructive physiology may be reversible by sequential surgical decompression, and that persistent jugular venous distension following pleural decompression may signal residual mediastinal tension warranting urgent decompression.",
-      "journal": "Ann Emerg Med",
-      "authors": [
-        "Kidane YM",
-        "Shimber ET",
-        "Wendwosen M",
-        "Mukunzenkase G"
-      ],
-      "date": "2026 Sep 22",
-      "doi": "10.1016/j.annemergmed.2026.09.010",
-      "tier": "filtered",
-      "topics": [
-        "Cardiac Arrest",
-        "General Trauma",
-        "Thoracic"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "traumatic",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "pneumothorax",
-          "strength": "weak",
-          "topic": "Thoracic"
-        },
-        {
-          "keyword": "traumatic cardiac arrest",
-          "strength": "strong",
-          "topic": "Cardiac Arrest"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42998080/"
     }
   ]
 }
