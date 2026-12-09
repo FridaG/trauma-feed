@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T06:36:12.842691Z",
-  "total_articles": 195,
+  "generated": "2026-12-09T04:26:38.221057Z",
+  "total_articles": 191,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -378,6 +378,180 @@
     "Cochrane Database Syst Rev": "filtered"
   },
   "articles": [
+    {
+      "pmid": "43153570",
+      "title": "Early warning scores in the prehospital setting to predict pediatric patient admission to hospital, ICU or mortality: A systematic review.",
+      "abstract": "**OBJECTIVES**: Clinical deterioration in hospitalized children is often preceded by observable clinical and physiological changes that can be detected through vital signs. Early Warning Scores (EWS) are utilized to support emergency medical service practitioners' assessment of prehospital pediatric patients. Our objective was to collate evidence on the use of EWS in prehospital settings for pediatric patients and synthesize EWS predictive accuracy for hospital admission, intensive care unit (ICU) admission and mortality.\n\n**METHODS**: Six databases searched from inception to 27\n\n**RESULTS**: Of 5,148 initial search records, eight articles were eligible, a total of 265,296 prehospital patients/presentations. Five composite scores were included: 8-point and 7-point pediatric EWS (PEWS); shock index pediatric adjusted score (SIPA); physiological parameters; and reverse shock index times Glasgow Coma Scale (rSIG). Reporting and findings were heterogeneous with two articles reporting hospital admission, three ICU admission, two mortality and three reporting a composite outcome of ICU admission or mortality. Hospital admission was poorly discriminated by PEWS. Physiological parameters demonstrated association with ICU admission with decreased levels of consciousness demonstrating the largest effect (odds ratio [OR]\u2009=\u20099.35, 95% confidence interval [CI] 7.79-11.22). Shock index (SIPA) showed higher predictability in mortality for older children (10-14 years-old) compared to younger children (1-4-years-old), whereas rSIG had no association. Pediatric EWS was moderately predictive of combined ICU admission and/or mortality (OR = 1.40, 95% CI 1.35-1.46).\n\n**CONCLUSIONS**: In the prehospital setting, EWS demonstrated moderate ability to predict ICU admission and mortality. Score performance to predict hospital admission was insufficient. However, there was substantial heterogeneity across the small number of articles with inconsistencies in reporting. Further work should explore individual aspects of EWS suitability for the prehospital setting and incorporation of SIPA or rSIG calculations into the PEWS framework.",
+      "journal": "Prehosp Emerg Care",
+      "authors": [
+        "Aldridge E",
+        "Zhou H",
+        "Majewski D",
+        "Borland ML",
+        "Belcher J",
+        "Finn J",
+        "Leslie GD",
+        "Gill FJ"
+      ],
+      "date": "2026 Dec 08",
+      "doi": "10.1080/10903127.2026.2775520",
+      "tier": "filtered",
+      "topics": [
+        "Prehospital"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "prehospital",
+          "strength": "strong",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43153570/"
+    },
+    {
+      "pmid": "43152682",
+      "title": "Prehospital identification of neurologic emergencies in patients \"found down\".",
+      "abstract": "**OBJECTIVES**: Neurologic emergencies, including stroke, seizure, and traumatic brain injury (TBI), require rapid prehospital identification and intervention to optimize outcomes. Seemingly unconscious patients encountered without witnesses (\"found down\") present diagnostic challenges in the prehospital setting. The prevalence of underlying neurologic emergencies and the factors contributing to under-recognition in this population remain unclear. We describe prehospital identification of neurologic emergencies among patients \"found down\" and evaluate whether factors that might influence the availability of pertinent information on scene were associated with identification.\n\n**METHODS**: This retrospective analysis used linked prehospital and hospital records from the ESO Data Collaborative. We included emergency medical services (EMS) transports following 9-1-1 dispatch for \"unknown problem/person down\" from 1/1/2019-12/31/2023. Neurologic emergencies were defined by primary emergency department ICD-10 codes. Our primary outcome was prehospital identification of a neurologic emergency, determined by EMS-documented diagnostic impression. We evaluated the risk of unidentified neurologic emergencies and fit generalized linear models to determine whether Glasgow Coma Scale (GCS), suspected alcohol/drug use, and the relationship between the patient and 9-1-1 caller were associated with prehospital identification.\n\n**RESULTS**: Among 34,810 EMS transports dispatched for \"unknown problem/person down,\" 3.3% were found to have neurologic emergencies (stroke n\u2009=\u2009295, seizure n\u2009=\u2009737, TBI n\u2009=\u2009134). Twenty-six percent of all neurologic emergencies were not identified by EMS, including 37% with stroke, 21% with seizure, and 24% with TBI. Compared to patients with GCS of 13-15, the risk of unidentified prehospital neurologic emergencies was lower in patients with GCS of 9-12 (aRD -0.09, 95% CI -0.16, -0.03) and GCS <9 (aRD -0.08, 95% CI -0.15, -0.01) while the risk was increased for those with suspected alcohol/drug use (aRD 0.12, 95% CI 0.03, 0.21). Having an unknown bystander call 9-1-1 was not significantly associated with neurologic emergency identification (aRD -0.05, 95% CI -0.10, 0.01).\n\n**CONCLUSIONS**: More than one in four neurologic emergencies were not identified in the prehospital setting among patients \"found down.\" Higher GCS and suspected substance use were linked to a lower likelihood of identification. These findings highlight the need for interventions that can aid in the prehospital identification of neurologic emergencies in patients with undifferentiated presentations.",
+      "journal": "Prehosp Emerg Care",
+      "authors": [
+        "Uhr LE",
+        "Wood AJ",
+        "Crowe R",
+        "Mercer MP",
+        "Guterman EL"
+      ],
+      "date": "2026 Dec 08",
+      "doi": "10.1080/10903127.2026.2771928",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Prehospital",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic brain injury",
+          "strength": "weak",
+          "topic": "TBI"
+        },
+        {
+          "keyword": "prehospital",
+          "strength": "strong",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43152682/"
+    },
+    {
+      "pmid": "43150393",
+      "title": "Discovery of eight stable subgroups of sepsis in the emergency department with consensus clustering.",
+      "abstract": "**PURPOSE**: Sepsis heterogeneity is an obstacle to therapeutic advances, which may be addressed by identifying more homogenous patient subgroups. We aimed to validate the four subgroups previously identified in the SENECA study in our cohort of patients with sepsis in the emergency department (ED) and potentially propose new subphenotypes.\n\n**MATERIALS AND METHODS**: This was a retrospective cohort study with laboratory and clinical data from patients admitted to the ED at Oslo University hospital with sepsis according to the Sepsis-3 definition. 953 adult patients admitted between January 4, 2019 to October 09, 2023 were included. As in SENECA, Consensus clustering was used to subgroup patients, with minor methodological adjustments.\n\n**RESULTS**: Four subgroups could be identified in our dataset, but they differed from the SENECA phenotypes. Eight subgroups were stable with more granular and distinct characteristics, described as: (1) Mild young, (2) Mild older, (3) Mild respiratory failure, (4) Severe respiratory failure, (5) Inflammatory, (6) Renal and multiorgan failure, (7) Hepatic and (8) Cytopenic. When using the inclusion criteria from SENECA in the Oslo cohort, only 49% were \"true\" sepsis patients according to Sepsis-3 criteria.\n\n**CONCLUSIONS**: We were unable to replicate the four phenotypes identified in the SENECA study. In our data, eight subgroups were stable and demonstrated more granular characteristics. When defining sepsis cohorts, ensuring included patients fulfil current sepsis criteria will facilitate cross-cohort validation, which is essential for clinical applications.",
+      "journal": "Scand J Trauma Resusc Emerg Med",
+      "authors": [
+        "Wickstr\u00f8m KE",
+        "Prebensen C",
+        "K\u00f6hn-Luque A",
+        "Flemmen PTK",
+        "Holten AR",
+        "Amundsen EK",
+        "Vitelli V"
+      ],
+      "date": "2026 Sep 04",
+      "doi": "10.7326/M14-0698",
+      "tier": "core",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43150393/"
+    },
+    {
+      "pmid": "43150388",
+      "title": "London Trauma Conference 2026.",
+      "abstract": "",
+      "journal": "Scand J Trauma Resusc Emerg Med",
+      "authors": [],
+      "date": "2026 Dec 08",
+      "doi": "10.1186/s13049-026-01727-w",
+      "tier": "core",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43150388/"
+    },
+    {
+      "pmid": "43150338",
+      "title": "Hyperoxia and neurologic complications in pediatric veno-arterial extracorporeal membrane oxygenation: a retrospective ELSO registry study.",
+      "abstract": "**BACKGROUND**: Hyperoxia can contribute to neurologic injury through oxidative injury and platelet activation leading to microvascular thrombosis in critical illness. We aimed to determine if hyperoxia exposure during ECMO is associated with increased neurologic complications. Secondarily, we analyzed subpopulations with cyanotic congenital heart disease (cCHD) and non-pulsatile blood pressure.\n\n**METHODS**: We performed a retrospective cohort study utilizing the ELSO registry database, an international, multicenter data repository. We included pediatric patients from 2010 through 2023 who received veno-arterial ECMO. Hyperoxia exposure was defined as post-ECMO PaO\n\n**RESULTS**: The final cohort included 12,753 encounters. Of these, 1,315 (10.3%) were exposed to hyperoxia. Any neurologic complications occurred in 2,333 patients (18.3%). Severe neurologic injury and mortality occurred in 1,899 patients (14.9%) and 4,608 patients (36.1%), respectively. Hyperoxia exposure was associated with increased neurologic complications (aOR 1.30; 95% CI\u2009=\u20091.13-1.51; p\u2009<\u20090.001), severe neurologic complications (aOR 1.28; 95% CI\u2009=\u20091.09-1.50; p\u2009=\u20090.003), and mortality (aOR 1.59; 95% CI\u2009=\u20091.40-1.80; p\u2009<\u20090.001). Hyperoxia was more strongly associated with neurologic complications in children with cyanotic congenital heart disease (aOR 1.61; 95% CI\u2009=\u20091.22-2.13; p\u2009<\u20090.001) and was not significant in the non-pulsatile subgroup (aOR 1.17; 95% CI\u2009=\u20090.92-1.50; p\u2009=\u20090.203).\n\n**CONCLUSIONS**: Hyperoxia exposure during V-A ECMO is associated with increase in neurologic complications and their severity, and mortality. These findings support targeting normoxia and avoiding hyperoxia during pediatric V-A ECMO. The 250\u2009mmHg threshold derived from this cohort is hypothesis-generating and could serve as a pragmatic monitoring threshold, pending prospective confirmation.\n\n**CLINICAL TRIAL NUMBER**: Not applicable.",
+      "journal": "Crit Care",
+      "authors": [
+        "Kwong R",
+        "Sanford E",
+        "Li X",
+        "Hoskote A",
+        "Thiagarajan R",
+        "Raman L",
+        "Shah N"
+      ],
+      "date": "2026 Sep 18",
+      "doi": "10.1016/S0140-6736(23)01968-2",
+      "tier": "filtered",
+      "topics": [
+        "Cardiac Arrest"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "ECMO",
+          "strength": "weak",
+          "topic": "Cardiac Arrest"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43150338/"
+    },
+    {
+      "pmid": "43150327",
+      "title": "Prediction of acute kidney injury in traumatic shock patients using machine learning methods.",
+      "abstract": "**BACKGROUND**: Acute kidney injury (AKI) represents a common and potentially fatal complication in patients with traumatic shock. Early and accurate prediction of AKI plays a critical role in guiding individualized therapeutic strategies and improving patient prognosis. The present study aimed to develop an interpretable machine learning model for the early prediction of new-onset AKI within 48\u00a0h after admission in this high-risk population.\n\n**METHODS**: A cohort of 407 patients with traumatic shock was retrospectively enrolled and randomly assigned to training and testing cohorts at a 7:3 ratio. A three-step feature selection strategy-incorporating the Boruta algorithm, the least absolute shrinkage and selection operator (LASSO), and multivariable logistic regression-was employed to identify key predictors. These predictors were then used to construct eight machine learning models, including Logistic Regression (LR), K-Nearest Neighbors (KNN), Naive Bayes (NB), Decision Tree (DT), Support Vector Machine (SVM), Random Forest (RF), Extreme Gradient Boosting (XGBoost) and Light Gradient Boosting Machine (LGBM). Model performance was evaluated using receiver operating characteristic (ROC) curves, calibration plots, and decision curve analysis (DCA). Discrimination was quantified using the mean area under the curve (AUC) with 95% confidence intervals (CIs) derived from 500 bootstrap resamples. Additional metrics including specificity, sensitivity, precision, recall, and F1-score were also calculated. SHapley Additive exPlanations (SHAP) were applied to enhance model interpretability and quantify the contribution of individual predictors.\n\n**RESULTS**: Eight variables, including the Sequential Organ Failure Assessment (SOFA) score, procalcitonin (PCT), lactate (Lac), serum potassium (K), coefficient of variation of red blood cell distribution width (RDW-CV), standard deviation of red blood cell distribution width (RDW-SD), Glasgow Coma Scale (GCS) score, and C-reactive protein (CRP), were identified as key predictors of 48-hour-onset AKI. Among the evaluated models, XGBoost demonstrated relatively balanced predictive performance during internal validation, achieving AUC values of 0.979 in the training cohort and 0.898 in the testing cohort. Calibration analysis demonstrated good agreement between predicted and observed outcomes, while Decision curve analysis suggested a favorable net clinical benefit across a range of clinically relevant threshold probabilities. SHAP analysis identified PCT and the SOFA score as the most influential contributors to model predictions.\n\n**CONCLUSIONS**: This study developed an interpretable machine learning model for predicting 48-hour-onset AKI in patients with traumatic shock. The model demonstrated favorable predictive performance during internal validation and may assist in identifying patients at increased risk of AKI. However, prospective multicenter studies with external validation are required before routine clinical implementation.\n\n**CLINICAL TRIAL NUMBER**: Not applicable.",
+      "journal": "Scand J Trauma Resusc Emerg Med",
+      "authors": [
+        "Wang D",
+        "Gu S",
+        "Li Y",
+        "Wang S"
+      ],
+      "date": "2026 Aug 26",
+      "doi": "10.3390/jcm8122192",
+      "tier": "core",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "strong",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43150327/"
+    },
     {
       "pmid": "43148502",
       "title": "Vascularized fibula grafts for managing post-traumatic bone defects in the extremities (VFG-retro); a retrospective case series.",
@@ -6896,7 +7070,7 @@
         "Albers GW",
         "Heit JJ"
       ],
-      "date": "2026 Nov 12",
+      "date": "2026 Dec 08",
       "doi": "10.1001/jama.2026.19482",
       "tier": "filtered",
       "topics": [
@@ -7389,442 +7563,6 @@
       "keyword_matches": [],
       "has_strong_match": false,
       "link": "https://pubmed.ncbi.nlm.nih.gov/43009991/"
-    },
-    {
-      "pmid": "43008641",
-      "title": "A bedside score using arrival data to identify major hemorrhage after blunt pelvic ring fracture: Development and validation.",
-      "abstract": "**BACKGROUND**: Early recognition of major hemorrhage after blunt pelvic ring injury could guide mobilization of transfusion and hemorrhage-control resources. We developed an arrival-based bedside score and compared its performance with shock index.\n\n**METHODS**: We studied 239,736 adults with documented blunt pelvic ring fractures in the 2019-2024 National Trauma Data Bank. Major hemorrhage was defined as a hemorrhage-control procedure, hemorrhagic death, or transfusion of \u2265\u202f1000\u202fmL or \u2265\u202f4 units of red blood cells within 4\u202fh. Penalized logistic regression selected arrival variables for an integer score. We assessed performance in a held-out test set (n\u202f=\u202f79,912) and at approximately matched alert volume. A model refitted on 2019-2022 admissions was evaluated in 2023-2024. Subgroup analyses were post hoc.\n\n**RESULTS**: Major hemorrhage occurred in 26,479 patients (11.0%); 31.0% were aged \u2265\u202f75 years, and 45.9% had fallen. In the test set, the score achieved an AUROC of 0.882 (95% CI, 0.879-0.886), exceeding shock index by 0.060 (95% CI, 0.055-0.064; P\u202f<\u202f0.001). At approximately 15.6% of patients flagged, the score identified 678 additional major hemorrhage cases with 684 fewer false-positive alerts. The temporally validated model achieved an AUROC of 0.885 (95% CI, 0.881-0.888). Discrimination exceeded shock index for pelvic ring disruption (0.830 vs 0.778) and high-energy mechanisms (0.811 vs 0.764), but was lower after falls (0.779 vs 0.800).\n\n**CONCLUSIONS**: In patients with documented blunt pelvic ring fractures, an arrival-based score identified major hemorrhage more accurately than shock index at a similar alert burden. Reduced performance after falls and uncertain applicability to suspected fractures warrant caution. External validation and prospective impact assessment are needed before clinical use.",
-      "journal": "Injury",
-      "authors": [
-        "Salman SG",
-        "Phadke RA",
-        "Carlin T",
-        "Rosenfelt T",
-        "Ramirez J",
-        "Mendez-Reyes JE",
-        "Hoffman MK",
-        "Leonard J",
-        "Davis RW",
-        "Ward JL",
-        "Vera RM",
-        "Silberfein EJ",
-        "Rana A",
-        "Atassi OH",
-        "Perkins CH",
-        "Dawson JR",
-        "Wilson C",
-        "Fitzgerald CA",
-        "Seger CP",
-        "Zielinski MD",
-        "Mattox KL",
-        "Dumas RP"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113897",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Pelvic"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "pelvic ring",
-          "strength": "strong",
-          "topic": "Pelvic"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43008641/"
-    },
-    {
-      "pmid": "43008640",
-      "title": "Traumatic hip dislocation: Clinical and epidemiological features, management and prognostic factors in a series of 44 cases from a tertiary centre.",
-      "abstract": "**INTRODUCTION**: Traumatic hip dislocation is an uncommon but potentially severe injury requiring emergency management. We aimed to describe the clinical and epidemiological features and associated injuries of patients with traumatic hip dislocation treated at a tertiary centre, and to analyse the factors related to complications and to the need for salvage surgery.\n\n**PATIENTS AND METHODS**: Retrospective observational study of 44 patients aged 15 years or older treated between 2010 and 2024. Demographic variables, injury mechanism, direction of the dislocation, associated fractures (Judet-Letournel and Pipkin classifications), management and complications were recorded. Bivariate analysis used Fisher's exact test for categorical variables and the Mann-Whitney U test for continuous variables; a p value <\u202f0.05 was considered significant.\n\n**RESULTS**: Mean age was 37.4 years (SD 19.3) and 70.5% of patients were men. The commonest mechanism was a road traffic accident (52.3%) and the posterior direction was the most frequent (72.7%). A complex dislocation (with an associated fracture) was present in 72.7% of patients, and 36.4% occurred in the context of polytrauma. Closed reduction was performed in 88.6% of cases, with a median time to reduction of 2\u202fh. The most frequent complication was sciatic nerve injury (20.5%). Femoral head osteonecrosis occurred in 2 patients (4.5%). Male sex was associated with more late complications (p\u202f=\u202f0.043), and a prolonged hospital stay was associated with both early (p\u202f=\u202f0.002) and late (p\u202f=\u202f0.017) complications. Complex dislocations showed a consistent trend towards greater morbidity.\n\n**CONCLUSIONS**: Traumatic hip dislocation predominantly affects young men after high-energy trauma. Prompt reduction was associated with a low rate of osteonecrosis. The presence of associated fractures and a prolonged hospital stay identify patients with a worse course.",
-      "journal": "Injury",
-      "authors": [
-        "Menc\u00eda Gonz\u00e1lez JP",
-        "S\u00e1nchez C\u00f3zar L",
-        "Mart\u00ednez Alfaro A",
-        "Maes ASM",
-        "Eckardt Haag ME",
-        "Huguet Carmona JL",
-        "Marco Sabater A",
-        "Alc\u00e1zar P\u00e9rez \u00c1",
-        "Gonz\u00e1lez Rojo P"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113885",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "polytrauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "traumatic",
-          "strength": "strong",
-          "topic": "General Trauma"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43008640/"
-    },
-    {
-      "pmid": "43008639",
-      "title": "Does the number of debridement procedures impact risk of infection in open fractures?",
-      "abstract": "**OBJECTIVE**: This study aimed to evaluate the relationship between the number of debridements and risk of infection, while stratifying by degree of wound contamination. It was hypothesized that patients with severe contamination, a higher number of debridements would be associated with lower risk of infection.\n\n**METHODS**: This is a retrospective secondary analysis of prospectively collected data in the PREP-IT trial (Program of Randomized trials to Evaluate Preoperative antiseptic skin solutions in orthopaedic Trauma). The primary outcome measure was adjudicated surgical site infection. Independent variables were number of debridement procedures and time from injury to definitive wound closure. Analysis was stratified by degree of contamination and multivariable analyses were performed to control for confounders.\n\n**RESULTS**: 3502 total open fractures corresponding to 3222 patients with a median (interquartile range, IQR) age of 42 (29-58) years (2199 [62.8%] men; median (IQR) body mass index 27.7 [24.3-32.6]) were included in this analysis. 2199 patients were included in the non/minimal contamination group, 970 in the surface contamination group, and 333 in the embedded contamination group. After controlling for patient-level characteristics there was a 27% increase in the risk of infection for each debridement performed in the overall patient cohort (OR 1.27 [1.12-1.43] p\u202f<\u202f0.001), and a 45% increase in the embedded contamination group (OR, 1.45 [1.12-1.88] p\u202f=\u202f0.004). There was no statistically significant difference between minimal contamination groups and the surface contamination group.\n\n**CONCLUSION**: The results of this study indicate that increased number of debridement procedures was not associated with lower infectious rates. Patients with the highest degree of contamination demonstrated significantly increased risk of developing an infection with each additional debridement. These findings support the importance of limiting unnecessary additional debridement procedures to reduce infection risk and optimize outcomes.",
-      "journal": "Injury",
-      "authors": [
-        "Bateman LM",
-        "Fisher LA",
-        "Diaz-Coto S",
-        "O'Hara NN",
-        "Bzovsky S",
-        "Zura RD",
-        "Miller AN",
-        "Slobogean GP",
-        "Sprauge S",
-        "Gitajn IL"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113890",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Orthopaedic"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "open fracture",
-          "strength": "strong",
-          "topic": "Orthopaedic"
-        },
-        {
-          "keyword": "orthopaedic trauma",
-          "strength": "weak",
-          "topic": "Orthopaedic"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43008639/"
-    },
-    {
-      "pmid": "43008638",
-      "title": "Cone-Beam CT-Guided SpineJack\u00ae vertebral augmentation: A reproducible technique for accurate pedicular access and implant deployment.",
-      "abstract": "**BACKGROUND**: SpineJack\u00ae vertebral augmentation requires precise bilateral transpedicular access and accurate implant deployment. This study evaluated the feasibility, safety, and technical performance of cone-beam computed tomography (CBCT)-guided SpineJack augmentation.\n\n**METHODS**: This retrospective single-institution, two-site study included consecutive CBCT-guided procedures performed between May 2021 and April 2026. Technical success required planned bilateral implantation, expansion, and cement augmentation without pedicle breach or implant malposition on final CBCT. Secondary outcomes included immediate vertebral height restoration, complications, procedure duration, radiation exposure, and treatment setting.\n\n**RESULTS**: The analysis included 178 procedures; median age was 45 years (interquartile range [IQR], 27-59), and 158 procedures (88.8%) involved traumatic fractures. Technical success was 100% (178/178), including 64 procedures (36.0%) with pedicle-implant clearance <\u202f0.8\u202fmm. Median absolute vertebral body height gain was 4.1\u202fmm (IQR, 2.7-6.1), and median restoration of baseline height loss reached 77% (IQR, 47-98). All 24 cement leaks (13.5%) were asymptomatic. No neurological, vascular, infectious, or implant-related complications occurred. Median procedure duration was 60\u202fmin (IQR, 50-90), and median dose-area product was 33.2\u202fGy\u00b7cm\u00b2 (IQR, 19.4-53.1). One hundred procedures (56.2%) were performed on an outpatient basis.\n\n**CONCLUSIONS**: CBCT-guided SpineJack augmentation achieved accurate bilateral implant deployment and substantial immediate vertebral height restoration without major procedure-related complications. These findings support CBCT as a reliable guidance strategy for vertebral augmentation, with demonstrated feasibility in outpatient practice.",
-      "journal": "Injury",
-      "authors": [
-        "Dien E",
-        "Grange S",
-        "Mondon P",
-        "Peraldi L",
-        "Lavigne J",
-        "Chalamet B",
-        "Ben-Rejeb MI",
-        "Bouchet M",
-        "Gleyzolle A",
-        "Ahoury N Guessan J",
-        "Barrey C",
-        "Amoretti N",
-        "Pialat JB",
-        "Stacoffe N"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113891",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "traumatic",
-          "strength": "weak",
-          "topic": "General Trauma"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43008638/"
-    },
-    {
-      "pmid": "43008637",
-      "title": "The MIS-Diamond fixation: A minimally invasive diamond-shaped construct for spinopelvic dissociation in polytrauma patients.",
-      "abstract": "**INTRODUCTION**: Sacral fracture with spinopelvic dissociation (SPD) is a rare, high-energy injury associated with substantial mortality and morbidity. Surgical stabilization is technically challenging and has historically been associated with relatively high rates of construct failure. The present study describes and evaluates a novel minimally invasive spinopelvic diamond-shaped construct (The MIS-Diamond fixation), designed to improve rigid triangular stabilization while minimizing soft-tissue morbidity and facilitate the fracture reduction.\n\n**METHODS**: A retrospective observational study was conducted including patients who underwent MIS-Diamond fixation for AO Type C3 sacral fractures at a single Level-I Trauma Center between January 2014 and December 2024, with a minimum follow-up of 12 months. Neurological status, operative parameters, perioperative complications, and radiological outcomes were systematically assessed. Fractures were classified according to the AO Spine Sacral Injury Classification System.\n\n**RESULTS**: Thirty-two patients (mean age 39 years) were included. Surgery was performed at a median of 5 days post-injury, with a mean operative time of 115.8\u202fmin and mean estimated blood loss of 82.7\u202fmL. No intraoperative complications occurred. One patient developed a postoperative S1 motor impairment attributed to indirect radicular injury during reduction. Implant-related complications were recorded in 4 patients (12.5%), including one late-onset surgical site infection and three cases of asymptomatic iliac screw loosening. No soft tissue or wound healing complications were observed. Implant removal was successfully completed in 28 patients (87.5%) at 12 months postoperatively.\n\n**DISCUSSION**: MIS-Diamond fixation demonstrated a favourable safety profile while enabling early postoperative mobilization. The incorporation of a 5.5\u202fmm transverse iliac rod converts the classical triangular construct into a rigid box-like configuration, enhancing rotational stability and preventing coronal diastasis during vertical distraction. Limiting instrumentation to L4-L5 reduces the number of immobilized motion segments compared to previously described longer constructs, potentially mitigating long-term degenerative sequelae.\n\n**CONCLUSIONS**: The MIS-Diamond fixation represents a safe and effective minimally invasive surgical option for SPD, providing reliable multiplanar stabilization with a low complication profile. Routine implant removal at 12 months is feasible and recommended to preserve motion segment function. Prospective multicentre studies are warranted to further validate these findings.",
-      "journal": "Injury",
-      "authors": [
-        "Giorgi PD",
-        "Ramponi A",
-        "Legrenzi S",
-        "Bove F",
-        "Mezzadri U",
-        "Addevico F",
-        "Prina A",
-        "Schir\u00f2 GR"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1016/j.injury.2026.113895",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Systems/QI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "polytrauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "trauma centre",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43008637/"
-    },
-    {
-      "pmid": "43008211",
-      "title": "Pooled Prevalence of Infectious Diseases Among First Responders in the Prehospital Setting: A Systematic Review With Meta-Analysis by Occupation.",
-      "abstract": "**OBJECTIVES**: First responders often work in unpredictable, uncontrolled environments, where exposure to infected patients and contaminated environments heighten the risk of communicable disease transmission. Their higher infection prevalence compared with the general population has driven the implementation of personal protective equipment, vaccination requirements, safety protocols, and infection prevention education. The aim of this systematic review and meta-analysis was to estimate the pooled prevalence of infections among first responders in the prehospital workers including paramedics, emergency medical technicians, patient transport staff, firefighters, police, and police officers.\n\n**METHODS**: Embase, CINAHL, Web of Science, and PUBMED/Medline were systematically searched. Pooled prevalence estimates were calculated using random-effects models with restricted maximum likelihood estimation, with Freeman-Tukey double-arcsine transformation and back-transformation to the original prevalence scale. Heterogeneity was assessed using \n\n**RESULTS**: Following the initial search, 34,874 articles were identified, of which 88 were full-text screened. Of these, 22 studies representing 19,188 first responders were included in this systematic review. The pooled prevalences of hepatitis B and C were 6.2% (95% CI 4.5%-8.2%) and 1.8% (95% CI 0.9%-2.9%), respectively. Around 4% (95% CI 2.6%-5.9%) of the first responders had MRSA colonization. Current or past infection with COVID-19 among non-vaccinated first responders was 13.6% (95% CI 4.8%-25.9%), which reduced to 7.3% (95% CI 3.6%-12%) after exclusion of studies with high risk of bias. Of the known study characteristics, geographic region significantly contributed to heterogeneity, explaining 36.7% of between-study variance, \n\n**CONCLUSIONS**: Infectious disease prevalence varied across pathogens, occupations, and geographical settings among first responders. These findings should be interpreted in light of substantial heterogeneity and limitations in the available evidence but may help inform infection prevention, occupational health policy, vaccination strategies, and future research in first responder services.",
-      "journal": "Prehosp Emerg Care",
-      "authors": [
-        "Alahmari H",
-        "Hanson L",
-        "Kelley P",
-        "Harris K",
-        "Spong J",
-        "Milazzo A",
-        "Mnatzaganian G"
-      ],
-      "date": "2026 Nov 19",
-      "doi": "10.1080/10903127.2026.2759763",
-      "tier": "filtered",
-      "topics": [
-        "Prehospital"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "prehospital",
-          "strength": "strong",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43008211/"
-    },
-    {
-      "pmid": "43008208",
-      "title": "Prehospital Whole Blood Resuscitation in Pediatric Patients: A San Antonio Cohort Descriptive.",
-      "abstract": "**OBJECTIVES**: The objective of this study is to describe the demographic, clinical, and prehospital care characteristics of pediatric patients receiving whole blood (WB) resuscitation by San Antonio Fire Department (SAFD).\n\n**METHODS**: We conducted an observational retrospective cohort study to evaluate pediatric patients who received prehospital low-titer group O positive WB transfusion through the SAFD prehospital blood program between October 2018 and June 2025. The objective was to characterize patient demographics, injury patterns, resuscitative interventions, shock physiology, and outcomes among pediatric recipients in a mature civilian emergency medical services WB program.\n\n**RESULTS**: Of 1703\u2009WB transfusions, 73 (4.3%) were pediatric. Most patients were male (76%), age range 1-17\u2009years old with a mode of 17\u2009years, adolescents represented 78%. Trauma accounted for 96% of cases, firearm injury (74%); all penetrating (84%), blunt (12%), with the remainder classified as medical/unknown. Vascular access was intravenous (73%), intraosseous (26%). Tranexamic acid was co-administered in 39%; 12% received ceftriaxone. When analyzed using age-adjusted Shock Index Pediatric Age-Adjusted (SIPA) thresholds (>1.2 for 1-6\u2009years, >1.0 for 7-12\u2009years, and >0.9 for 13-17\u2009years), based on the initial available prehospital heart rate and systolic blood pressure, 45% of patients had an elevated SIPA, 22% had a normal SIPA, 20% were pulseless and therefore could not undergo SIPA calculation, and 14% lacked sufficient vital-sign data for classification. Survival was 50%; died 39%, and unknown outcomes 11%. Mean delta shock index values were most negative in toddlers (1-4\u2009years) -0.97\u2009\u00b1\u20091.29, followed by children (5-11\u2009years) -0.76\u2009\u00b1\u20091.07 and adolescents (12-17\u2009years) -0.16\u2009\u00b1\u20090.46, indicating a greater physiologic response to resuscitation among younger pediatric patients.\n\n**CONCLUSIONS**: Pediatric WB recipients were predominantly adolescent males who sustained penetrating trauma and presented with moderate-to-severe shock. Younger age groups had larger descriptive decreases in shock index during the prehospital encounter; however, these findings should be interpreted cautiously given the small subgroup sizes and observational design.",
-      "journal": "Prehosp Emerg Care",
-      "authors": [
-        "Danboise B",
-        "Dieterle M",
-        "Bullock W",
-        "Wampler D",
-        "Winckler C"
-      ],
-      "date": "2026 Dec 04",
-      "doi": "10.1080/10903127.2026.2759767",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Haemorrhage",
-        "Penetrating",
-        "Prehospital"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "penetrating trauma",
-          "strength": "weak",
-          "topic": "Penetrating"
-        },
-        {
-          "keyword": "tranexamic acid",
-          "strength": "weak",
-          "topic": "Haemorrhage"
-        },
-        {
-          "keyword": "whole blood resuscitation",
-          "strength": "strong",
-          "topic": "Haemorrhage"
-        },
-        {
-          "keyword": "prehospital blood",
-          "strength": "weak",
-          "topic": "Haemorrhage"
-        },
-        {
-          "keyword": "prehospital",
-          "strength": "strong",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43008208/"
-    },
-    {
-      "pmid": "43007338",
-      "title": "Hospital cost structures and resource utilisation across representative treatment pathways relevant to complex orthopaedic infection care: a nationwide DRG-based analysis in Germany.",
-      "abstract": "**PURPOSE**: Implant-associated orthopaedic infections require prolonged inpatient treatment, repeated surgery and multidisciplinary care, yet nationwide evidence on how hospital resources are distributed across clinically distinct treatment pathways is limited. This study characterised hospital-side case costs, resource utilisation and aggregate expenditure across representative German diagnosis-related groups (DRGs) relevant to complex orthopaedic infection care.\n\n**METHODS**: Publicly available 2024 data from the German Institute for the Hospital Remuneration System (InEK) were analysed. Twelve representative DRGs were selected a priori from official definitions and diagnostic/procedural profiles and grouped into six treatment pathways. The InEK cost matrix reflects standardised hospital-side resource costs from participating calculation hospitals and does not represent actual DRG reimbursement. National case frequencies, length of stay and mean case costs were analysed using frequency-weighted pathway estimates, while pathway-level cost composition was calculated from aggregate component expenditure.\n\n**RESULTS**: The included DRGs represented 36,212 hospitalisations and \u20ac305.2\u00a0million in aggregate annual hospital-side expenditure represented by the selected DRGs. Mean hospital-side costs ranged from \u20ac5,859 to \u20ac22,495 per case. Ward care accounted for approximately 34-69% of pathway expenditure; operating theatre services contributed up to 39% in revision arthroplasty. Geriatric rehabilitation generated the largest aggregate expenditure (\u20ac119.0\u00a0million; 39.0%) because of high case volume, whereas complex vacuum-assisted wound care had the highest per-case cost but only 2.9% of aggregate expenditure. At the aggregated DRG level, mean length of stay was associated with mean case cost (Pearson r\u2009=\u20090.87, 95% CI 0.60-0.96; P\u2009<\u20090.001); leave-one-out correlations ranged from r\u2009=\u20090.79 to r\u2009=\u20090.96.\n\n**CONCLUSION**: Resource requirements differ markedly across representative DRG pathways relevant to complex orthopaedic infection care. Because the selected DRGs are not infection-exclusive, the reported expenditure should not be interpreted as the national economic burden of implant-associated orthopaedic infection. The findings may inform hospital resource planning and future cost-revenue analyses.",
-      "journal": "Eur J Trauma Emerg Surg",
-      "authors": [
-        "Anees H",
-        "Georgievski G",
-        "Pawelke J",
-        "Muelke M",
-        "Knapp G",
-        "Khassawna TE",
-        "Rupp M",
-        "Heiss C"
-      ],
-      "date": "2026 Nov 10",
-      "doi": "10.7150/jbji.28508",
-      "tier": "core",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43007338/"
-    },
-    {
-      "pmid": "43007248",
-      "title": "Violent Reinjury Trajectories Across Injury Mechanisms: A Multicenter Cohort Study.",
-      "abstract": "**STUDY OBJECTIVE**: Survivors of violent injury often experience reinjury. We sought to identify demographic and clinical factors associated with violent reinjury across different injury types.\n\n**METHODS**: We conducted an observational cohort study of individuals with violent injury (ie, blunt assaults, stabbings, and firearm injuries) across 2 adult and 2 pediatric Level I trauma centers from 2016 to 2023. Covariates included age, sex, race, hospital type, insurance status, and social vulnerability. Our primary outcome was time to reinjury. We used multivariable Cox proportional hazards models to measure associations between each covariate and time to reinjury across injury types.\n\n**RESULTS**: There were 29,038 individuals with nonfatal violent injuries. Male sex (n=19,273; 66.4%), Black and other race (n=21,403; 73.7%), presentation to adult hospitals (n=24,200; 83.3%), public insurance (n=13,879; 47.8%), and living in an area with high social vulnerability (n=21,044; 72.5%) were associated with a greater risk of any violent reinjury, adjusting for covariates. For index firearm injuries, patients younger than18 years had greater risk of firearm reinjury than patients aged 18 to 26 years (adjusted hazard ratio [aHR]:0.65 [0.47 to 0.91]) and for those older than 26 years (aHR:0.47 [0.34 to 0.66]). Although women with firearm injury had a lower risk of firearm reinjury compared with men (aHR:0.46 [0.36 to 0.58]), they had greater risk of blunt reinjury (aHR:1.77 [1.34 to 1.24]). Patients living in areas with high social vulnerability had a higher risk of escalating reinjury mechanism (eg, blunt to firearm; aHR:1.46 [1.11 to 1.90]) versus patients in areas with low/average social vulnerability.\n\n**CONCLUSION**: This research underscores how sequelae of violent reinjury are shaped by certain demographic and clinical characteristics, highlighting opportunities to strengthen reinjury prevention in key subgroups.",
-      "journal": "Ann Emerg Med",
-      "authors": [
-        "Szoko N",
-        "Lew D",
-        "Kaser T",
-        "Miller ZM",
-        "Vogel M",
-        "Mancini MA",
-        "Kranker LM",
-        "Behr C",
-        "Moran V",
-        "Ancona R",
-        "Mueller K"
-      ],
-      "date": "2026 Nov 09",
-      "doi": "10.1016/j.annemergmed.2026.09.024",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43007248/"
-    },
-    {
-      "pmid": "43004811",
-      "title": "Prospective Observational Study Assessing Patient Characteristics, Management and Early Outcomes of Major Trauma Patients With Prehospital Shock. A preliminary report of the Sydney COAST study.",
-      "abstract": "**OBJECTIVE**: Despite advances in trauma resuscitation, significant gaps remain in understanding how early physiological and biochemical derangements influence clinical outcomes. The Sydney 'Clinical Outcomes following Acute Shock in Trauma' (COAST) registry was developed by clinicians containing both prehospital and in-hospital data, allowing for the identification of risk factors that influence early mortality for major trauma patients with shock. This study reports the formation of the registry and the patient cohort enrolled over its first 12\u2009months.\n\n**METHODS**: A multi-centre, prospective registry of shocked adult trauma patients treated by prehospital medical teams and transported directly to a Sydney-based major trauma centre. Shock was defined as either (1) systolic blood pressure less than 100\u2009mmHg, (2) shock index greater than one, (3) blood transfusion or (4) administration of inotropes. Descriptive statistics were used to report outcomes including injuries, pathology, transfusions, immediate intervention, mortality and length of stay.\n\n**RESULTS**: Two hundred fifty seven patients were enrolled. The predominant shock criteria for inclusion was hypotension (90% of cases), whilst 53% received prehospital blood transfusion. Interventional haemorrhage control was required in 31% of cases, whilst 74% received in-hospital transfusion. Injury severity was high (median injury severity score of 27). Four-hour mortality was 4.7% (9% at 24-h and 21% at 30-days).\n\n**CONCLUSIONS**: Consistent with recent observational studies, the Sydney COAST registry captured a cohort of critically ill trauma patients, not all of whom may have had haemorrhage. This will serve as an important dataset, allowing clinicians to better understand factors driving traumatic shock whilst exploring avenues for improving care in these cases.",
-      "journal": "Emerg Med Australas",
-      "authors": [
-        "Partyka C",
-        "Miller M",
-        "Pretorius K",
-        "Coggins A",
-        "Ostrowski K",
-        "Oliver M",
-        "Burns B",
-        "Evens T",
-        "Ferguson I"
-      ],
-      "date": "2026 Dec 1",
-      "doi": "10.1111/1742-6723.70388",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Haemorrhage",
-        "Prehospital",
-        "Systems/QI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "traumatic",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "major trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "injury severity",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        },
-        {
-          "keyword": "trauma centre",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        },
-        {
-          "keyword": "blood transfusion",
-          "strength": "weak",
-          "topic": "Haemorrhage"
-        },
-        {
-          "keyword": "prehospital blood",
-          "strength": "weak",
-          "topic": "Haemorrhage"
-        },
-        {
-          "keyword": "trauma resuscitation",
-          "strength": "weak",
-          "topic": "Prehospital"
-        },
-        {
-          "keyword": "prehospital",
-          "strength": "strong",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43004811/"
     }
   ]
 }
