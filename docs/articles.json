@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T09:55:29.324051Z",
-  "total_articles": 193,
+  "generated": "2026-12-12T10:21:37.841979Z",
+  "total_articles": 214,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -378,6 +378,537 @@
     "Cochrane Database Syst Rev": "filtered"
   },
   "articles": [
+    {
+      "pmid": "43171852",
+      "title": "Retrospective analysis of road traffic crash injury outcomes in Rwanda, 2015-2024: Severity, age, sex, seasonality, and District-level patterns.",
+      "abstract": "**BACKGROUND**: Road traffic crashes (RTCs) are a major cause of morbidity and mortality in sub-Saharan Africa. This study examined the temporal, spatial, seasonal, and demographic distribution of police-reported road traffic injury outcomes in Rwanda between 2015 and 2024.\n\n**METHODS**: We conducted a retrospective ecological analysis of aggregated road traffic injury outcomes reported by the Rwanda National Police between January 2015 and August 2024. Descriptive analyses characterized temporal trends, seasonal patterns, and geographical distributions of minor injuries, serious injuries, and fatalities. Quasi-Poisson regression models were used to estimate adjusted count ratios (aCRs) and 95% confidence intervals (CIs) across age, sex, season, and geographical categories.\n\n**RESULTS**: A total of 51,984 injury outcomes were reported, comprising 38,023 minor injuries (73.1%), 7499 serious injuries (14.4%), and 6462 fatalities (12.4%). Reported serious injuries declined significantly over time (\u03c1 = -0.5103, p\u202f<\u202f0.001), whereas fatalities showed no statistically significant trend (\u03c1 = 0.1385, p\u202f=\u202f0.1381). A marked reduction in reported outcomes occurred around March-April 2020, and monthly fatalities consistently exceeded serious injuries from June 2021 onward. Districts outside Kigali accounted for 67.5% of serious injuries and 76.4% of fatalities. Compared with Kigali, these districts had higher expected counts of serious injuries (aCR = 2.59, 95% CI: 2.28-2.95) and fatalities (aCR = 3.37, 95% CI: 2.92-3.91). Males also had higher expected counts of serious injuries (aCR = 3.33, 95% CI: 2.93-3.79) and fatalities (aCR = 5.07, 95% CI: 4.31-5.99) than females. The short rainy season accounted for the largest proportion of reported outcomes (31.4%), although seasonal durations differed.\n\n**CONCLUSION**: Road traffic injury outcomes in Rwanda exhibited distinct temporal and geographical patterns, with declining reported serious injuries but no comparable decline in fatalities. Serious injuries and fatalities were disproportionately concentrated outside Kigali, while reported counts varied across demographic and seasonal categories. These findings support targeted road safety interventions and highlight the need for improved injury surveillance, including consistent reporting and classification practices.",
+      "journal": "Injury",
+      "authors": [
+        "Bucyibaruta G",
+        "Twizeyimana E",
+        "Nzashimimana E",
+        "Barros J",
+        "Mithi V",
+        "Belachew AG",
+        "Alayande BT",
+        "Byiringiro JC",
+        "Bekele A"
+      ],
+      "date": "2026 Dec 02",
+      "doi": "10.1016/j.injury.2026.113954",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43171852/"
+    },
+    {
+      "pmid": "43171851",
+      "title": "Efficacy of rh-EGF combined with kangfuxin liquid on wound healing and scar formation in pediatric maxillofacial soft tissue trauma.",
+      "abstract": "**OBJECTIVES**: This investigation aims to evaluate the individual and combined therapeutic roles of rh-EGF and Kangfuxin Liquid in wound repair, scar development, and cosmetic outcomes among pediatric patients sustaining maxillofacial soft tissue injuries, while also considering their influence on facial aesthetics and pediatric psychological well-being.\n\n**METHODS**: We conducted a prospective randomized controlled study involving 152 pediatric patients who had open maxillofacial soft tissue injuries. These children received treatment at our hospital during the period from January through June 2025. Using random assignment, all participants were divided into four equal clusters, each containing 38 individuals. The four clusters received the following regimens: rh\u2011EGF gel for cluster A, Kangfuxin Liquid for cluster B, a combination of rh\u2011EGF gel plus Kangfuxin Liquid for cluster C, and conventional dressings for cluster D. Following standardized procedures including debridement, hemostasis, and layered closure, each group received its designated topical regimen; outcomes included wound healing time, VSS, POSAS, aesthetic VAS scores, satisfaction rate and adverse complications.\n\n**RESULTS**: Group C, which received the combination therapy, showed significantly shorter times for wound closure and other healing-related outcomes (all P\u202f<\u202f0.001). At 7 days, 14 days, and 3 months, this group also had lower VSS and POSAS scores at each time point. Moreover, the combination group attained better aesthetic VAS scores and higher levels of caregiver satisfaction. All groups experienced few adverse events, and between-group comparisons revealed no statistically meaningful differences (P\u202f>\u202f0.05).\n\n**CONCLUSIONS**: Combining rh-EGF with Kangfuxin Liquid yields marked acceleration of wound healing, shortens the repair period, lessens scar formation, and boosts cosmetic satisfaction. This approach also offers dependable safety, thereby meriting widespread clinical adoption.",
+      "journal": "Injury",
+      "authors": [
+        "Sun F",
+        "Zhang B"
+      ],
+      "date": "2026 Dec 09",
+      "doi": "10.1016/j.injury.2026.113983",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43171851/"
+    },
+    {
+      "pmid": "43171850",
+      "title": "Association between regional elderly driver collision burden and clinical outcomes among EMS-transported traffic injury patients: A nationwide registry-based study.",
+      "abstract": "**OBJECTIVE**: The association between regional elderly driver collision burden and clinical outcomes among traffic accident victims remains unclear. We investigated whether a district-level elderly driver motor vehicle collision (ED-MVC) risk index was associated with mortality and injury severity among EMS-transported traffic injury patients in South Korea.\n\n**METHODS**: We conducted a nationwide retrospective observational study using the Korean National Severe Trauma Registry. Adult patients (aged \u226518 years) with motor vehicle collision-related injuries who were transported by emergency medical services between 2017 and 2021 were included. The primary exposure was the district-level ED-MVC Risk Index, calculated from the proportion of elderly-driver-related collisions relative to the proportion of elderly licensed drivers across 229 administrative districts using 2019 data. Patients were categorized into quartiles of their assigned district ED-MVC Risk Index. The primary outcome was death at the first receiving hospital, including death on arrival (DOA). Secondary outcomes were severe disability or death (Glasgow Outcome Scale 1-3) and major trauma (Injury Severity Score >15). Multivariable logistic regression analyses were performed adjusting for age, sex, urbanization, insurance status, comorbidities, temporal factors, and vehicle position. Generalized estimating equations (GEE) accounted for clustering within districts.\n\n**RESULTS**: Among 74,389 patients, mortality across increasing ED-MVC-RI quartiles was 17.9%, 17.2%, 18.2%, and 15.9%. Compared with the lowest quartile, adjusted mortality odds ratios were 0.873 (95% CI 0.820-0.929), 0.948 (0.891-1.009), and 0.909 (0.852-0.969). With district clustering, the corresponding estimates were 0.847 (0.712-1.008), 0.870 (0.748-1.012), and 0.846 (0.700-1.022). Quartile comparisons for severe disability or death and major trauma were not statistically significant in these GEE models.\n\n**CONCLUSIONS**: Q2-Q4 versus Q1 comparisons for mortality, severe disability or death, and major trauma were not statistically significant after accounting for district clustering. These findings do not establish that collisions caused by older drivers are less severe. Further studies are needed to clarify these associations.",
+      "journal": "Injury",
+      "authors": [
+        "Kim S",
+        "Kim TH",
+        "Kim K",
+        "Song KJ",
+        "Hong KJ"
+      ],
+      "date": "2026 Dec 03",
+      "doi": "10.1016/j.injury.2026.113947",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Systems/QI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "major trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "injury severity",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        },
+        {
+          "keyword": "trauma registry",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43171850/"
+    },
+    {
+      "pmid": "43171849",
+      "title": "The relationship of thoracic inlet morphology and the scapulothoracic angle with scapular fractures in high-energy trauma.",
+      "abstract": "**INTRODUCTION**: The aim of this study is to evaluate the relationship of thoracic inlet morphology and the scapulothoracic angle with scapular fractures in patients who underwent chest CT following high-energy trauma.\n\n**METHODS**: This retrospective case-control study included 118 patients with scapular fractures and 118 trauma controls without scapular fractures who underwent chest CT after high-energy blunt trauma. Controls were selected from the same institutional trauma population and were frequency matched to the case group by age, sex, and mechanism of injury at an overall 1:1 control-to-case ratio. Thoracic inlet anteroposterior diameter, transverse diameter, thoracic inlet area, and right and left scapulothoracic angles were obtained from chest CT images. ISS and associated injuries were recorded in both groups.\n\n**RESULTS**: The groups had identical joint distributions of age, sex, and injury mechanism. There were no significant differences between the groups in the anteroposterior diameter, transverse diameter, and area of the thoracic inlet (p\u202f=\u202f0.137, p\u202f=\u202f0.214, and p\u202f=\u202f0.760, respectively). No statistically significant between-group differences were observed in the right and left scapulothoracic angle values (p\u202f=\u202f0.346 and p\u202f=\u202f0.854, respectively). No significant difference was found between the scapulothoracic angle values on the fracture side and the contralateral side (p\u202f=\u202f0.421). The most common fracture type was a body fracture, and the most common mechanism of injury was a motorcycle accident.\n\n**CONCLUSIONS**: In this retrospective case-control study, thoracic inlet measurements and scapulothoracic angle values were not statistically significantly associated with scapular fracture in this sample. Their potential biomechanical relevance remains uncertain.",
+      "journal": "Injury",
+      "authors": [
+        "Ferhatlar ME",
+        "Koca Y",
+        "Ulgen MA",
+        "Ak A",
+        "Bozan O",
+        "Kalkan A"
+      ],
+      "date": "2026 Dec 09",
+      "doi": "10.1016/j.injury.2026.113989",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "blunt trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43171849/"
+    },
+    {
+      "pmid": "43171848",
+      "title": "Short-term immobilization combined with early rehabilitation versus immobilization alone for acute grade I-II ankle sprains: An open-label randomized clinical trial.",
+      "abstract": "**BACKGROUND**: Acute lateral ankle sprain is one of the most common musculoskeletal injuries seen in emergency and orthopedic settings. Whether patients recover faster with strict immobilization or with early, structured rehabilitation remains debated, particularly for mild-to-moderate (grade I-II) injuries.\n\n**OBJECTIVE**: To compare the effectiveness of short-term immobilization alone against short-term immobilization combined with a three-phase rehabilitation program in reducing pain and swelling and in accelerating return to daily activity after acute isolated lateral ligament (grade I-II) ankle sprains.\n\n**METHODS**: In this open-label, two-arm, parallel-group randomized clinical trial, 200 patients aged 18-60 years with acute, isolated lateral ligament ankle sprains (clinical grade I-II) presenting to Hazrat Rasoul Akram Hospital, Tehran, Iran, between March and December 2025 were randomized 1:1 to a splint/bandage-only group (n\u202f=\u202f100) or to the same immobilization protocol plus a supervised rehabilitation program (n\u202f=\u202f100) comprising early mobilization, balance training, and progressive strengthening. Grade III sprains, suspected deltoid or syndesmotic injuries, and chronic instability were excluded. Outcomes were assessed at 7-10 days and at 1 month. Between-group comparisons used the Mann-Whitney U test for non-normally distributed variables, the independent-samples t-test for approximately normal variables, and the chi-square (or Fisher's exact) test for categorical outcomes, with significance set at p\u202f<\u202f0.05.\n\n**RESULTS**: Baseline injury-grade distribution did not differ between groups (p\u202f=\u202f0.396). At one week, the rehabilitation group had less swelling (2.84\u202f\u00b1\u202f1.03 vs. 3.49\u202f\u00b1\u202f0.97, p\u202f<\u202f0.001), less pain (5.17\u202f\u00b1\u202f1.97 vs. 6.08\u202f\u00b1\u202f2.05, p\u202f=\u202f0.002), and a shorter immobilization period (2.98\u202f\u00b1\u202f1.81 vs. 4.93\u202f\u00b1\u202f1.82 days, p\u202f<\u202f0.001) than the splint-only group. At one month, the rehabilitation group again showed lower swelling, lower pain, shorter immobilization, and an earlier return to daily activity (8.30\u202f\u00b1\u202f2.92 vs. 12.21\u202f\u00b1\u202f3.85 days, p\u202f<\u202f0.001); skin-complication rates were similar between groups (8% vs. 13%, p\u202f=\u202f0.356). Effect sizes for the one-month outcomes were moderate to large (Cohen's d 0.46-1.14).\n\n**CONCLUSION**: Adding early, supervised rehabilitation to brief immobilization was associated with faster symptom resolution and earlier return to daily activity than immobilization alone in grade I-II lateral ankle sprains, without increasing skin complications. The trial was open-label, outcomes were short-term and largely subjective, and residual instability and recurrence were not assessed.",
+      "journal": "Injury",
+      "authors": [
+        "Dezfooli ST",
+        "Afshar OY",
+        "Valipour AM",
+        "Rezaei M",
+        "Naderkhani M",
+        "Lasfer C",
+        "Javan A"
+      ],
+      "date": "2026 Dec 09",
+      "doi": "10.1016/j.injury.2026.113982",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43171848/"
+    },
+    {
+      "pmid": "43171847",
+      "title": "Arthroplasty for displaced intracapsular fractures of the femoral neck: A GRADE-based evidence review and decision guide.",
+      "abstract": "Displaced intracapsular fractures of the femoral neck in older adults are among the commonest and most consequential injuries in orthopaedic practice. The question is no longer whether to replace the femoral head, but how. This review appraises the randomised, meta-analytic and registry evidence on the choice of implant, its fixation and the surgical approach, and grades each recommendation with the GRADE framework. In older patients, arthroplasty is preferable to internal fixation for displaced fractures (strong recommendation; high certainty). Total hip arthroplasty (THA) did not reduce secondary procedures compared with hemiarthroplasty (HA) in the largest trial (7.9% vs 8.3%), its functional advantage was judged clinically unimportant, and it roughly doubles the risk of dislocation; it should be reserved for the fit and independently mobile patient (conditional; moderate certainty). The femoral stem should be cemented: cementation improves health-related quality of life, lowers 12-month mortality (risk ratio 0.86), reduces periprosthetic fracture and is cost-saving (strong; moderate to high certainty). Registry data confine the excess mortality associated with cement to the first postoperative day, which supports a structured team protocol for bone cement implantation syndrome rather than abandonment of cement. High-dose dual-antibiotic cement confers no advantage. Unipolar and bipolar heads perform alike. The posterior approach for HA increases dislocation without improving quality of life. When THA is chosen, a dual-mobility cup reduces one-year dislocation from 4.2% to 1.3% (strong; high certainty). Ultra-early surgery does not reduce mortality, whereas orthogeriatric co-management does. A one-page algorithm and an evidence table translate these findings into decisions for the general orthopaedic and trauma surgeon.",
+      "journal": "Injury",
+      "authors": [
+        "Spiezia F",
+        "Migliorini F",
+        "Maffulli N"
+      ],
+      "date": "2026 Dec 08",
+      "doi": "10.1016/j.injury.2026.113972",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43171847/"
+    },
+    {
+      "pmid": "43170975",
+      "title": "Pancreatic trauma in the Netherlands: incidence, management and outcomes.",
+      "abstract": "**PURPOSE**: Pancreatic trauma is rare, and its management and long-term endocrine outcomes remain incompletely characterised. We estimated national incidence and described injury patterns, management and outcomes in a Dutch multicentre cohort. As a secondary exploratory aim, we assessed barriers to autologous islet transplantation (IAT) among patients undergoing pancreatic resection in this study.\n\n**METHODS**: National incidence of hospital-admitted pancreatic injury was estimated using aggregated Dutch National Trauma Registry data for 2012-2021. A separate retrospective cohort from 14 hospitals provided detailed clinical data. Pancreatic resection frequencies and exploratory unadjusted associations with resection were described. The IAT assessment characterised potential barriers rather than confirmed eligibility or clinical effectiveness.\n\n**RESULTS**: The national registry identified 453 patients, corresponding to an incidence of 2.65 per 10\u2076 person-years. The detailed cohort included 271 patients, of whom 90 had high-grade injuries. Partial resection was performed in 24/271 patients (8.9%, 95% CI 6.0-12.8%): 1/181 with low-grade injuries (0.6%) and 23/90 with high-grade injuries (25.6%). Among adults with high-grade injury, 22/62 underwent resection (35.5%). One resected patient had non-viable pancreatic tissue, a study-defined absolute barrier to IAT, and 13 had concomitant liver injury, a relative contraindication requiring individual assessment.\n\n**CONCLUSION**: Pancreatic trauma is uncommon, and resection was used selectively, also for high-grade injuries, in this multicentre cohort. These data do not establish the comparative effectiveness of treatment strategies. Most resected patients had no documented absolute IAT contraindication as defined for this study, but actual suitability, technical feasibility and clinical benefit remain unestablished.",
+      "journal": "Eur J Trauma Emerg Surg",
+      "authors": [
+        "Tol MC",
+        "Scharringa SA",
+        "van Diepen M",
+        "Krijnen P",
+        "Huurman VAL",
+        "de Koning EJP",
+        "Schipper IB"
+      ],
+      "date": "2026 Dec 11",
+      "doi": "10.1016/j.transproceed.2004.04.057",
+      "tier": "core",
+      "topics": [
+        "General Trauma",
+        "Systems/QI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "trauma registry",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43170975/"
+    },
+    {
+      "pmid": "43170810",
+      "title": "Emergency department-based comparison of inflammatory biomarkers and established scoring systems for mortality prediction in Fournier's gangrene.",
+      "abstract": "**BACKGROUND**: Fournier gangrene (FG) is a rapidly progressing, life-threatening emergency where early risk assessment can help determine the prognosis. Traditional scoring systems, including the Fournier Gangrene Severity Index (FGSI), Simplified FGSI (SFGSI), Laboratory Risk Indicator for Necrotizing Fasciitis (LRINEC), and Fournier Gangrene Mortality Index (FGMI), require multiple parameters and may be less practical in emergency settings. This study aimed to evaluate the discriminative performance of readily available inflammatory biomarkers, including the neutrophil-to-lymphocyte ratio (NLR), platelet-to-lymphocyte ratio (PLR), C-reactive protein-to-albumin ratio (CAR), systemic immune-inflammation index (SII), and procalcitonin (PCT), for in-hospital mortality and to compare their performance with that of established scoring systems in patients with FG.\n\n**METHODS**: This retrospective observational cohort study included adult patients hospitalized with FG from the emergency department of a tertiary care hospital between April 2019 and August 2024. Demographic, clinical, and laboratory data were obtained from electronic medical records. Inflammatory biomarkers and FG-specific scoring systems (FGSI, SFGSI, LRINEC, and FGMI) were retrospectively calculated based on initial admission values. Discriminative performance was assessed using receiver operating characteristic (ROC) curve analysis. A p-value\u2009<\u20090.05 was considered statistically significant.\n\n**RESULTS**: A total of 154 patients were included, of whom 32 (20.8%) died during hospitalization. FGMI showed the numerically highest observed AUC (0.750, 95% CI 0.661-0.839), followed by CAR (AUC 0.743, 95% CI 0.641-0.846), FGSI (AUC 0.702, 95% CI 0.597-0.807), SFGSI (AUC 0.697, 95% CI 0.602-0.793), PCT (AUC 0.689, 95% CI 0.597-0.781), and LRINEC (AUC 0.672, 95% CI 0.568-0.776). SII and PLR did not show statistically significant discrimination for in-hospital mortality. NLR showed limited discrimination (AUC, 0.625; 95% CI, 0.514-0.736). After adjustment for multiple pairwise comparisons, FGMI had significantly higher AUCs than SII and NLR; no other pairwise differences remained statistically significant.\n\n**CONCLUSIONS**: FGMI had the highest observed AUC, followed by CAR, and demonstrated moderate discrimination for in-hospital mortality. After Holm correction, the AUC of FGMI was significantly higher than those of SII and NLR, while no other pairwise differences remained statistically significant. Prospective studies assessing calibration and clinical utility are required before these measures can be recommended for clinical decision-making.",
+      "journal": "Eur J Trauma Emerg Surg",
+      "authors": [
+        "Ert\u00fcrk N",
+        "Ercan FG",
+        "\u0130\u00e7me F",
+        "Avc\u0131o\u011flu G",
+        "\u00d6zensoy HS"
+      ],
+      "date": "2026 Dec 11",
+      "doi": "10.1093/jnci/dju124",
+      "tier": "core",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43170810/"
+    },
+    {
+      "pmid": "43170720",
+      "title": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.",
+      "abstract": "**IMPORTANCE**: Endovascular thrombectomy (EVT) is standard treatment for eligible patients with large vessel occlusion stroke, but nearly half remain functionally dependent, and no adjunctive neuroprotective therapy is proven. Selective intra-arterial cooling may confer focal neuroprotection without systemic hypothermia.\n\n**OBJECTIVE**: To determine whether intra-arterial cooled saline during EVT improves 90-day functional outcomes in anterior circulation large vessel occlusion stroke.\n\n**DESIGN, SETTING, AND PARTICIPANTS**: Multicenter, randomized, open-label trial with blinded outcome assessment at 26 stroke centers in China. Adults aged 18 to 85 years with internal carotid artery or M1 middle cerebral artery occlusion within 24 hours of onset and a National Institutes of Health Stroke Scale score of 6 or higher were eligible. Of 310 patients screened, 262 were randomized between January 23 and June 11, 2025, with follow-up through September 9, 2025.\n\n**INTERVENTIONS**: Intra-arterial 4 \u00b0C saline (350 mL; 50 mL before and 300 mL after EVT; n\u2009=\u2009129) vs room-temperature (22 \u00b0C-25 \u00b0C; n\u2009=\u2009133) saline administered identically.\n\n**MAIN OUTCOMES AND MEASURES**: Primary outcome was 90-day functional independence (modified Rankin Scale score 0-2) in the intention-to-treat population. Safety outcomes included symptomatic intracranial hemorrhage at 72 hours, pneumonia, cerebral herniation, and all-cause mortality at 90 days.\n\n**RESULTS**: Among 262 patients (median age, 70 years; 112 [42.7%] female; mean National Institutes of Health Stroke Scale score, 15), 261 (99.6%) completed the trial. Functional independence occurred in 70 of 128 patients (54.7%) in the cooled saline group vs 53 of 133 patients (39.8%) in the room-temperature saline group (difference, 14.8 percentage points [95% CI, 2.7-26.4]; adjusted risk ratio, 1.36 [95% CI, 1.05-1.76]). An excellent functional outcome (modified Rankin Scale score 0-1) occurred in 49 of 128 patients (38.3%) in the cooled saline group and 35 of 133 patients (26.3%) in the room-temperature saline group. Symptomatic intracranial hemorrhage occurred in 9 (7.0%) vs 12 (9.0%), pneumonia in 55 (42.6%) vs 50 (37.6%), cerebral herniation in 16 (12.4%) vs 17 (12.8%), and death in 17 (13.3%) vs 24 (18.0%) patients in the cooled and room-temperature saline groups, respectively.\n\n**CONCLUSIONS AND RELEVANCE**: In anterior circulation large vessel occlusion stroke, adjunctive intra-arterial cooled saline during EVT was associated with a higher rate of 90-day functional independence than room-temperature saline. Independent confirmation is required before clinical adoption.\n\n**TRIAL REGISTRATION**: ClinicalTrials.gov Identifier: NCT06758609.",
+      "journal": "JAMA",
+      "authors": [
+        "Huang ZX",
+        "Zhang X",
+        "Nogueira RG",
+        "Xu G",
+        "Hong Q",
+        "Huang X",
+        "Chen P",
+        "Li W",
+        "Yang L",
+        "Zhu Y",
+        "Ma X",
+        "Wu Z",
+        "Luan H",
+        "Ni C",
+        "Liu C",
+        "Bao Y",
+        "Hu X",
+        "Yang Y",
+        "Li Y",
+        "Yi J",
+        "Li Y",
+        "Fan K",
+        "Li M",
+        "Shi W",
+        "Luo G",
+        "Xu J",
+        "Yu Y",
+        "Liu R",
+        "Hu W",
+        "Ouyang D",
+        "Hu M",
+        "Xu Y",
+        "He X",
+        "Yan Z",
+        "Zhou L",
+        "Anderson CS",
+        "Saver JL",
+        "Liu X",
+        "Sun W"
+      ],
+      "date": "2026 Dec 11",
+      "doi": "10.1001/jama.2026.23982",
+      "tier": "filtered",
+      "topics": [
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "intracranial haemorrhage",
+          "strength": "weak",
+          "topic": "TBI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43170720/"
+    },
+    {
+      "pmid": "43170719",
+      "title": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial.",
+      "abstract": "**IMPORTANCE**: Achieving functional independence after successful endovascular thrombectomy for acute ischemic stroke remains challenging for many patients, necessitating the testing of novel adjunctive strategies.\n\n**OBJECTIVE**: To determine the efficacy of adjunctive selective intra-arterial cold saline infusion (cooling therapy) during thrombectomy for anterior-circulation large vessel occlusion stroke.\n\n**DESIGN, SETTING, AND PARTICIPANTS**: A multicenter, randomized, controlled, assessor-blinded trial enrolled 258 patients across 12 comprehensive stroke centers in China (July 3, 2024, through November 7, 2025; 90-day follow-up ended February 8, 2026). Eligible participants were aged 18 to 80 years with occlusion of the intracranial internal carotid artery or M1 segment of the middle cerebral artery, baseline National Institutes of Health Stroke Scale (NIHSS) score 6 to 25 (range, 0-42; higher scores indicate greater neurologic impairment), and thrombectomy initiated within 24 hours of last known well.\n\n**INTERVENTION**: Patients were randomized to receive intra-arterial cooling therapy (490 mL saline at 4 \u00b0C in 3 phases during thrombectomy [n\u2009=\u2009130]) or thrombectomy alone (n\u2009=\u2009128); both received usual medical management.\n\n**MAIN OUTCOMES AND MEASURES**: The primary outcome was 90-day modified Rankin Scale (mRS) score distribution (range, 0 [no symptoms] to 6 [death]; higher scores indicate greater disability). Safety outcomes included symptomatic intracranial hemorrhage (intracranial hemorrhage associated with an NIHSS score increase \u22654 or death), any intracranial hemorrhage, and procedure-related complications.\n\n**RESULTS**: All 258 patients (median age, 65 years [IQR, 58-72]; 34.1% female) completed the trial. Median 90-day mRS scores were 2 (IQR, 1-4) in the cooling group vs 3 (IQR, 1-4) in the control group (adjusted common odds ratio, 1.16 [95% CI, 0.75-1.79]; P\u2009=\u2009.51). Symptomatic intracranial hemorrhage occurred in 4 of 130 patients (3.1%) in the cooling group vs 8 of 128 (6.2%) in the thrombectomy-alone control group. Any intracranial hemorrhage occurred in 35 (26.9%) vs 58 (45.3%) patients, respectively. Procedure-related complications occurred in 11 (8.5%) vs 6 (4.7%) patients, respectively.\n\n**CONCLUSIONS AND RELEVANCE**: In patients with large vessel occlusion stroke, adjunctive selective intra-arterial cold saline infusion during thrombectomy did not significantly improve functional outcome compared with thrombectomy alone.\n\n**TRIAL REGISTRATION**: ClinicalTrials.gov Identifier: NCT06485427.",
+      "journal": "JAMA",
+      "authors": [
+        "Che R",
+        "Shi H",
+        "Nogueira RG",
+        "Li D",
+        "Li Z",
+        "Feng Y",
+        "Jia J",
+        "Su F",
+        "Liu L",
+        "Zhang G",
+        "Chen Z",
+        "Cheng Y",
+        "Lu J",
+        "Fan TP",
+        "Zhu S",
+        "Zhang Z",
+        "Wang H",
+        "Yin Y",
+        "Zhang Q",
+        "Xu Y",
+        "Lu C",
+        "Shi G",
+        "Guo W",
+        "Shi Z",
+        "Zhao B",
+        "Yin R",
+        "Wu D",
+        "Wu C",
+        "Tang Z",
+        "Wang Y",
+        "Tang T",
+        "Anderson CS",
+        "Zhou JX",
+        "Saver JL",
+        "Ji X",
+        "Li S"
+      ],
+      "date": "2026 Dec 11",
+      "doi": "10.1001/jama.2026.23967",
+      "tier": "filtered",
+      "topics": [
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "intracranial haemorrhage",
+          "strength": "weak",
+          "topic": "TBI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43170719/"
+    },
+    {
+      "pmid": "43170458",
+      "title": "Nebulized Fentanyl for Acute Musculoskeletal Pain in Older Emergency Department Patients: A Randomized, Triple-Blind, Three-Dose Comparison Trial.",
+      "abstract": "**OBJECTIVES**: Older adults in the emergency department (ED) are less likely than younger adults to receive analgesia, and intravenous (IV) access is often difficult. Nebulized fentanyl offers a needle-free alternative, but the optimal dose in older adults is unknown. We compared the analgesic efficacy and safety of nebulized fentanyl at 2, 3, and 4\u2009\u03bcg/kg in older ED patients with acute traumatic musculoskeletal pain.\n\n**METHODS**: We conducted a single-center, randomized, triple-blind, three-arm controlled trial in the ED of a university-affiliated hospital in Thailand (Thai Clinical Trials Registry TCTR20240610005). Patients aged 65-99\u2009years with moderate-to-severe pain (verbal numerical rating scale [VNRS] \u2265\u20095) from trauma within the preceding 72\u2009h were randomized 1:1:1. The primary outcome was change in VNRS from baseline to 30\u2009min. Secondary outcomes were pain trajectory over 120\u2009min, adverse events, rescue analgesia, vital signs, and readiness for disposition.\n\n**RESULTS**: All 102 participants (34 per group) were analyzed by intention to treat, with no loss to follow-up. Mean (SD) change in VNRS at 30\u2009min was -3.11 (\u00b11.81), -3.26 (\u00b12.21), and -4.15 (\u00b12.21) in the 2, 3, and 4\u2009\u03bcg/kg groups, respectively (p\u2009=\u20090.080). Every group exceeded the 3-point threshold for clinically meaningful change. Adverse events occurred in 2 participants (1.96%) and rescue analgesia was given to 8 (7.84%), with no between-group differences. All participants were ready for disposition by 120\u2009min.\n\n**CONCLUSIONS**: Nebulized fentanyl at 2, 3, and 4\u2009\u03bcg/kg provided clinically meaningful analgesia in older adults with traumatic musculoskeletal pain, with no clinically important difference between doses. The lowest dose, 2\u2009\u03bcg/kg, may be a reasonable starting dose.\n\n**TRIAL REGISTRATION**: Thai Clinical Trials Registry, TCTR20240610005 (https://www.thaiclinicaltrials.org/show/TCTR20240610005).",
+      "journal": "Acad Emerg Med",
+      "authors": [
+        "Punyapatipan S",
+        "Sri-On J"
+      ],
+      "date": "2026 Dec 1",
+      "doi": "10.1111/acem.70453",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43170458/"
+    },
+    {
+      "pmid": "43167950",
+      "title": "Prospective Validation of the Brain Injury Guidelines for Kids (kBIG) in a Regional Trauma Network.",
+      "abstract": "**OBJECTIVE**: To prospectively evaluate the safety and resource utilization of the Brain Injury Guidelines for Kids (kBIG) for management of pediatric traumatic brain injury (TBI).\n\n**SUMMARY BACKGROUND DATA**: Pediatric TBI is commonly managed with admission, transfer to a pediatric trauma center, neurosurgical consultation, and repeat neuroimaging, contributing to substantial resource utilization. kBIG was developed to standardize management but has not undergone prospective multicenter validation.\n\n**METHODS**: A 12-month prospective multicenter study was conducted across hospitals participating in the Utah Pediatric Trauma Network. Patient-level data were captured through the unified electronic health record of Intermountain Health, including 8 hospitals outside Utah. Pediatric neurosurgical care is regionally consolidated at a single-level I pediatric trauma center, ensuring complete ascertainment of operative outcomes. Children with skull fracture or intracranial hemorrhage on head CT were prospectively assigned a kBIG category (0-3) by treating physicians. The primary outcome was neurosurgical intervention among low-risk (kBIG 0-1) patients. Secondary outcomes included repeat imaging, radiographic progression, neurosurgical consultation, intensive care unit (ICU) admission, readmission, and guideline adherence, with deviations adjudicated by case-level review.\n\n**RESULTS**: Among 455 patients, 122 were classified as kBIG 0 (27%), 74 as kBIG 1 (16%), 72 as kBIG 2 (16%), and 187 as kBIG 3 (41%). No low-risk patient required neurosurgical intervention (0/196; 95% CI: 0%-1.87%), invasive intracranial monitoring, or ICU admission for their TBI. Among low-risk patients with isolated TBI, 81% of kBIG 0 and 68% of kBIG 1 patients were discharged from the emergency department, and 18% and 37%, respectively, were transferred. Repeat head CT was infrequent (3%) and identified a single radiographic progression without intervention; 4 low-risk patients represented after discharge. One kBIG 2 patient, with 8\u00a0mm of midline shift, required craniotomy. kBIG 3 patients accounted for 54 of 55 neurosurgical interventions (98%), 45 of 48 radiographic progression events (94%), and 49 of 51 ICU admissions (96%). Guideline deviations, identified in 122 patients, most often reflected referring-provider or family discomfort with guideline-directed care.\n\n**CONCLUSIONS**: In this prospective multicenter study, kBIG identified children with TBI at low risk for clinically meaningful deterioration, with no neurosurgical interventions or ICU admissions among kBIG 0-1 patients. Spanning the full spectrum of pediatric TBI severity, kBIG offers a promising framework for safe, risk-stratified triage and de-implementation of low-value care.",
+      "journal": "Ann Surg",
+      "authors": [
+        "Kahan AM",
+        "Wan HY",
+        "Eldredge AK",
+        "Barnesb KM",
+        "Glasgow SL",
+        "Vargas HA",
+        "Kay AB",
+        "Joseph B",
+        "Kastenberg ZJ",
+        "Roach CM",
+        "Bollo RJ",
+        "Iyer RR",
+        "Ravindra VM",
+        "Swendiman RA",
+        "Russell KW"
+      ],
+      "date": "2026 Dec 11",
+      "doi": "10.1097/SLA.0000000000007274",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Paediatric",
+        "Systems/QI",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "trauma centre",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        },
+        {
+          "keyword": "traumatic brain injury",
+          "strength": "weak",
+          "topic": "TBI"
+        },
+        {
+          "keyword": "intracranial haemorrhage",
+          "strength": "weak",
+          "topic": "TBI"
+        },
+        {
+          "keyword": "paediatric trauma",
+          "strength": "weak",
+          "topic": "Paediatric"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43167950/"
+    },
+    {
+      "pmid": "43167886",
+      "title": "Interferon-enhanced cytokine responsiveness in early trauma-induced immune dysfunction: a prospective observational pilot study.",
+      "abstract": "**BACKGROUND**: Severe trauma induces profound alterations in innate and adaptive immunity within hours after injury, which may contribute to increased susceptibility to secondary infections and adverse outcomes. While trauma-associated immune dysfunction has been extensively described, little is known about whether this early immune state is amenable to immunomodulation during the hyperacute phase immediately following injury. Therefore, the aim of this exploratory pilot study was to characterize the hyperacute immune response following severe trauma and to investigate whether interferon-based stimulation enhances cytokine responsiveness during this early post-injury phase.\n\n**METHODS**: In this prospective exploratory pilot study, blood samples were obtained from 20 adult severely injured patients at the trauma scene, at the emergency room (ER), and on post-injury day 1 (PID1), and compared with samples from ten healthy controls. Immune outcomes included leukocyte subset counts, monocytic HLA-DR expression, plasma concentrations of damage-associated molecular patterns (DAMPs) and cytokines, and proteomic profiling. Functional immunosuppression and the effects of immunomodulatory therapy were assessed by measuring cytokine production following in vitro stimulation of peripheral blood mononuclear cell (PBMC) with Escherichia coli-derived lipopolysaccharide (LPS) in the presence and absence of interferon (IFN)-\u03b2, IFN-\u03b3, anti-PD-1, and anakinra.\n\n**RESULTS**: Trauma was associated with increased circulating leukocyte counts and elevated plasma concentrations of DAMPs and cytokines, already detectable at the trauma scene. Proteomic analyses revealed both immediate and sustained alterations in inflammatory protein expression, characterised by early upregulation of cytokines and chemokines, followed by a delayed immune response and suppression of immune and tissue remodelling pathways at later timepoints. In parallel, mHLA-DR expression was reduced and in vitro cytokine production was attenuated, consistent with trauma-induced immunosuppression. Co-stimulation with IFN-\u03b2 and IFN-\u03b3 enhanced cytokine responsiveness in vitro, whereas anti-PD-1 had minimal effects and anakinra further reduced cytokine production.\n\n**CONCLUSION**: In summary, this study demonstrates that immune responses to trauma are initiated already at the trauma scene and comprise both inflammatory and immunosuppressive mechanisms. Moreover, it highlights the immunomodulatory potential of IFN-\u03b2 and IFN-\u03b3 in enhancing cytokine responsiveness in early trauma-induced immune dysfunction.\n\n**TRIAL REGISTRATION**: The study was approved by the Medical Ethics Review Committee (METC Oost-Nederland), file number 2020-7043.\n\n**CLINICAL TRIAL NUMBER**: Not applicable.",
+      "journal": "Crit Care",
+      "authors": [
+        "Jacobs LMC",
+        "Helder LS",
+        "Kox M",
+        "van Geffen GJ",
+        "Bruhn J",
+        "Joosten LAB",
+        "Koch RM",
+        "van Eijk LT",
+        "Warl\u00e9 MC",
+        "Vaneker M"
+      ],
+      "date": "2026 Sep 22",
+      "doi": "10.3389/fimmu.2023.1127704",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43167886/"
+    },
+    {
+      "pmid": "43167790",
+      "title": "Blood biomarkers for computed tomography decision-making in adults with mild traumatic brain injury: a systematic review and meta-analysis of diagnostic accuracy studies.",
+      "abstract": "**BACKGROUND**: Blood-based biomarkers may help reduce unnecessary computed tomography (CT) imaging in adults with mild traumatic brain injury (mTBI), but their comparative diagnostic performance and safety implications remain uncertain.\n\n**OBJECTIVE**: To evaluate whether S100 calcium-binding protein B (S100B), glial fibrillary acidic protein (GFAP), ubiquitin C-terminal hydrolase L1 (UCH-L1), neurofilament light (NF-L), or the combination of GFAP and UCH-L1 can predict trauma-related intracranial CT findings in adults with mTBI presenting to emergency care within 24\u2009hours of injury.\n\n**METHODS**: A PRISMA-DTA-compliant systematic review and meta-analysis was conducted. MEDLINE, Embase and Cochrane databases were searched for eligible studies published from 2000 onwards. Studies enrolling adults with GCS 14-15 after head injury, biomarker sampling within 24\u2009hours, and CT as the reference standard were included.\n\n**RESULTS**: Twenty-six studies involving emergency department mTBI populations from Europe and the United States with a total of 16 571 patients were included. The meta-analysis for S100B within six hours at 0.095-0.105\u2009\u00b5g/L found a sensitivity of 93% (95% CI 86-97%) and specificity 28% (95% CI 23-35%). For GFAP within 24\u2009hours at 30-35\u2009pg/mL, sensitivity was 96% (95% CI 92-98%), and specificity 36% (95% CI 29-44%). UCH-L1 alone, applying a threshold of 360-400\u2009pg/mL, showed lower sensitivity at 63% (95% CI 49-74%), with higher specificity at 56% (95% CI 45-66%). GFAP combined with UCH-L1 had a sensitivity of 95% (95% CI 92-97%), and specificity of 29% (95% CI 24-35%). Across all biomarkers, three patients with concentrations below the rule-out threshold required neurosurgical intervention, and no TBI-related deaths were reported.\n\n**CONCLUSION**: The pooled estimates suggest that GFAP and S100B support the safe rule-out of CT-detectable traumatic intracranial injury in adult ED patients with mTBI, although specificity is modest. UCH-L1 does not add any diagnostic advantages in this setting. GFAP had the most favorable balance of sensitivity, specificity, sampling window, and evidence certainty, supporting prospective implementation studies to assess its impact on CT use and risk of missing clinically relevant injury.\n\n**PROSPERO REGISTRATION**: CRD420251144079.",
+      "journal": "Scand J Trauma Resusc Emerg Med",
+      "authors": [
+        "Yang LJ",
+        "Ahl E",
+        "Bondesson E",
+        "Wikstr\u00f6m E",
+        "Sandqvist K",
+        "Oredsson S",
+        "Becker C",
+        "Und\u00e9n J",
+        "Lundager Forberg J"
+      ],
+      "date": "2026 Dec 07",
+      "doi": "10.1186/s12916-015-0533-y",
+      "tier": "core",
+      "topics": [
+        "General Trauma",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic brain injury",
+          "strength": "strong",
+          "topic": "TBI"
+        },
+        {
+          "keyword": "head injury",
+          "strength": "weak",
+          "topic": "TBI"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43167790/"
+    },
     {
       "pmid": "43167139",
       "title": "Outcomes of adult trauma patients requiring extracorporeal membrane oxygenation (ECMO): A binational registry cohort study.",
@@ -1256,7 +1787,7 @@
         "Onay T"
       ],
       "date": "2026 Dec 09",
-      "doi": "10.1016/j.injury.2022.07.009",
+      "doi": "10.3390/traumacare2020029",
       "tier": "core",
       "topics": [
         "General Trauma",
@@ -1591,6 +2122,36 @@
       "link": "https://pubmed.ncbi.nlm.nih.gov/43150388/"
     },
     {
+      "pmid": "43150338",
+      "title": "Hyperoxia and neurologic complications in pediatric veno-arterial extracorporeal membrane oxygenation: a retrospective ELSO registry study.",
+      "abstract": "**BACKGROUND**: Hyperoxia can contribute to neurologic injury through oxidative injury and platelet activation leading to microvascular thrombosis in critical illness. We aimed to determine if hyperoxia exposure during ECMO is associated with increased neurologic complications. Secondarily, we analyzed subpopulations with cyanotic congenital heart disease (cCHD) and non-pulsatile blood pressure.\n\n**METHODS**: We performed a retrospective cohort study utilizing the ELSO registry database, an international, multicenter data repository. We included pediatric patients from 2010 through 2023 who received veno-arterial ECMO. Hyperoxia exposure was defined as post-ECMO PaO\n\n**RESULTS**: The final cohort included 12,753 encounters. Of these, 1,315 (10.3%) were exposed to hyperoxia. Any neurologic complications occurred in 2,333 patients (18.3%). Severe neurologic injury and mortality occurred in 1,899 patients (14.9%) and 4,608 patients (36.1%), respectively. Hyperoxia exposure was associated with increased neurologic complications (aOR 1.30; 95% CI\u2009=\u20091.13-1.51; p\u2009<\u20090.001), severe neurologic complications (aOR 1.28; 95% CI\u2009=\u20091.09-1.50; p\u2009=\u20090.003), and mortality (aOR 1.59; 95% CI\u2009=\u20091.40-1.80; p\u2009<\u20090.001). Hyperoxia was more strongly associated with neurologic complications in children with cyanotic congenital heart disease (aOR 1.61; 95% CI\u2009=\u20091.22-2.13; p\u2009<\u20090.001) and was not significant in the non-pulsatile subgroup (aOR 1.17; 95% CI\u2009=\u20090.92-1.50; p\u2009=\u20090.203).\n\n**CONCLUSIONS**: Hyperoxia exposure during V-A ECMO is associated with increase in neurologic complications and their severity, and mortality. These findings support targeting normoxia and avoiding hyperoxia during pediatric V-A ECMO. The 250\u2009mmHg threshold derived from this cohort is hypothesis-generating and could serve as a pragmatic monitoring threshold, pending prospective confirmation.\n\n**CLINICAL TRIAL NUMBER**: Not applicable.",
+      "journal": "Crit Care",
+      "authors": [
+        "Kwong R",
+        "Sanford E",
+        "Li X",
+        "Hoskote A",
+        "Thiagarajan R",
+        "Raman L",
+        "Shah N"
+      ],
+      "date": "2026 Sep 18",
+      "doi": "10.1016/S0140-6736(23)01968-2",
+      "tier": "filtered",
+      "topics": [
+        "Cardiac Arrest"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "ECMO",
+          "strength": "weak",
+          "topic": "Cardiac Arrest"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43150338/"
+    },
+    {
       "pmid": "43150327",
       "title": "Prediction of acute kidney injury in traumatic shock patients using machine learning methods.",
       "abstract": "**BACKGROUND**: Acute kidney injury (AKI) represents a common and potentially fatal complication in patients with traumatic shock. Early and accurate prediction of AKI plays a critical role in guiding individualized therapeutic strategies and improving patient prognosis. The present study aimed to develop an interpretable machine learning model for the early prediction of new-onset AKI within 48\u00a0h after admission in this high-risk population.\n\n**METHODS**: A cohort of 407 patients with traumatic shock was retrospectively enrolled and randomly assigned to training and testing cohorts at a 7:3 ratio. A three-step feature selection strategy-incorporating the Boruta algorithm, the least absolute shrinkage and selection operator (LASSO), and multivariable logistic regression-was employed to identify key predictors. These predictors were then used to construct eight machine learning models, including Logistic Regression (LR), K-Nearest Neighbors (KNN), Naive Bayes (NB), Decision Tree (DT), Support Vector Machine (SVM), Random Forest (RF), Extreme Gradient Boosting (XGBoost) and Light Gradient Boosting Machine (LGBM). Model performance was evaluated using receiver operating characteristic (ROC) curves, calibration plots, and decision curve analysis (DCA). Discrimination was quantified using the mean area under the curve (AUC) with 95% confidence intervals (CIs) derived from 500 bootstrap resamples. Additional metrics including specificity, sensitivity, precision, recall, and F1-score were also calculated. SHapley Additive exPlanations (SHAP) were applied to enhance model interpretability and quantify the contribution of individual predictors.\n\n**RESULTS**: Eight variables, including the Sequential Organ Failure Assessment (SOFA) score, procalcitonin (PCT), lactate (Lac), serum potassium (K), coefficient of variation of red blood cell distribution width (RDW-CV), standard deviation of red blood cell distribution width (RDW-SD), Glasgow Coma Scale (GCS) score, and C-reactive protein (CRP), were identified as key predictors of 48-hour-onset AKI. Among the evaluated models, XGBoost demonstrated relatively balanced predictive performance during internal validation, achieving AUC values of 0.979 in the training cohort and 0.898 in the testing cohort. Calibration analysis demonstrated good agreement between predicted and observed outcomes, while Decision curve analysis suggested a favorable net clinical benefit across a range of clinically relevant threshold probabilities. SHAP analysis identified PCT and the SOFA score as the most influential contributors to model predictions.\n\n**CONCLUSIONS**: This study developed an interpretable machine learning model for predicting 48-hour-onset AKI in patients with traumatic shock. The model demonstrated favorable predictive performance during internal validation and may assist in identifying patients at increased risk of AKI. However, prospective multicenter studies with external validation are required before routine clinical implementation.\n\n**CLINICAL TRIAL NUMBER**: Not applicable.",
@@ -1882,6 +2443,86 @@
       ],
       "has_strong_match": true,
       "link": "https://pubmed.ncbi.nlm.nih.gov/43147216/"
+    },
+    {
+      "pmid": "43145488",
+      "title": "Time-dependent effects of positive end-expiratory pressure on hemodynamics, respiratory mechanics and clinical outcomes in patients receiving veno-arterial extracorporeal membrane oxygenation.",
+      "abstract": "**BACKGROUND**: Over 50% of patients receiving veno-arterial extracorporeal membrane oxygenation (VA-ECMO) die, mostly due to inadequate cardiac recovery. Moderate-to-high positive end-expiratory pressure (PEEP) may positively influence cardiac recovery and survival by optimizing biventricular loading conditions through improved heart-lung interaction.\n\n**METHODS**: Participants in the multicenter observational cohort study (PRECISE-ECLS) were eligible if they received VA-ECMO support for more than 24\u00a0h in one of the six participating Dutch ICUs (2016-2024) and had longitudinal PEEP data for the first 48\u00a0h. Hemodynamic and respiratory parameters were assessed over 5 days, stratified by PEEP group. Associations between cumulative PEEP exposure and outcomes, including 30-day VA-ECMO weaning failure as primary endpoint and mortality, were assessed using time-dependent joint models integrating longitudinal PEEP trajectories with time-to-event analyses.\n\n**RESULTS**: 409 VA-ECMO-supported patients (mean age 59 years, 70% male) were categorized into a low (\u2264\u20098 cmH\u2082O; n\u2009=\u2009191), intermediate (8.1-13.9 cmH\u2082O; n\u2009=\u2009169), and high (\u2265\u200914 cmH\u2082O; n\u2009=\u200949) PEEP group. PEEP levels were comparable before versus after VA-ECMO initiation (median difference 0 cmH\u2082O; IQR\u2009-\u20091 to 2). Compared with low PEEP, higher PEEP levels were applied to sicker patients and were not accompanied by clear adverse temporal trends in the hemodynamic or respiratory variables examined. Higher cumulative PEEP exposure was not significantly associated with the hazard of 30-day VA-ECMO weaning failure (HR 0.97, 95% CI 0.92-1.01) and mortality (HR 0.96, 95% CI 0.90-1.02).\n\n**CONCLUSIONS**: PEEP levels remained largely unchanged after VA-ECMO initiation. Higher PEEP was preferentially applied to patients with greater illness severity, and no consistent adverse temporal trends were observed in the measured hemodynamic or respiratory variables. Among patients surviving beyond the first 24\u00a0h, cumulative PEEP exposure was not significantly associated with 30-day risks of VA-ECMO weaning failure and mortality.\n\n**TRIAL REGISTRATION**: ClinicalTrials.gov; NCT05444764; first posted on July 6th, 2022.",
+      "journal": "Crit Care",
+      "authors": [
+        "Protti I",
+        "van Steenwijk MPJ",
+        "Pladet LCA",
+        "van Esch A",
+        "Grasselli G",
+        "Juffermans NP",
+        "Ter Horst M",
+        "Bokhoven K",
+        "Kimman JR",
+        "Meani P",
+        "Kraemer CVE",
+        "Maas JJ",
+        "Van Mieghem N",
+        "Montenij LJ",
+        "Otterspoor LC",
+        "Scholten E",
+        "van Koppenhagen L",
+        "Rizopoulos D",
+        "Donker DW",
+        "Gommers D",
+        "Jonkman AH",
+        "Meuwese CL"
+      ],
+      "date": "2026 Sep 15",
+      "doi": "10.1152/jappl.1986.61.3.819",
+      "tier": "filtered",
+      "topics": [
+        "Cardiac Arrest"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "ECMO",
+          "strength": "weak",
+          "topic": "Cardiac Arrest"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43145488/"
+    },
+    {
+      "pmid": "43145447",
+      "title": "Pump-controlled retrograde trial off in veno-arterial extracorporeal membrane oxygenation weaning: a scoping review of physiological rationale, protocol heterogeneity, and clinical application.",
+      "abstract": "**BACKGROUND**: Veno-arterial extracorporeal membrane oxygenation (V-A ECMO) is increasingly used for refractory cardiogenic shock; however, strategies to assess readiness for decannulation remain poorly defined. Although pump-controlled retrograde trial off (PCRTO) is a novel weaning assessment, its conceptual basis and clinical role remain unclear. This scoping review aimed to map the existing evidence on PCRTO in V-A ECMO, focusing on its methodological definition, implementation, monitoring strategies, and reported outcomes, and to identify key knowledge gaps.\n\n**METHODS**: We conducted a scoping review following the established methodological guidelines and Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews checklist. Using the Patient-Concept-Context framework, we included studies involving neonatal, pediatric, and adult patients supported with V-A ECMO who underwent PCRTO. MEDLINE, Embase, CENTRAL, and ClinicalTrials.gov were searched from inception without language or date restrictions. Two reviewers (YI and HM) independently screened studies and extracted data using a standardized charting form, and the findings were descriptively summarized.\n\n**RESULTS**: Twenty-one studies were included, predominantly case reports and case series, with limited observational data. PCRTO protocols substantially varied across studies, including differences in retrograde flow targets (commonly -0.5 to -1.0\u2009L/min or -5 to -10\u2009mL/kg/min), trial duration (minutes to several hours), and circuit management. Monitoring approaches were heterogeneous and frequently incorporated hemodynamic, metabolic, and echocardiographic parameters. Successful weaning was commonly reported; however, definitions of outcome and adverse events were inconsistent.\n\n**CONCLUSIONS**: PCRTO is a conceptually distinct weaning assessment in V-A ECMO that may provide additional physiological information beyond conventional flow reduction, particularly in evaluating right ventricular reserve. However, its definition, optimal protocol, and clinical effectiveness remain to be established. Further studies are required to standardize its physiological framework and clarify its role in V-A ECMO weaning.",
+      "journal": "Crit Care",
+      "authors": [
+        "Iwasaki Y",
+        "Matsumoto H",
+        "Nonaka H",
+        "Suen JY",
+        "Mattke AC",
+        "Lau BFM",
+        "Ma TSK",
+        "Ng PY",
+        "Fiorelli F",
+        "Vandenbriele C",
+        "Patel BV",
+        "Fraser JF"
+      ],
+      "date": "2026 Sep 16",
+      "doi": "10.1002/ejhf.1679",
+      "tier": "filtered",
+      "topics": [
+        "Cardiac Arrest"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "ECMO",
+          "strength": "weak",
+          "topic": "Cardiac Arrest"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43145447/"
     },
     {
       "pmid": "43145426",
@@ -2520,6 +3161,105 @@
       "keyword_matches": [],
       "has_strong_match": false,
       "link": "https://pubmed.ncbi.nlm.nih.gov/43126048/"
+    },
+    {
+      "pmid": "43120611",
+      "title": "Artificial intelligence-assisted point-of-care ultrasound training in novice learners: a systematic review and quality appraisal of controlled trials.",
+      "abstract": "**PURPOSE**: Point-of-care ultrasound (POCUS) is an essential skill for modern medical practice. Its operator-dependent nature presents two structurally distinct training challenges: the high burden of supervised hands-on practice required to achieve competency, and a critical shortage of credentialed POCUS instructors. Artificial intelligence (AI) has emerged as a potential solution to both barriers, but its impact on the novice learning curve has not been systematically evaluated.\n\n**METHODS**: A systematic search of PubMed, Embase, and the Cochrane Central Register of Controlled Trials (CENTRAL), supplemented by ClinicalTrials.gov and the WHO International Clinical Trials Registry Platform (ICTRP), was conducted for studies published between 1 January 2020 and 20 May 2026. The review was prospectively registered in PROSPERO (CRD42025267700) prior to data extraction. Risk of bias was assessed using RoB 2 and ROBINS-I; certainty of evidence was graded using the GRADE framework.\n\n**RESULTS**: From 6,871 identified records, 28 full-text articles were assessed for eligibility and six studies (4 randomised controlled trials (RCTs), 2 non-randomised studies; N\u2009=\u2009293 participants) met inclusion criteria. In the single low-risk-of-bias trial, a non-inferiority RCT restricted to focused cardiac ultrasound, AI-assisted training met the pre-specified 5-point RACE margin (AI 13.39 [SD 2.79] vs. Traditional 15.77 [SD 1.89]; mean difference [Traditional\u2009-\u2009AI] 2.38 points; upper limit of the one-sided 95% CI 3.60; p\u2009<\u20090.001), with the traditional group numerically higher at every time point. A second RCT, in which AI was withdrawn before assessment, reported faster apical 4-chamber acquisition (57\u00a0s vs. 85\u00a0s; p\u2009=\u20090.01) and higher image quality (modified RACE 4.5 vs. 2; p\u2009<\u20090.01). Benefit concentrated in the technically demanding apical views. In the non-inferiority trial, significantly fewer AI-trained participants produced images adequate to permit interpretation of left and right ventricular function, pericardial effusion and volume status (50.0% vs. 81.8%, p\u2009=\u20090.026) despite non-inferior acquisition scores. One trial assessed interpretation, using idealised images rather than participants' own scans; none assessed clinical decision-making. A high-risk-of-bias RCT (Aronovitz 2024) reported AI superiority, but this finding is substantially confounded by 40% post-allocation exclusions and is presented as exploratory only. Skill retention at three months was comparable between groups. No study reported cost-effectiveness data, and no study adequately assessed clinical decision-making competency. GRADE certainty was low for overall skill acquisition and very low for diagnostic consistency.\n\n**CONCLUSIONS**: AI-assisted training matches or improves upon conventional instruction for cardiac image acquisition by novices, with benefit concentrated in technically demanding views. The evidence is confined to cardiac applications assessed on healthy or standardised subjects. Learners' interpretation of their own images, clinical decision-making and cost-effectiveness remain unevidenced, and trials differ in whether AI remained available at assessment, and therefore estimate different constructs. Until higher-certainty evidence is available, AI-assisted training should be regarded as a complement to, rather than a replacement for, expert-supervised instruction within competency-based POCUS curricula.\n\n**PROSPERO**: CRD42025267700 (registered prior to data extraction; no protocol amendments, confirmed by comparison of the final manuscript with the PROSPERO registration record).",
+      "journal": "Crit Care",
+      "authors": [
+        "Wong A",
+        "Melo RH",
+        "Blaivas M",
+        "Noor JM",
+        "Bahner D",
+        "Corradi F",
+        "Via G"
+      ],
+      "date": "2026 Sep 11",
+      "doi": "10.5811/westjem.2022.7.56501",
+      "tier": "filtered",
+      "topics": [
+        "Imaging"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "POCUS",
+          "strength": "weak",
+          "topic": "Imaging"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43120611/"
+    },
+    {
+      "pmid": "43120607",
+      "title": "Physiology-informed management of peripheral VA ECMO in adults with cardiogenic shock: a narrative review and four-domain framework for integrated bedside assessment.",
+      "abstract": "Peripheral veno-arterial extracorporeal membrane oxygenation (VA ECMO) can restore systemic perfusion in selected adults with refractory cardiogenic shock, but current randomised evidence supports careful selection rather than routine early cannulation in unselected populations. After cannulation, management requires interpretation of a native circulation interacting with venous drainage, extracorporeal gas exchange, arterial return, and blood-circuit contact. This narrative review organises on-support physiology into four non-redundant domains: left ventricular loading and unloading; differential gas exchange and regional oxygen delivery; systemic oxygen exposure and metabolic demand; and patient-circuit haemocompatibility and haemostasis. Temperature management is considered separately as a clinical-state- and indication-specific cross-domain modifier with an independent evidence chain. The framework links serial bedside signals to cross-domain interpretation and explicitly labels evidence-supported findings, observational associations, consensus practice, physiological inference, author hypotheses, and evidence directness. Available evidence supports several physiological relationships and selected associations, whereas the evidence base for universal unloading triggers, oxygen or temperature targets, anticoagulation thresholds, and the clinical utility of this framework is still developing. The framework is a conceptual, hypothesis-generating synthesis for adults receiving peripheral VA ECMO for cardiogenic shock and requires substantial adaptation for pulmonary embolism, extracorporeal cardiopulmonary resuscitation (ECPR) or post-arrest support, and central or other surgical configurations. Prospective studies should determine whether structured multi-domain assessment improves recognition, reassessment, management consistency, or patient-centred outcomes.",
+      "journal": "Crit Care",
+      "authors": [
+        "Luo F",
+        "Meng C",
+        "Wu DF",
+        "Zhang B",
+        "Deng JL"
+      ],
+      "date": "2026 Sep 11",
+      "doi": "10.1016/j.eclinm.2025.103423",
+      "tier": "filtered",
+      "topics": [
+        "Cardiac Arrest"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "ECMO",
+          "strength": "strong",
+          "topic": "Cardiac Arrest"
+        },
+        {
+          "keyword": "ECPR",
+          "strength": "weak",
+          "topic": "Cardiac Arrest"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43120607/"
+    },
+    {
+      "pmid": "43120325",
+      "title": "Factors influencing emergency medical services response to trauma during mass casualty incidents: a scoping review.",
+      "abstract": "**BACKGROUND**: Emergency medical services (EMS) play a central role in the early management of injured patients during mass casualty incidents (MCIs). However, MCIs can rapidly exceed routine prehospital capacity and expose challenges related to scene access, evacuation, triage, communication, resource allocation and coordination. This scoping review aimed to identify and synthesise the original published evidence on factors influencing EMS effectiveness in prehospital trauma care during MCIs.\n\n**METHODS**: This scoping review followed the Arksey and O'Malley framework and was reported in accordance with the PRISMA-ScR guideline. PubMed, CINAHL via EBSCO, Web of Science and ProQuest were searched for English-language, peer-reviewed original studies published between January 2015 and July 2026. Of 2,116 identified records, 15 original studies met the eligibility criteria. Data were charted, thematically synthesised and methodologically appraised using study design-appropriate critical appraisal tools.\n\n**RESULTS**: The included studies comprised retrospective observational studies, case series, simulation-based studies, a Delphi consensus study and a qualitative study. Three overarching themes were identified: (1) operational readiness and system capacity during MCIs; (2) triage decision-making and patient prioritisation; and (3) preparedness, learning systems and evidence gaps. The included evidence addressed recurring issues relating to standardised reporting and evidence synthesis, differences between simulated and real-world triage performance, and the availability of real-time decision support. Overall, the included studies demonstrated acceptable methodological quality, although most employed retrospective or simulation-based designs with inherent methodological limitations.\n\n**CONCLUSION**: EMS effectiveness in prehospital trauma care during trauma-related MCIs is shaped by the interaction between operational readiness, triage decision-making and preparedness systems. Strengthening command and communication, situational awareness, resource mobilisation, coordinated patient distribution and organisational preparedness may enhance EMS performance. Future prospective, multicentre studies are needed to evaluate operational strategies, triage approaches and decision-support interventions during real or highly realistic MCIs.\n\n**CLINICAL TRIAL NUMBER**: Not applicable.",
+      "journal": "Crit Care",
+      "authors": [
+        "Al Ruwaithi AA",
+        "Harthi N"
+      ],
+      "date": "2026 Sep 11",
+      "doi": "10.1186/s12873-025-01274-0",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Prehospital"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "prehospital trauma",
+          "strength": "weak",
+          "topic": "Prehospital"
+        },
+        {
+          "keyword": "prehospital",
+          "strength": "weak",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43120325/"
     },
     {
       "pmid": "43119806",
@@ -7547,6 +8287,83 @@
       "link": "https://pubmed.ncbi.nlm.nih.gov/43026662/"
     },
     {
+      "pmid": "43026563",
+      "title": "Impact of antibiotic prophylaxis on the occurrence of early-onset ventilator-associated pneumonia in trauma patients (antiVAP): a propensity score-weighted, retrospective cohort study.",
+      "abstract": "**BACKGROUND**: Short-course antibiotic prophylaxis has been associated with a reduced risk of early-onset ventilator-associated pneumonia (VAP) in selected populations, particularly patients with acute brain injury. However, its role in severely injured trauma patients remains controversial.\n\n**METHODS**: This multicentre, retrospective cohort study, conducted in 15 French trauma centres, included severely injured adults who required mechanical ventilation initiated within 24\u00a0h of admission and continued for at least 48\u00a0h. Propensity score-based analyses assessed the association between early antibiotic prophylaxis (initiated within the first 24\u00a0h of management and continued for up to 72\u00a0h) and patient outcomes. The primary outcome was early-onset VAP; secondary outcomes included late-onset VAP, extrapulmonary infections, duration of mechanical ventilation, ICU and hospital length of stay, and 30-day mortality.\n\n**RESULTS**: A total of 1,321 trauma patients were included. Antibiotic prophylaxis was administered to 746 patients (56%), with amoxicillin-clavulanic acid used in more than 90% of cases. Early-onset VAP occurred in 240 of 746 patients (32%) who received antibiotic prophylaxis and in 195 of 575 (34%) who did not. After inverse probability of treatment weighting (IPTW), antibiotic prophylaxis was not associated with early-onset VAP (weighted odds ratio [wOR] 0.87, 95% CI 0.66-1.22; p\u2009=\u20090.48). A cause-specific Cox model accounting for the competing risk of death before day 7 yielded similar results (cause-specific hazard ratio [csHR] 0.87, 95% CI 0.71-1.07; p\u2009=\u20090.19). Antibiotic prophylaxis was not associated with improve of secondary outcomes.\n\n**CONCLUSIONS**: Routine antibiotic prophylaxis in severely injured trauma patients was not associated with a reduced risk of early-onset VAP.\n\n**CLINICALTRIALS**: Gov ID NCT07059039 - Registration date: July, 10th 2025.",
+      "journal": "Crit Care",
+      "authors": [
+        "Foucrier A",
+        "Muchardt J",
+        "James A",
+        "Caffier C",
+        "Stan P",
+        "Ramonda V",
+        "Gamblin C",
+        "Langlet R",
+        "Bourgeois A",
+        "Lepretre P",
+        "Moyer JD",
+        "Ravaux H",
+        "Falzone E",
+        "Legros V",
+        "Carbonne H",
+        "Pottecher J",
+        "Fremery A",
+        "Pasqueron J",
+        "Vardon F",
+        "Florence AM",
+        "Weiss E"
+      ],
+      "date": "2026 Nov 12",
+      "doi": "10.1371/journal.pone.0113676",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43026563/"
+    },
+    {
+      "pmid": "43026548",
+      "title": "Acute kidney injury and renal replacement therapy: a critical synthesis of metabolic derangements and nutritional implications.",
+      "abstract": "**BACKGROUND**: Acute kidney injury (AKI) affects up to 50% of critically ill patients and is frequently complicated by severe metabolic derangements, requiring the initiation of replacement therapy (RRT) in 10-15% of cases. Despite substantial progress in the diagnosis of AKI and optimisation of RRT delivery, the nutritional management of these patients remains an underexplored area.\n\n**MAIN BODY**: AKI is increasingly recognised as a systemic metabolic disorder extending beyond impaired renal clearance. Key metabolic alterations include mitochondrial dysfunction, dysregulated gluconeogenesis, increased proteolysis and altered amino acid metabolism, with accelerated nitrogen wasting. These abnormalities are further amplified by acute systemic stress states, including sepsis, systemic inflammation, trauma, burns, liver dysfunction and multiorgan failure. RRT introduces additional metabolic consequences through extracorporeal losses of amino acids and micronutrients. Conversely, citrate anticoagulation, glucose-containing dialysate, and lactate-buffered solutions represent sources of clinically relevant calories. Current nutritional recommendations are largely extrapolated from heterogeneous intensive care populations. Available evidence suggests that AKI primarily influences energy balance rather than energy expenditure, which appears broadly comparable to that of other critically ill populations. While evidence specific to AKI is limited, protein provision of approximately 1.2-1.3 g/kg/day is generally recommended during critical illness. However, higher intakes of up to 1.7-2.5 g/kg/day may be considered in patients receiving RRT to offset extracorporeal amino acid losses and increased protein catabolism. In this setting, emerging concepts such as metabolic tolerance and biomarker-guided metabolic phenotyping may facilitate individualised nutritional strategies.\n\n**CONCLUSIONS**: AKI, particularly when requiring RRT, is associated with profound and dynamic metabolic disturbances that substantially influence energy and protein requirements, thereby making nutrition an integral component of organ support therapies. Future research should evaluate precision nutrition strategies that tailor nutritional support to the phase of critical illness, measured energy expenditure, metabolic tolerance, and RRT-related nutrient losses and gains. Such studies should prioritise patient-centred outcomes, including physical function and recovery, in addition to nutritional and metabolic endpoints.",
+      "journal": "Crit Care",
+      "authors": [
+        "Cutuli SL",
+        "Chapple LS",
+        "De Rosa S",
+        "Meersch-Dini M",
+        "Prowle JR",
+        "Stoppe C",
+        "Forni L",
+        "Ostermann M",
+        "Ronco C",
+        "See E"
+      ],
+      "date": "2026 Aug 13",
+      "doi": "10.1097/CCM.0000000000004153",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43026548/"
+    },
+    {
       "pmid": "43025392",
       "title": "Task-specific gait biomechanics following unilateral iliosacral screw fixation for posterior pelvic ring injury.",
       "abstract": "**BACKGROUND**: Patients treated with unilateral iliosacral screw fixation for posterior pelvic ring injury may experience residual functional limitations. It remains unclear how these limitations manifest during tasks with different biomechanical demands. This exploratory study compared task-specific gait biomechanics between patients after fixation and healthy controls.\n\n**METHODS**: In this prospective cross-sectional observational study, 11 patients after unilateral iliosacral screw fixation (mean age 68.73\u202f\u00b1\u202f9.89 years; 10 women) were compared with 21 healthy controls (52.48\u202f\u00b1\u202f20.36 years; 11 women). Participants performed level walking, stair climbing, and step crossing using an Xsens MVN inertial motion capture system. Pelvic kinematics and model-estimated muscle activation and joint contact forces were evaluated using Computed MyoGraphy. Repeated trials were analyzed using participant-level random-intercept mixed models adjusted for age and sex. Pelvic rotation during stair climbing was the primary outcome; other outcomes were secondary or exploratory.\n\n**RESULTS**: Pelvic rotation during stair climbing was lower in patients (adjusted difference -5.45\u00b0, 95% CI -7.98 to -2.92\u00b0; within-family FDR-adjusted q\u202f=\u202f0.0003). Contralateral pelvic tilt during step crossing was greater (adjusted difference 1.44\u00b0, 95% CI 0.46-2.41\u00b0; q\u202f=\u202f0.011). No statistically significant group differences were detected in the analyzed level-walking parameters, thoracic counter-rotation, lower-limb muscle activation, or hip joint contact-force asymmetry. Model-estimated peak L5-S1 joint contact force during stair climbing was lower in patients (adjusted difference -0.70\u202f\u00d7 body weight; q\u202f=\u202f0.001).\n\n**CONCLUSIONS**: Patients after posterior pelvic ring injury treated with unilateral iliosacral screw fixation showed task-specific differences in pelvic movement during demanding locomotor activities. The findings support including stair and step tasks in functional assessment, but do not establish that fixation caused the observed differences. Small sample size, demographic imbalance, and the absence of patient-reported outcomes limit clinical interpretation.",
@@ -7627,32 +8444,6 @@
       ],
       "has_strong_match": true,
       "link": "https://pubmed.ncbi.nlm.nih.gov/43025005/"
-    },
-    {
-      "pmid": "43024742",
-      "title": "Effect of Airway Assistant Training on Intubation Time During Simulated Prehospital Airway Management: A Pilot Study.",
-      "abstract": "**OBJECTIVES**: Challenging airways are common in the out-of-hospital setting, where delays or failure to secure the airway can result in significant morbidity and mortality. Therefore, this pilot study aimed to determine whether training paramedics in the role of airway assistant improves intubation time during a simulated regurgitating airway using suction-assisted laryngoscopy and airway decontamination (SALAD).\n\n**METHODS**: Twelve qualified paramedics were randomly allocated to one of two groups (\n\n**RESULTS**: Airway assistant training significantly reduced intubation time. The untrained group recorded a median intubation time of 102.5\u2009s (IQR 36), compared with 53\u2009s (IQR 19) in the trained group. Group comparisons demonstrated a statistically significant reduction in intubation time (\n\n**CONCLUSIONS**: In this pilot study, training paramedics to perform the airway assistant role significantly reduced intubation time in a simulated regurgitating airway. These preliminary findings suggest that incorporating structured airway assistant training into prehospital education programs may improve airway management performance in challenging environments. Given the small sample size and simulated setting, larger studies are required to confirm these findings and determine whether the observed benefits translate to clinical practice.",
-      "journal": "Prehosp Emerg Care",
-      "authors": [
-        "Bogaerts C",
-        "Micalos PS",
-        "Deravin LM"
-      ],
-      "date": "2026 Dec 03",
-      "doi": "10.1080/10903127.2026.2761043",
-      "tier": "filtered",
-      "topics": [
-        "Prehospital"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "prehospital",
-          "strength": "strong",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43024742/"
     }
   ]
 }
