@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T01:13:13.986287Z",
-  "total_articles": 236,
+  "generated": "2026-12-17T23:16:10.419967Z",
+  "total_articles": 246,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -379,6 +379,356 @@
   },
   "articles": [
     {
+      "pmid": "43202909",
+      "title": "The Rich Club of Neurosurgery: Identification, Subspecialty Structure, and Predictive Value of Early-Career Collaboration With Established Hubs.",
+      "abstract": "**BACKGROUND AND OBJECTIVES**: Rich-club organization is the preferential connection of high-degree nodes within a network that mediate communication and influence idea diffusion. We quantified rich-club ordering in academic neurosurgery, mapped it onto subspecialty leadership, and tested whether early-career collaboration with established hubs predicts subsequent rich-club entry.\n\n**METHODS**: OpenAlex was queried for all works (1946-2025) with a neurosurgery affiliation, yielding 320\u2009241 seed authors and 8.26 million coauthorship edges. A normalized rich-club coefficient \u03c1(k) was computed against degree-preserving random graphs, and neurosurgeons were identified using an own-affiliation filter. Nine subspecialty rich clubs were derived from topic-restricted subgraphs. Time to rich-club entry was modeled using Cox regression among 106\u2009963 authors first published in 1990 to 2008, adjusting for year-5 rich-club neighbor status, log year-5 partner count, and neurosurgeon status.\n\n**RESULTS**: \u03c1(k) rose monotonically to 2.09 at the upper limit of the well-sampled range (k = 1375), confirming robust rich-club ordering. The membership threshold was k* = 130. The leaderboard of the rich club was identified, and subspecialty leaderboards across vascular, glioma, deep brain stimulation, epilepsy, spine, radiosurgery, and traumatic brain injury aligned closely with contemporary leadership. A year-5 rich-club neighbor carried an adjusted hazard ratio of 1.75 (95% CI, 1.59-1.93, P < .001) for rich-club entry within 15 years; 80.6% of entrants had a rich-club neighbor by year 5, whereas pure productivity entry was vanishingly rare (<0.1%).\n\n**CONCLUSION**: Academic neurosurgery exhibits strong rich-club organization, and early collaboration with an established hub is an independent predictor of subsequent rich-club entry. These findings quantify a structurally inheritable leadership layer in neurosurgery and provide a quantitative foundation for trainee mentorship and faculty recruitment decisions.",
+      "journal": "Neurosurgery",
+      "authors": [
+        "Chacon A",
+        "Grossberg JA",
+        "Alawieh AM"
+      ],
+      "date": "2026 Dec 17",
+      "doi": "10.1227/neu.0000000000004320",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic brain injury",
+          "strength": "weak",
+          "topic": "TBI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43202909/"
+    },
+    {
+      "pmid": "43202857",
+      "title": "From Perspective to Imperative: A Call to Action for Implementation of Geriatric Trauma Guidelines.",
+      "abstract": "",
+      "journal": "J Am Coll Surg",
+      "authors": [
+        "Bongiovanni T",
+        "Egodage T"
+      ],
+      "date": "2026 Dec 17",
+      "doi": "10.1097/XCS.0000000000002338",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43202857/"
+    },
+    {
+      "pmid": "43199661",
+      "title": "Clinical efficacy of modified minimally invasive paratenon-preserving suture-bridge technique combined with early weight-bearing for acute Achilles tendon rupture.",
+      "abstract": "**PURPOSE**: This study aims to introduce the technique and clinical outcomes of modified minimally invasive paratenon-preserving suture-bridge technique combined with early weight-bearing for acute achilles tendon rupture (AATR).\n\n**METHODS**: A total of 25 patients received this modified surgical technique, with full weight-bearing initiated within 3 days postoperatively. Evaluations at the final follow-up included calf circumference, ankle range of motion (ROM), heel-rise height, Achilles Tendon Total Rupture Score (ATRS), American Orthopaedic Foot & Ankle Society Ankle Hindfoot Scale (AOFAS-AH), Visual Analogue Scale (VAS) and patient satisfaction.\n\n**RESULTS**: The mean follow-up duration was 21.24\u2009\u00b1\u20096.06 months (range, 12-32 months). Mean side-to-side differences were 0.71\u2009\u00b1\u20090.76\u00a0cm in calf circumference, 2.60\u2009\u00b1\u20094.22\u00b0 in ankle dorsiflexion, 0.20\u2009\u00b1\u20090.71\u00b0 in plantarflexion, and 5.05\u2009\u00b1\u20097.28% in heel-rise height. The excellent and good rates of functional outcomes ranged from 96% to 100%. The mean ATRS, AOFAS-AH and VAS scores were 94.56\u2009\u00b1\u20098.46, 98.72\u2009\u00b1\u20092.99 and 0.20\u2009\u00b1\u20090.50, respectively; the mean patient satisfaction score was 4.48\u2009\u00b1\u20090.73. All patients returned to routine daily activities and work. No sural nerve injury or wound infection occurred. Only one patient developed mild local soft-tissue irritation around the knotless anchor site. Patients reported low VAS scores and high ATRS and AOFAS-AH scores at the final follow-up.\n\n**CONCLUSION**: The modified minimally invasive paratenon-preserving suture-bridge technique combined with early weight-bearing provides favorable clinical outcomes and a low complication rate.",
+      "journal": "Eur J Trauma Emerg Surg",
+      "authors": [
+        "Zhu Y",
+        "Liu J",
+        "Zheng G",
+        "He G",
+        "Shang R",
+        "Zhong C",
+        "Chu S",
+        "Wang S"
+      ],
+      "date": "2026 Dec 16",
+      "doi": "10.1007/s00402-022-04535-w",
+      "tier": "core",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43199661/"
+    },
+    {
+      "pmid": "43199300",
+      "title": "The association between out-of-hospital drug-assisted airway management approach and peri-intubation hypoxemia or hypotension.",
+      "abstract": "**OBJECTIVES**: Rapid sequence intubation (RSI) is associated with improved intubation first pass success (FPS) compared to sedation-assisted intubation (SAI). Although the relationship between RSI and peri-intubation adverse events is well studied in emergency department and critical care settings, comparable prehospital evidence remains limited. We evaluated the association between RSI or SAI and new or worsening peri-intubation hypoxemia or hypotension in prehospital patients.\n\n**METHODS**: We performed a retrospective cohort study using the 2025 ESO Data Collaborative. Adults (\u226518\u202fyears) undergoing drug-assisted airway management (DAAM) during a 911 response, excluding cardiac arrest, were classified as RSI or SAI based on medications administered before the initial intubation attempt. Outcomes were new or worsening peri-intubation hypoxemia or hypotension. Mixed-effects Poisson regression estimated adjusted risk ratios (aRRs). Bayesian analyses were performed to provide additional clinical insights.\n\n**RESULTS**: Among the 10,571 patients from 410 EMS agencies, RSI was used in 80.5% and SAI in 19.5%. First-pass success was higher with RSI (85.8% vs 70.5%; absolute difference 15.3%, 95% CI 13.2%-17.4%). RSI was not associated with new or worsening hypoxemia (15.8% vs. 18.2%; adjusted RR 0.93, 95% CI 0.79-1.09) or new or worsening hypotension (12.5% vs. 14.1%; adjusted RR 1.01, 95% CI 0.86-1.20). Bayesian analyses were consistent with these results across optimistic, neutral, and pessimistic priors. Approximately half of the posterior probability lay within the prespecified region of practical equivalence for both new/worsening hypoxemia (52-56%) and new/worsening hypotension (48-51%). A minority of probability mass suggested slightly lower hypoxemia (35%) and slightly more hypotension (40%) with RSI than SAI.\n\n**CONCLUSIONS**: In this large national cohort, RSI was not associated with clinically meaningful differences in new or worsening peri-intubation hypoxemia or hypotension compared with SAI. These findings support the physiologic safety of RSI while reinforcing the importance of optimizing both procedural success and peri-intubation physiology during DAAM.",
+      "journal": "Am J Emerg Med",
+      "authors": [
+        "Meyer AC",
+        "Sauers R",
+        "Lechevet I",
+        "Snyder C",
+        "Page D",
+        "Jarvis JL"
+      ],
+      "date": "2026 Dec 05",
+      "doi": "10.1016/j.ajem.2026.11.041",
+      "tier": "filtered",
+      "topics": [
+        "Prehospital"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "prehospital",
+          "strength": "weak",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43199300/"
+    },
+    {
+      "pmid": "43199295",
+      "title": "Operative vs nonoperative management of Morel-Lavall\u00e9e lesions in fracture-free patients: Failure rates and clinical outcomes.",
+      "abstract": "**BACKGROUND**: Morel-Lavall\u00e9e lesions (MLLs) are closed soft tissue degloving injuries caused by shearing trauma. Despite their resource-intensive management, no consensus exists on optimal treatment. Prior studies included patients with concomitant fractures, confounding treatment selection as these patients typically undergo surgery for fracture fixation with MLLs often discovered incidentally intraoperatively. We hypothesized that operative management reduces failure rates in comparison to nonoperative strategies specifically in patients without concomitant fractures, where treatment choice reflects MLL management rather than fracture indication.\n\n**METHODS**: A retrospective cohort study was conducted on patients with MLLs treated at our Level 1 trauma center from 01/01/2010-10/31/2024. Patients with MLLs associated with underlying fractures and those with <\u202f3 months of follow-up were excluded. Demographics, injury mechanism, time to diagnosis and treatment, treatment strategy, and outcomes were collected from the medical record. Treatment strategy was categorized as either nonoperative management (observation, compression, aspiration, or sclerodesis) or operative management. The primary outcome was treatment failure, defined as persistent or recurrent lesion within 3 months of treatment.\n\n**RESULTS**: Among 90 patients without associated fractures, 42 underwent primary operative management, 27 were managed nonoperatively alone, and 21 underwent operative treatment after initial nonoperative failure. Treatment failure within 3 months was significantly lower in patients treated operatively from the outset than in those initially managed nonoperatively (5% [2/42] vs 63% [30/48], p\u202f<\u202f0.001). Failure rates were high across nonoperative modalities: observation, 74% (14/19); compression, 53% (9/17); aspiration, 67% (16/24). When analyzed by treatment ultimately received, operative management remained associated with lower failure than nonoperative management (10% [6/63] vs 33% [9/27], p\u202f=\u202f0.017).\n\n**CONCLUSIONS**: Operative management of fracture-free MLLs was associated with significantly lower 3-month treatment failure than nonoperative management. Earlier operative management may be considered for selected patients, but prospective studies are needed to identify those most likely to benefit.\n\n**LEVEL OF EVIDENCE**: Level III, Therapeutic/Care Management.",
+      "journal": "Injury",
+      "authors": [
+        "Abu-Hamdan F",
+        "Holland H",
+        "Tatakis A",
+        "Bergner C",
+        "Dilday J",
+        "Iverson KR",
+        "Carver T"
+      ],
+      "date": "2026 Dec 08",
+      "doi": "10.1016/j.injury.2026.113975",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Systems/QI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "trauma centre",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43199295/"
+    },
+    {
+      "pmid": "43198968",
+      "title": "Spotting missed concussions in Home Alone wet bandits using\u00a0FIFA injury criteria: cross sectional\u00a0analysis.",
+      "abstract": "**OBJECTIVES**: To determine whether video analysis of the head impacts sustained by the so-called wet bandits (Harry and Marv) during attempted burglary in the popular festive film \n\n**DESIGN**: Retrospective illustrative analysis.\n\n**SETTING**: Video based analysis of an attempted residential festive burglary spree in suburban Chicago, USA.\n\n**PARTICIPANTS**: Two adult male burglars sustaining 15 identifiable head impacts. All observable craniofacial impacts were included.\n\n**MAIN OUTCOME MEASURES**: Red and yellow flag signs of possible concussion, opportunities for formal head injury assessment, and indications for immediate removal from burglary, as assessed by FIFA injury spotters.\n\n**RESULTS**: Two experienced FIFA injury spotters who independently reviewed each head impact, based on the FIFA 2026 World Cup injury spotter framework, identified 15 head impact events. After the initial independent assessments, seven observations were identified as equivocal and discussed further to reach a consensus interpretation. One red flag and 27 yellow flags were observed. Impact mechanisms of concern occurred in 14 of 15 (93%) events, lying motionless in eight of 15 (53%), and dazed or confused facial expression in five of 15 (33%). One red flag sign (one of 15, 7%) of absent protective action on falling after the head impact met the criteria for immediate and permanent removal from burglary. Despite repeated opportunities for intervention, neither participant underwent formal assessment for concussion or removal from criminal activity after any head impact (0/15, 0%). Instead, both adopted an ignore and persist strategy until compulsory removal by law enforcement.\n\n**CONCLUSIONS**: Using the FIFA injury spotter criteria identified repeated visible signs of possible concussion and multiple missed opportunities for clinical assessment and removal from burglary. Broader adoption of the World Health Organization's and FIFA's Suspect and Protect approach may have prevented further craniofacial trauma and, perhaps, a sequel. This study introduces the new concept of return to burglary, for which no validated guidelines currently exist.",
+      "journal": "BMJ",
+      "authors": [
+        "Weiler R",
+        "Peek K",
+        "Serner A",
+        "Massey A",
+        "Ahmed OH"
+      ],
+      "date": "2026 Dec 16",
+      "doi": "10.1016/j.jsams.2015.12.517",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "head injury",
+          "strength": "weak",
+          "topic": "TBI"
+        },
+        {
+          "keyword": "concussion",
+          "strength": "weak",
+          "topic": "TBI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43198968/"
+    },
+    {
+      "pmid": "43198419",
+      "title": "Age- and animal-specific patterns of dog and cat bites in US emergency departments, 2003-2025.",
+      "abstract": "**BACKGROUND**: Dog and cat bites are common causes of emergency department (ED) presentations, yet national patterns of injury distribution, infection risk, and age-specific characteristics are not fully understood. We characterized dog and cat bite injuries presenting to US EDs across age groups and animal types.\n\n**METHODS**: We performed a retrospective, survey-weighted analysis of the National Electronic Injury Surveillance System (NEISS) database from 2003 through 2025. Bites were identified by whole-word narrative keyword searches with manual validation. Encounters were stratified into pediatric (0-17\u202fyears), adult (18-64\u202fyears), and geriatric (\u226565\u202fyears) groups. Design-based tests with Bonferroni correction compared groups, and survey-weighted logistic regression evaluated factors associated with documented infection.\n\n**RESULTS**: Of 9544 encounters (weighted national estimate 388,128), 8713 (88.8%) were dog bites and 831 (11.2%) were cat bites. Pediatric patients had the highest proportion of head/neck injuries (34.5%), reaching 64.3% among children aged 0-5\u202fyears. The proportion of cat bites increased with age (2.6%, 14.0%, and 24.5%), as did documented infection (1.2%, 4.4%, and 8.6%); admission was most frequent among geriatric patients (5.7%). Cat bites predominantly involved the upper extremity (82.1% vs 45.5% of dog bites) and were associated with higher odds of documented infection (OR 7.60, 95% CI 5.77-10.03), as was geriatric age (OR 1.48, 95% CI 1.04-2.11).\n\n**CONCLUSIONS**: Dog and cat bite injuries presenting to US EDs demonstrate distinct age- and animal-specific patterns. Young children sustain head and neck injuries, mostly from dogs, whereas older adults have the highest proportion of cat bites, which carry a higher risk of infection, and may warrant heightened vigilance in the ED.",
+      "journal": "Am J Emerg Med",
+      "authors": [
+        "Zhang J",
+        "Hassan MT",
+        "Boroumand S"
+      ],
+      "date": "2026 Dec 10",
+      "doi": "10.1016/j.ajem.2026.12.018",
+      "tier": "filtered",
+      "topics": [
+        "Facial/Neck"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "neck injury",
+          "strength": "weak",
+          "topic": "Facial/Neck"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43198419/"
+    },
+    {
+      "pmid": "43198415",
+      "title": "Discriminative performance of predictors for mortality in severe traumatic brain injury: A multicenter Dutch cohort study.",
+      "abstract": "**BACKGROUND**: Accurate early prognostication following severe traumatic brain injury (TBI) remains a major clinical challenge. Multiple prognostic scores have been developed to guide clinical decision-making and risk stratification, but direct comparisons between models in a single, well-characterised cohort are limited.\n\n**METHODS**: We compared 14 established prognostic scores and models using the Dutch multicentre BRAIN-PROTECT cohort. Patients with an initial Glasgow Coma Scale (GCS) score >\u202f8, prehospital cardiopulmonary resuscitation, or referral to centres without complete outcome ascertainment were excluded. The primary and secondary outcomes were 24-hour and 30-day all-cause mortality, respectively. Discrimination was assessed using the area under the receiver operating characteristic curve (AUC). Pairwise comparisons were performed using the DeLong test among patients with both scores and the corresponding outcome available, with Holm-Bonferroni adjustment for multiple testing.\n\n**RESULTS**: Of 2589 patients, 1817 met the inclusion criteria, and 1704 had known mortality outcomes. Mortality was 16.0% at 24\u202fh and 32.8% at 30 days. Model-specific AUCs ranged from 0.571 (RTS) to 0.854 (IMPACT) for 24-hour mortality and from 0.533 (RTS) to 0.907 (IMPACT) for 30-day mortality. IMPACT, Rotterdam CT, MOST, and Helsinki CT demonstrated relatively high discrimination for 24-hour mortality, whereas IMPACT, CRASH, MOST, and Rotterdam CT had the highest AUCs for 30-day mortality.\n\n**CONCLUSION**: Discriminative performance varied considerably across prognostic instruments. Although multivariable and CT-based models generally demonstrated higher AUCs than traditional trauma scores, differences in predictor availability and analytic populations limit definitive model rankings. Simpler clinical scores, particularly GCS-P, retained meaningful discrimination for early mortality.",
+      "journal": "Injury",
+      "authors": [
+        "Ryalino C",
+        "van der Naalt J",
+        "Berger-Estilita J",
+        "Bossers SM",
+        "Bloemers FW",
+        "den Hartog D",
+        "van Lieshout EMM",
+        "Hoogerwerf N",
+        "Loer SA",
+        "Schwarte LA",
+        "Schober P",
+        "Absalom AR"
+      ],
+      "date": "2026 Dec 12",
+      "doi": "10.1016/j.injury.2026.113996",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Prehospital",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic brain injury",
+          "strength": "strong",
+          "topic": "TBI"
+        },
+        {
+          "keyword": "prehospital",
+          "strength": "weak",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43198415/"
+    },
+    {
+      "pmid": "43198414",
+      "title": "Three-dimensional fracture distribution patterns in Myerson Type B1 and Type B2 Lisfranc injuries: A computed tomography-based heat map analysis.",
+      "abstract": "**BACKGROUND**: Myerson type B Lisfranc injuries demonstrate variable fracture configurations that may not be fully characterized by conventional classification systems. This study aimed to evaluate three-dimensional fracture morphology and distribution patterns in Myerson type B1 and B2 Lisfranc injuries using computed tomography-based fracture mapping.\n\n**METHODS**: Computed tomography scans of patients with Lisfranc injuries were segmented and reconstructed into three-dimensional models. Fracture lines and comminution zones were mapped onto standardized templates using a computational registration pipeline and heat-map analysis. Comparative morphologic analyses between B1 and B2 subtypes were performed.\n\n**RESULTS**: Distinct fracture morphologies were identified between Myerson B1 and B2 injuries. B1 injuries predominantly involved the medial column, whereas B2 injuries demonstrated broader transverse extension and increased central-column involvement. Heat-map analysis revealed recurrent subtype-specific fracture propagation and comminution patterns.\n\n**CONCLUSIONS**: Type B1 injuries predominantly involved the medial column, whereas Type B2 injuries demonstrated dominant central and lateral column fracture patterns. However, clinically relevant overlap was observed, particularly in Type B2 injuries with medial column involvement despite lateral displacement being the defining radiographic feature.",
+      "journal": "Injury",
+      "authors": [
+        "Demirel M",
+        "Atasoy \u0130T",
+        "G\u00fcnbatar O",
+        "Bayrak OC",
+        "\u00c7al\u0131\u015f ZE",
+        "Ersin M",
+        "Ashkani-Esfahani S",
+        "Karaismailo\u011flu B"
+      ],
+      "date": "2026 Dec 09",
+      "doi": "10.1016/j.injury.2026.113977",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43198414/"
+    },
+    {
+      "pmid": "43198413",
+      "title": "Melatonin use and risk of tibial shaft nonunion after intramedullary nailing: A propensity-matched study using a broad federated network of global real-world data.",
+      "abstract": "**OBJECTIVES**: To determine the association between melatonin use and tibial shaft nonunion after intramedullary nailing.\n\n**METHODS**: This retrospective propensity-matched cohort study utilized the TriNetX federated real-world data network, which includes deidentified health records from 71\u202fU.S. healthcare organizations. Patients with tibial shaft fractures treated with intramedullary nailing between October 1, 2005, and October 1, 2025, who had a minimum of one year of postoperative follow-up were included. Subcohorts were created according to melatonin use and dose. Propensity score matching was performed. The primary outcome was tibial shaft nonunion within one year of fixation.\n\n**RESULTS**: A total of 28,057 patients were identified that met inclusion criteria. 4847 had documented melatonin exposure and 23,210 had no melatonin exposure. After propensity score matching, each cohort consisted of 4724 patients. Nonunion was observed in 629 patients (13.32%) in the melatonin cohort compared to 502 patients (10.63%) in the control group (p\u202f<\u202f0.0001). Of the 4847 patients with melatonin exposure, 219 were on 1\u202fmg or less, 3244 were on 1.5-3\u202fmg, and 533 were on greater than 3\u202fmg. After matching, nonunion was observed in 39 patients (18.48%) on melatonin 1\u202fmg or less compared to 30 patients (14.22%) in the control group (p\u202f=\u202f0.2362). In patients on 1.5-3\u202fmg of melatonin, 394 patients (12.37%) developed nonunion compared to 337 patients (10.58%) in the control group (p\u202f=\u202f0.0250). Those on greater than 3\u202fmg of melatonin had 91 cases of nonunion (17.37%) compared to 57 in the control (10.88%) (p\u202f=\u202f0.0026).\n\n**CONCLUSIONS**: Melatonin may increase the susceptibility of fracture nonunion in patients with tibial shaft fractures undergoing intramedullary nailing, with the strongest association observed at doses greater than 3 mg.",
+      "journal": "Injury",
+      "authors": [
+        "Spengler K",
+        "Adams T",
+        "Han B",
+        "LaFleur A",
+        "Canumay S",
+        "Krishnapillai Y",
+        "Schlechter J"
+      ],
+      "date": "2026 Dec 09",
+      "doi": "10.1016/j.injury.2026.113970",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43198413/"
+    },
+    {
+      "pmid": "43198412",
+      "title": "Minor injury turning into major morbidity and mortality in cirrhotic patients. A national level analysis.",
+      "abstract": "**INTRODUCTION**: Pre-existing condition of cirrhosis can adversely impact the outcome of trauma patient. Prior studies have evaluated the impact of the comorbid condition in patient with moderate to severe traumatic injury. There is a gap in the information regarding the impact of cirrhosis in patient who suffered from a minor injury. Our hypothesis was cirrhosis would increase mortality in patients following a minor injury.\n\n**METHODS**: We accessed the Trauma Quality Improvement Program (TQIP) database from 2019 to 2023. Patients demography, clinical information and outcomes were collected and compared between patients who had history of cirrhosis (CR+) with patients who did not have the cirrhosis ( CR -). Propensity score matching methodology was used to compare the two groups. The variable used for calculating the propensity score were age, injury severity score (ISS), Glasgow coma scale (GCS) score, and exact matching on the following variables (race [white], sex, trauma type, and angioembolization of liver, spleen, and other vascular structures. A p-value of < 0.05 was considered statistically significant.\n\n**RESULTS**: Propensity score matching created 14,973 pairs of patients. There were no significant differences between the CR- and CR+ groups regarding the age in years (median [IQR: 1st -3rd]: 63 [ 55-71] vs. 63 [ 55-71], P\u202f=\u202f0.994), sex ( [male]: 59.7% vs. 59.7%), race ( [white]: 81.6% vs. 81.6%), Injury severity score (ISS) (Medium [IQR]: 4 [4-5], 4 [4-5]) and Glasgow Coma Scale (GCS) scores (Medium [IQR]: 15 [15-15], vs.15[15-15]). Pair matched analysis showed more than five-fold increase in mortality with history of cirrhosis when compared to non-cirrhotic patients (4.2% versus 0.8%, P\u202f<\u202f0.0001). Cirrhotic patients were found to stay longer in the hospital (5 [5, 5] vs. 4 [3, 4], P\u202f<\u202f0.0001) and suffered from higher occurrence of complications ( Acute Kidney Injury (AKI) (odds ratio [95% CI]: 4.9 [3.556, 7.368]), acute respiratory distress syndrome (ARDS) (5.667 [2.661, 36.252]), Unplanned Admission to ICU (3.841 [3.216, 4.685]), and severe sepsis (6.643 [4.015, 15.059].\n\n**CONCLUSION**: Minor traumatic injury turned into major morbidity and mortality in cirrhotic patients when compared to non-cirrhotic patient.",
+      "journal": "Injury",
+      "authors": [
+        "Ahmed N",
+        "Kuo YH"
+      ],
+      "date": "2026 Nov 30",
+      "doi": "10.1016/j.injury.2026.113953",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Systems/QI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "injury severity",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        },
+        {
+          "keyword": "trauma quality",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43198412/"
+    },
+    {
       "pmid": "43197709",
       "title": "Predictive performance and external validity of venous thromboembolism risk stratification tools in trauma: A systematic review and meta-analysis.",
       "abstract": "**BACKGROUND**: Trauma patients are at elevated risk of venous thromboembolism (VTE), yet the predictive accuracy and external validity of existing VTE risk stratification tools remain uncertain. Several VTE risk stratification tools have been proposed to guide prophylaxis or surveillance decisions in trauma patients, but their validity, calibration, and clinical actionability across diverse populations remain uncertain.\n\n**METHODS**: We conducted a systematic review and meta-analysis of studies evaluating VTE risk prediction or stratification tools in adult trauma patients. We searched Embase, MEDLINE, and CENTRAL from inception to May 12, 2026. We assessed risk of bias and performed random-effects meta-analysis of area under the receiver operating characteristic curve values for models with \u22653 external validation studies. We summarized threshold-based performance and calibration metrics descriptively.\n\n**RESULTS**: We included 25 studies evaluating 10 distinct prediction tools, with the Trauma Embolic Scoring System (TESS) and Greenfield Risk Assessment Profile for Thromboembolism (RAP/RAPT) being the most frequently assessed models. Most studies were at high risk of bias and had major applicability concerns. Discrimination was moderate and highly variable: pooled area under the receiver operating characteristic curve was 0.75 (95% CI: 0.69-0.80) for TESS and 0.67 (95% CI: 0.63-0.71) for RAP/RAPT, with substantial heterogeneity and wide 95% prediction intervals (0.51-0.89 for TESS), indicating that performance in a new setting remains uncertain. Threshold-based performance was inconsistent, with only three score-threshold combinations supported by more than one study and wide variation in sensitivity and specificity. Calibration was reported among 9 of 63 reported model-performance estimates (14%), limiting assessment of whether predicted risks aligned with observed outcomes.\n\n**CONCLUSIONS**: Existing trauma VTE risk stratification tools demonstrate moderate and inconsistent discrimination, sparse calibration reporting, limited threshold reproducibility, and substantial heterogeneity across external validation studies. Current evidence does not support any score as a stand-alone tool to guide prophylaxis or surveillance decisions. Future work should prioritize externally validated, calibrated models that are tied to clinically actionable decisions.\n\n**LEVEL OF EVIDENCE**: Systematic Review and Meta-Analysis; Level III.",
@@ -452,30 +802,6 @@
       ],
       "has_strong_match": false,
       "link": "https://pubmed.ncbi.nlm.nih.gov/43197708/"
-    },
-    {
-      "pmid": "43197425",
-      "title": "\"Heavy Metal\": Poetry and Healing the Toxicity of Trauma.",
-      "abstract": "",
-      "journal": "JAMA",
-      "authors": [
-        "Campo R"
-      ],
-      "date": "2026 Dec 16",
-      "doi": "10.1001/jama.2026.20337",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43197425/"
     },
     {
       "pmid": "43196846",
@@ -2118,7 +2444,7 @@
         "Schoeneberg C"
       ],
       "date": "2026 Dec 14",
-      "doi": "10.1007/s00590-024-03997-5",
+      "doi": "10.1016/S0140-6736(20)30058-1",
       "tier": "core",
       "topics": [
         "General Trauma"
@@ -2260,7 +2586,7 @@
         "Heo K",
         "Zelenski N"
       ],
-      "date": "2026 Dec 01",
+      "date": "2027 Jan 1",
       "doi": "10.1016/j.injury.2026.113943",
       "tier": "filtered",
       "topics": [
@@ -4471,7 +4797,7 @@
         "Burisch C",
         "Sellmann T"
       ],
-      "date": "2026 Dec 07",
+      "date": "2026 Dec 16",
       "doi": "10.1080/10903127.2026.2765890",
       "tier": "filtered",
       "topics": [
@@ -5131,7 +5457,7 @@
         "Tachev R",
         "Todorova H"
       ],
-      "date": "2026 Nov 27",
+      "date": "2027 Jan 1",
       "doi": "10.1016/j.injury.2026.113942",
       "tier": "filtered",
       "topics": [],
@@ -5154,7 +5480,7 @@
         "Sudbeck C",
         "Bar-Or D"
       ],
-      "date": "2026 Nov 27",
+      "date": "2027 Jan 1",
       "doi": "10.1016/j.injury.2026.113936",
       "tier": "filtered",
       "topics": [
@@ -5455,7 +5781,7 @@
         "Klug SJ",
         "Uribe-Leitz T"
       ],
-      "date": "2026 Nov 20",
+      "date": "2027 Jan 1",
       "doi": "10.1016/j.injury.2026.113914",
       "tier": "filtered",
       "topics": [
@@ -5994,7 +6320,7 @@
         "Kim J",
         "Kang BH"
       ],
-      "date": "2026 Nov 21",
+      "date": "2027 Jan 1",
       "doi": "10.1016/j.injury.2026.113908",
       "tier": "filtered",
       "topics": [
@@ -8314,7 +8640,7 @@
         "Lauchlan R",
         "McCombie A"
       ],
-      "date": "2026 Nov 11",
+      "date": "2027 Jan 1",
       "doi": "10.1016/j.injury.2026.113901",
       "tier": "filtered",
       "topics": [
