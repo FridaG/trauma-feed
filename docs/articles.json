@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T23:14:39.517129Z",
-  "total_articles": 243,
+  "generated": "2026-12-19T22:39:45.941777Z",
+  "total_articles": 237,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -379,6 +379,137 @@
   },
   "articles": [
     {
+      "pmid": "43212562",
+      "title": "ECMO for combat casualties: current evidence, special considerations, and future directions.",
+      "abstract": "Extracorporeal membrane oxygenation (ECMO) has traditionally been used cautiously in trauma because of bleeding, coagulopathy, traumatic brain injury, and the need for repeated surgery. However, advances in venovenous ECMO (VV-ECMO), anticoagulation strategies, trauma critical care, and ECMO transport have broadened its potential role in selected trauma patients. Combat-related casualties represent a distinct subgroup: they are often young, previously healthy individuals with preserved cardiopulmonary reserve who may develop severe but potentially reversible respiratory or circulatory failure after penetrating, blast, thoracic, or polytraumatic injury. Current evidence supports ECMO as a feasible rescue strategy in selected trauma patients, particularly for refractory trauma-induced respiratory failure, although combat-specific data remain limited. In this review, we examine trauma-ECMO evidence and representative cases; patient selection; ECMO configuration; trauma-specific complications; care across military roles; contested evacuation; and resource allocation. Given the scarcity of combat-specific data, the proposed clinical and operational frameworks should be viewed as conceptual models rather than validated algorithms or consensus recommendations; ECMO should remain a highly selective, system-dependent rescue strategy rather than a routine battlefield therapy.",
+      "journal": "Crit Care",
+      "authors": [
+        "Parnasa E",
+        "Rokach Y",
+        "Golomb M",
+        "Eisenkraft A",
+        "Gelman R",
+        "Nissan BE",
+        "Sarkar I",
+        "Asleh R",
+        "Amir O",
+        "Nachman D"
+      ],
+      "date": "2026 Nov 03",
+      "doi": "10.1097/TA.0b013e3182755dcc",
+      "tier": "filtered",
+      "topics": [
+        "Cardiac Arrest",
+        "General Trauma",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic brain injury",
+          "strength": "weak",
+          "topic": "TBI"
+        },
+        {
+          "keyword": "ECMO",
+          "strength": "strong",
+          "topic": "Cardiac Arrest"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43212562/"
+    },
+    {
+      "pmid": "43211253",
+      "title": "Hyperacute rosette cataract developing from an initially clear lens after penetrating ocular injury.",
+      "abstract": "**OBJECTIVE**: To describe the hyperacute development of a traumatic rosette cataract from an initially clear crystalline lens after penetrating ocular injury and highlight the importance of repeat examination when vision deteriorates.\n\n**METHODS**: A 16-year-old boy presented approximately 30\u202fmin after a high-velocity metallic wire penetrated the inferotemporal limbal region of his left eye. Best-corrected visual acuity (BCVA) was 20/20, and the crystalline lens was clinically clear. The wire was removed, and serial visual acuity and slit-lamp examinations were performed.\n\n**RESULTS**: Within 60\u202fmin after wire removal, BCVA decreased to 5/200, and repeat slit-lamp examination revealed a newly developed posterior subcapsular rosette cataract. The cataract remained visually significant at one week. Lens aspiration with in-the-bag monofocal intraocular lens implantation was performed. Focal anterior and posterior capsular fibrosis along the presumed injury trajectory was consistent with a previous focal capsular breach. Postoperative BCVA improved to 20/20 and remained stable at three months.\n\n**CONCLUSION**: An initially clear crystalline lens does not exclude rapidly evolving traumatic cataract after penetrating ocular injury. Acute visual deterioration should prompt repeat visual acuity assessment and anterior-segment examination even when the initial lens examination is normal.",
+      "journal": "Am J Emerg Med",
+      "authors": [
+        "Assadasombat K",
+        "Chokchaitanasin R",
+        "Choontanom R"
+      ],
+      "date": "2026 Dec 16",
+      "doi": "10.1016/j.ajem.2026.12.008",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "weak",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43211253/"
+    },
+    {
+      "pmid": "43211211",
+      "title": "Causal effect of injury mechanism on clinical features and hospitalization costs: A double/debiased machine learning study of road traffic injuries versus falls.",
+      "abstract": "**BACKGROUND**: The relative economic burden of road traffic injuries (RTI) versus falls remains unclear. This study estimated the causal effect of injury mechanism on hospitalization costs using double/debiased machine learning (DML).\n\n**METHODS**: This retrospective cohort study included 23,040 RTI (n\u202f=\u202f8921) and fall (n\u202f=\u202f14,119) patients from 13 hospitals in Xuzhou, China (2020-2023). Adjusted cost ratios (CR) were estimated via a Gamma log-link generalized linear model (GLM). Causal effects were derived using DML with random forests, supplemented by sensitivity analyses using alternative learners, alternative outcomes, and restricted subsamples.\n\n**RESULTS**: RTI patients were younger, predominantly reliant on out-of-pocket payment (82.36%), and incurred more head and chest injuries, whereas fall patients were older, more frequently insured, and sustained more spine and extremity fractures. The GLM indicated a 6.6% cost reduction for RTI (CR = 0.934, 95% CI: 0.917-0.950), while the DML estimate was attenuated to a 2.5% reduction (CR = 0.975, 95% CI: 0.962-0.989), driven primarily by 30.2% lower consumable costs (CR = 0.698). Out-of-pocket costs showed no significant difference. Heterogeneity analyses revealed that the cost advantage did not extend to severe injuries (ISS \u2265 25), where RTI costs exceeded those of falls by 33.3%.\n\n**CONCLUSIONS**: Road traffic injury was associated with modestly lower hospitalization costs than falls after causal adjustment, primarily attributable to lower surgical implant expenditure. However, this advantage was confined to mild-to-moderate injuries and reversed in severe trauma. These findings support geriatric-focused cost containment for fall-related fractures and strengthened financial protection for predominantly out-of-pocket RTI patients.",
+      "journal": "Injury",
+      "authors": [
+        "Zhou G",
+        "Wang L",
+        "Xue W",
+        "Zhu X",
+        "Liu X",
+        "Jin Y"
+      ],
+      "date": "2026 Dec 11",
+      "doi": "10.1016/j.injury.2026.113984",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43211211/"
+    },
+    {
+      "pmid": "43211210",
+      "title": "Association of admission TyG-BRI with in-hospital mortality in elderly patients with intertrochanteric femur fractures treated with A-PFN.",
+      "abstract": "**INTRODUCTION**: Intertrochanteric femur fractures carry high in-hospital mortality in elderly patients, and simple, early prognostic biomarkers are clinically valuable. The triglyceride-glucose-body roundness index (TyG-BRI) is a composite marker integrating insulin resistance and visceral adiposity. We investigated whether TyG-BRI calculated at hospital admission predicts in-hospital mortality in elderly patients treated with an antirotator proximal femoral nail (A-PFN) for intertrochanteric femur fracture.\n\n**PATIENTS AND METHODS**: In this single-center retrospective cohort study, patients aged \u2265\u202f65 years with low-energy intertrochanteric femur fracture treated with A-PFN within 48\u202fh (January 2021-January 2026) were reviewed; 296 of 678 eligible patients were included. TyG-BRI was calculated from admission fasting triglyceride, fasting glucose, waist circumference, and height. The primary outcome was all-cause in-hospital mortality. Discrimination was assessed by receiver operating characteristic (ROC) analysis; associations were tested with univariate and hierarchical multivariable logistic regression (Model A: age, sex; Model B: additionally hypertension, diabetes mellitus, cerebrovascular disease, and smoking).\n\n**RESULTS**: In-hospital mortality was 13.9% (41/296). TyG-BRI did not differ between non-survivors and survivors (median 40.0 vs 35.2; p\u202f=\u202f0.234). The ROC area under the curve for TyG-BRI was 0.558 (95% CI, 0.467-0.652), which was non-significant, and the confidence intervals of all evaluated indices included 0.500. TyG-BRI was not associated with mortality in univariate analysis (OR, 1.008; 95% CI, 0.989-1.027; p\u202f=\u202f0.403) or in the fully adjusted model (Model B adjusted OR, 1.008; 95% CI, 0.989-1.028; p\u202f=\u202f0.407). Smoking was the only independent predictor of in-hospital mortality (adjusted OR, 2.312; 95% CI, 1.117-4.785; p\u202f=\u202f0.024).\n\n**CONCLUSIONS**: Admission TyG-BRI does not predict in-hospital mortality in elderly patients undergoing A-PFN for intertrochanteric femur fracture. In-hospital mortality in this population appears to be driven by acute systemic stress and comorbidity burden rather than chronic metabolic-anthropometric risk, and smoking emerged as a stronger, readily available predictor.\n\n**LEVEL OF EVIDENCE**: III (prognostic).",
+      "journal": "Injury",
+      "authors": [
+        "Sar\u0131ta\u015f TB",
+        "Yavuz S",
+        "Ert\u00fcrk C"
+      ],
+      "date": "2026 Dec 15",
+      "doi": "10.1016/j.injury.2026.113997",
+      "tier": "filtered",
+      "topics": [
+        "Orthopaedic"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "femur fracture",
+          "strength": "weak",
+          "topic": "Orthopaedic"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43211210/"
+    },
+    {
       "pmid": "43210802",
       "title": "Watch Out Below! A Comparison of Hiking and Rock Climbing Falls at a Level I Trauma Center.",
       "abstract": "**OBJECTIVES**: Given the popularity of hiking and rock climbing, the injury patterns associated with these activities merit investigation. We hypothesize that lower extremity injuries would be more common in hiking and fewer head injuries would be seen in climbing due to helmet use.\n\n**METHODS**: This is an observational study and retrospective review of patients injured in a \"fall from cliff\" (ICD-10 W15.xxx) at a single Level 1 Trauma Center from January 2017 to December 2024. Data collected included: initial vitals, interventions, and transport time/method from field to hospital. Hospital data included injuries, length of stay, interventions, and discharge disposition. The groups were compared using Stata with p\u2009<\u20090.05 as significant.\n\n**RESULTS**: The cohort consisted of 127 patients, 51 rock climbers and 76 hikers, with similar demographics. Climbers more frequently used a helmet (65.2% vs. 5.3%, p\u2009<\u20090.001). The median fall distance was similar (20\u2009ft vs. 25\u2009ft, p\u2009=\u20090.682). Field extrication was mostly by helicopter (62.6%) and transport to the hospital by ground ambulance (65.4%). Hikers had more upper extremity injuries (38.2% vs. 19.6%, p\u2009=\u20090.026) and more laceration repairs (39.5% vs 9.8%, p\u2009<\u20090.001). Of the cohort, 22 (17.3%) were discharged from the emergency department while the remainder were admitted to the hospital, with an average length of stay of 4.6 days. Discharge disposition was mainly to home (83.5%), with 12.6% requiring inpatient rehabilitation and 2 mortalities, both climbers.\n\n**CONCLUSIONS**: Despite differences in helmet use, the injury pattern and treatment for climbing and hiking were similar, except for hikers having higher rates of lacerations and upper extremity injuries.",
@@ -481,7 +612,7 @@
         "Madrid E"
       ],
       "date": "2026 Dec 18",
-      "doi": "10.1002/14651858.CD016294",
+      "doi": "10.1136/bmjebm-2024-113025",
       "tier": "filtered",
       "topics": [
         "General Trauma"
@@ -8785,417 +8916,6 @@
       ],
       "has_strong_match": true,
       "link": "https://pubmed.ncbi.nlm.nih.gov/43066074/"
-    },
-    {
-      "pmid": "43064595",
-      "title": "Does CT seatbelt sign, traumatic abdominal wall hernia or body habitus predict injuries and patient outcomes following a restrained motor vehicle collision? A New Zealand cohort study.",
-      "abstract": "**AIMS**: to assess for associations between CT seatbelt sign (CTSBS), traumatic abdominal wall hernia and central adiposity with the severity of injury and subsequent management following a restrained motor vehicle collision.\n\n**METHODS**: Included patients were all major trauma patients (with an injury severity score \u226512), who were involved in a motor vehicle collision (MVC) and were restrained by a seatbelt, presenting to Christchurch Hospital between July 1st, 2018, and June 30th, 2023. Clinical data was collected prospectively by the Trauma team nursing staff at the time of injury and throughout the patient's admission. Original trauma CT imaging either performed at Christchurch hospital or the presenting hospitals were re-reviewed by a trauma specialist radiologist, as well as a post part 2 FRANZCR final year radiology trainee. The presence of a seatbelt sign, injuries and central adiposity were calculated from these images. Both univariable and multivariable analyses were performed.\n\n**RESULTS**: After exclusions 316 patients were included in the study. For CTSBS, there was Statistically higher incidence and grade of organ injury in both the thoracic and abdominal compartments except for large thoracic and abdominal vascular injuries, spinal injuries and pelvic injuries. Multivariable analysis demonstrated 10.41 times higher rates of death when CTSBS is present albeit with just 11 deaths. Outcomes were also worse when CTSBS was present; Injury severity score (13% higher), number of operating sessions (15% higher), length of ICU stay (64% higher) and hospital stay (32% higher). Regarding traumatic abdominal wall hernias, there was a higher incidence of any intra-abdominal organ injury (p\u202f=\u202f0.042), as well as a higher incidence of GI tract (p\u202f<\u202f0.001) and mesenteric injuries (p\u202f<\u202f0.001). Regarding central adiposity, there was no significant difference of any of the measured outcomes when looking at different central adiposity groups except for number of operating sessions (p\u202f=\u202f0.012).\n\n**CONCLUSION**: The presence of a CTSBS or traumatic abdominal wall hernias are associated with a higher rate of organ injury and worse outcomes. Radiologists should include these signs in their reports. Differences in central adiposity have no significant associations with outcomes as the result of a restrained MVC.",
-      "journal": "Injury",
-      "authors": [
-        "Rouse D",
-        "Shekkeris A",
-        "Lauchlan R",
-        "McCombie A"
-      ],
-      "date": "2027 Jan 1",
-      "doi": "10.1016/j.injury.2026.113901",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Imaging",
-        "Prehospital",
-        "Systems/QI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "traumatic",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "major trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "injury severity",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        },
-        {
-          "keyword": "trauma CT",
-          "strength": "weak",
-          "topic": "Imaging"
-        },
-        {
-          "keyword": "trauma team",
-          "strength": "weak",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43064595/"
-    },
-    {
-      "pmid": "43064503",
-      "title": "When drowning surveillance misses the mechanism.",
-      "abstract": "",
-      "journal": "Emerg Med J",
-      "authors": [
-        "Bellini T",
-        "Parri N",
-        "Buratti S",
-        "Spiga G",
-        "Moscatelli A"
-      ],
-      "date": "2026 Nov 20",
-      "doi": "10.1136/emermed-2026-216575",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "drowning",
-          "strength": "strong",
-          "topic": "General Trauma"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43064503/"
-    },
-    {
-      "pmid": "43064337",
-      "title": "Total gastric and intragastric air volumes in immediate post-resuscitation whole-body computed tomography after out-of-hospital cardiac arrest: Association with airway management, aspiration, diaphragmatic position and initial blood gas analysis.",
-      "abstract": "**BACKGROUND**: Gastric distension (GD) may occur during cardiopulmonary resuscitation (CPR), but quantitative human data after out-of-hospital cardiac arrest (OHCA) remain limited. We quantified gastric volumes after OHCA and explored associations with prehospital airway strategy, CT-defined aspiration, diaphragmatic position, and initial blood gases.\n\n**METHODS**: This retrospective single-center study included OHCA patients undergoing post-resuscitation whole-body computed tomography (CT) within 180\u00a0min of emergency department (ED) admission between January 1, 2020, and March 31, 2025. Total gastric volume (TGV) and intragastric air volume (GAV) were quantified by CT volumetry.\n\n**RESULTS**: Of 255 identified patients, 120 underwent CT within 180\u00a0min. Median TGV was 594\u00a0mL (IQR 378.9-990.3\u00a0mL) and correlated strongly with GAV (\u03c1\u00a0=\u00a00.88; p\u00a0<\u00a00.0001). Among patients with an advanced airway at ED arrival, neither TGV (p\u00a0=\u00a00.20) nor GAV (p\u00a0=\u00a00.24) differed significantly between the tracheal airway (TA; n\u00a0=\u00a087) and supraglottic airway (SGA; n\u00a0=\u00a028) groups. CT-defined aspiration was numerically more frequent with SGA than TA (78.6% vs. 57.5%; OR 2.7; p\u00a0=\u00a00.071), whereas neither TGV nor GAV was associated with CT-defined aspiration. Weak positive correlations were observed between initial pCO\n\n**CONCLUSION**: Gastric volumes were high in this selected post-OHCA immediate CT (<180\u00a0min) cohort. No significant differences were detected according to recorded prehospital airway strategy, and gastric volume was not associated with CT-defined aspiration. The underlying mechanisms and clinical relevance warrant prospective investigation before preventive or therapeutic recommendations can be made.",
-      "journal": "Resuscitation",
-      "authors": [
-        "van der Laan M",
-        "Jessen R",
-        "Bergrath S",
-        "Ringelstein A",
-        "Reichel KL",
-        "R\u00f6dler JV"
-      ],
-      "date": "2026 Nov 20",
-      "doi": "10.1016/j.resuscitation.2026.111399",
-      "tier": "filtered",
-      "topics": [
-        "Prehospital"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "prehospital",
-          "strength": "weak",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43064337/"
-    },
-    {
-      "pmid": "43062117",
-      "title": "Frequency of On-Scene Goal-Directed Field Interventions for Pediatric Out-of-Hospital Cardiac Arrest in a Regional System of Care.",
-      "abstract": "**OBJECTIVES**: Early on-scene resuscitation improves outcomes from pediatric non-traumatic out-of-hospital cardiac arrest (OHCA); however, for pediatric patients, the early evacuation strategy remains commonplace. We sought to determine the frequency of goal-directed interventions initiated by paramedics prior to transport for pediatric patients with OHCA in a regional emergency medical services (EMS) system.\n\n**METHODS**: In this retrospective observational study and cross-sectional analysis, we analyzed the Cardiac Arrest Registry to Enhance Survival (CARES) and linked electronic patient care reports (ePCR) data for patients aged <15\u2009years treated by EMS for nontraumatic OHCA in Los Angeles (LA) County from January 2021 to December 2022. The primary outcome was the frequency of goal-directed therapies administered on scene prior to transport, which we defined as defibrillation for shockable rhythms and administration of epinephrine and fluid resuscitation for non-shockable rhythms. We also tabulated descriptive statistics regarding arrest characteristics, scene times, frequency of other prehospital treatments, and patient outcomes.\n\n**RESULTS**: Among 176 eligible pediatric OHCA cases analyzed in CARES, 112 (64%) were male, the median age was 10\u2009months (IQR 3-51), and 162 (92%) had an initial non-shockable rhythm. Of these, 156 patients were successfully linked to electronic patient care report (ePCR) records for analyses of prehospital interventions. Among 143 patients with non-shockable rhythms, EMS administered epinephrine before transport in 58 (41%) and fluids in 12 (8%). Among 13 patients with shockable rhythms, EMS delivered defibrillation before transport in 11 (85%). Bag-valve-mask (BVM) use was documented in 80 (51%) patients, although its timing relative to scene departure could not be determined. Median on-scene time was 10\u2009min (IQR 5-18). Ten patients (6%) survived to hospital discharge, including 6 (3%) with a favorable neurologic outcome.\n\n**CONCLUSIONS**: In this regional EMS system, fewer than half of patients with non-shockable rhythms received a dose of epinephrine and fewer than one in ten received intravenous fluids prior to transport, whereas most patients with shockable rhythms were defibrillated on scene. Further work is needed to identify barriers to timely delivery of on-scene resuscitative interventions.",
-      "journal": "Prehosp Emerg Care",
-      "authors": [
-        "Wang CG",
-        "Tolles J",
-        "Bosson N",
-        "Gausche Hill M",
-        "Toy J",
-        "Chang TP",
-        "Schiff J",
-        "Whitfield D",
-        "Wilhelm K"
-      ],
-      "date": "2026 Dec 07",
-      "doi": "10.1080/10903127.2026.2761025",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Prehospital"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "traumatic",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "prehospital",
-          "strength": "weak",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43062117/"
-    },
-    {
-      "pmid": "43061367",
-      "title": "Prevention of fireworks-related injuries: a systematic review and practice management guideline from the Eastern Association for the Surgery of Trauma.",
-      "abstract": "**BACKGROUND**: Fireworks-related injuries (FRIs) are an increasingly common and preventable problem worldwide. Fireworks have highly variable regulation, and yet there are no evidence-based guidelines for injury prevention.\n\n**METHODS**: A priori Population(s), Intervention(s), Comparison(s), and Outcomes (PICO) questions were created. PICO 1 asked, \"For children (age<18), should their interaction with fireworks be restricted to professional fireworks displays as compared to private fireworks use to reduce incidence of any FRI, rates of amputation, mortality, vision loss, and burns, and increase return to school or work after injury?\" PICO 2 asked, \"For both adults and children, should restrictive fireworks-related legislation, as opposed to more lenient legislation, be enacted to decrease the same outcomes?\" A systematic search and review of the literature was performed, and the quality of evidence was graded per the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) methodology. Final evidence-based recommendations were developed with working group consensus.\n\n**RESULTS**: No studies were included to answer the question related to professional versus private firework displays due to the lack of direct comparisons. Ten studies were identified to analyze the impact of fireworks-related legislation. Eight studies had positive results, suggesting that more stringent legislation of fireworks sale and use is associated with a lower incidence of FRI, and two studies showed no difference. Quality was deemed to be very low.\n\n**CONCLUSION**: Although of very low quality, available data are consistent in showing that more stringent legislation is associated with a lower incidence of FRI. We therefore conditionally recommend restrictive legislation to limit the sale and use of Class C fireworks by non-professionals to reduce FRI. We cannot make any recommendations regarding private fireworks use because of limited available data, but it is important to note that very few reported injuries occurred at professional displays.\n\n**LEVEL OF EVIDENCE**: Guideline; Systematic review, level IV.",
-      "journal": "Trauma Surg Acute Care Open",
-      "authors": [
-        "Spruce MW",
-        "Teichman AL",
-        "Lumbard DC",
-        "Colosimo C",
-        "Jarman MP",
-        "Iwuchukwu C",
-        "Koch R",
-        "Kartiko S",
-        "Elkbuli A",
-        "Tatebe L",
-        "Williams A",
-        "Shammassian B",
-        "Scantling DR",
-        "Mbaka M",
-        "Ortiz D"
-      ],
-      "date": "2026 Jan 1",
-      "doi": "10.7196/samj.3964",
-      "tier": "core",
-      "topics": [
-        "General Trauma",
-        "Systems/QI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "injury prevention",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43061367/"
-    },
-    {
-      "pmid": "43061366",
-      "title": "Feasibility of a prehospital point-of-care bioassay in patients with mild traumatic brain injury (GFAP-TBI): a pilot simulation study.",
-      "abstract": "**BACKGROUND**: Rapid prehospital identification of intracranial hemorrhage (ICH) after traumatic brain injury (TBI) remains a challenge. Point-of-care (POC) bioassays of biomarkers of ICH, glial fibrillary acidic protein, and ubiquitin carboxyl-terminal hydrolase L1 offer promise for early detection of intracranial injury and improved triage and prehospital treatment decisions.\n\n**METHODS**: We conducted a prospective pilot feasibility simulation study to evaluate operational implementation of a prehospital whole blood POC device (i-STAT Alinity, Abbott) performed by paramedics in Maryland. Emergency medical services (EMS) clinicians were trained to interact with physicians using a mobile communication platform, Pulsara, during a simulated prehospital encounter involving patients with mild TBI, Glasgow Coma Scale Score of 15, who would be eligible for a research protocol using the POC testing. Saline from a simulated IV was used in place of a blood draw. Time metrics were recorded, and participants completed postsimulation surveys assessing usability and workflow integration.\n\n**RESULTS**: Twenty-four paramedics completed simulations. Median time for teleconsent was 2 (IQR 2-2.5)\u2009minutes, device data entry 1 (1-2) minutes, and blood transfer to assay 1 (1-2) minutes. Median total workflow time from consent initiation to assay completion was 6.5 (5-7) minutes. Survey responses demonstrated high usability, with over 90% of participants reporting that training was sufficient. The device was easy to operate, and the workflow could be integrated into routine EMS care. All participants indicated willingness to adopt the device in clinical practice.\n\n**CONCLUSIONS**: In this pilot simulation study, prehospital teleconsent and implementation of a whole blood POC bioassay by paramedics were feasible within simulated EMS workflows and could be completed within typical transport intervals. These findings support further clinical investigation of biomarker-based triage strategies for patients with suspected TBI.",
-      "journal": "Trauma Surg Acute Care Open",
-      "authors": [
-        "Quinlan M",
-        "Levy MJ",
-        "Vetreno KG",
-        "Meyer T",
-        "Ziai WC"
-      ],
-      "date": "2026 Jan 1",
-      "doi": "10.1016/j.conctc.2016.03.002",
-      "tier": "core",
-      "topics": [
-        "General Trauma",
-        "Prehospital",
-        "TBI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "traumatic",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "traumatic brain injury",
-          "strength": "strong",
-          "topic": "TBI"
-        },
-        {
-          "keyword": "intracranial haemorrhage",
-          "strength": "weak",
-          "topic": "TBI"
-        },
-        {
-          "keyword": "prehospital",
-          "strength": "strong",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43061366/"
-    },
-    {
-      "pmid": "43061352",
-      "title": "Gram stain results provide reliable guidance for antibiotic decisions in a surgical trauma intensive care unit.",
-      "abstract": "**INTRODUCTION**: The frequent use of broad-spectrum antibiotics and rising antimicrobial resistance in the intensive care unit (ICU) makes antimicrobial stewardship essential. Gram stain results have been used to guide initial therapy, but their role in de-escalation is less defined. This study evaluated the reliability of Gram stain results for early antibiotic de-escalation, hypothesizing that blood culture Gram stains are highly predictive compared with other specimen types.\n\n**METHODS**: We conducted a retrospective diagnostic accuracy study of cultures from patients admitted to a surgical/trauma ICU during a 1-year period. Gram stain results were compared with final culture results to assess concordance. Specimen types with fewer than 20 samples were excluded from secondary analysis.\n\n**RESULTS**: Of 319 patients, 109 (34%) had cultures collected (n=378). Blood (42%), lung (28%), and urine (21%) were most common. Overall, Gram stain results demonstrated 73% positive predictive value (PPV), 87% negative predictive value (NPV), and 84% accuracy. Blood cultures (n=157) had 100% PPV and NPV with 100% accuracy. Urine cultures were highly reliable for identifying infection (PPV 100%) but less so for ruling out infection (NPV 93%, accuracy 94%). Lung cultures showed poor predictability (PPV 44%, NPV 70%, accuracy 63%).\n\n**CONCLUSION**: Gram stain results can support early antibiotic de-escalation in the ICU. Blood culture Gram stains are highly reliable, urine moderately so, while lung specimens are less predictive. These findings may inform antimicrobial stewardship strategies in critical care settings.\n\n**LEVEL OF EVIDENCE**: Diagnostic tests-level III.",
-      "journal": "Trauma Surg Acute Care Open",
-      "authors": [
-        "Hawthorne A",
-        "Cook SG",
-        "Holmes A",
-        "Butts C"
-      ],
-      "date": "2026 Jan 1",
-      "doi": "10.1186/s13756-019-0471-0",
-      "tier": "core",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43061352/"
-    },
-    {
-      "pmid": "43061338",
-      "title": "Bedside electromagnetic neuronavigation for cranial access procedures in neurotrauma and neurocritical care.",
-      "abstract": "**BACKGROUND**: Bedside cranial access devices (external ventricular drain (EVD), subdural evacuation port system (SEPS), parenchymal intracranial pressure (ICP) monitor) are foundational to neurotrauma and neurocritical care. Craniometric-based techniques are limited by aberrant anatomy, clot-filled ventricles, and complex extra-axial collections. Bedside electromagnetic (EM) neuronavigation registered to computed tomography (CT) imaging may enable precise targeting without requiring transport to the operating room, general anesthesia, or rigid cranial fixation.\n\n**METHODS**: We retrospectively reviewed patients undergoing bedside cranial procedures with EM-neuronavigation (Medtronic StealthStation) from November 1, 2025 to July 21, 2026 at our Level I trauma center neurocritical care unit for distorted anatomy, atypical targets, and/or high consequences of imprecision. Outcomes included device function, post-procedure neuroimaging confirmation of device placement, and navigation-related complications.\n\n**RESULTS**: Ten patients underwent 15 EM-navigated bedside procedures (11 EVDs, 2 SEPS, 2 parenchymal ICP monitors). Clinical indications included aneurysmal subarachnoid hemorrhage, traumatic brain injury, loculated subdural hematoma, ventriculitis, ventricular trapping, obstructive hydrocephalus, and intracerebral hemorrhage. Notably, EM-navigation enabled dual-catheter placement to access non-communicating ventricular compartments and optimized SEPS placements at maximal extra-axial collection thickness while avoiding vascular membranes. All procedures achieved intended device function and intended positioning on post-procedure imaging. There were no complications or revision procedures related to EM-navigation.\n\n**CONCLUSIONS**: In this single-center proof-of-principle series, bedside EM-navigation was feasible, safe, and readily integrated into high-risk patient care workflows in neurocritical care. Whether bedside neuronavigation improves procedural precision, supports clinician education, or reduces operative and transport needs was beyond the scope of the current study and requires well-designed prospective evaluation.\n\n**LEVEL OF EVIDENCE**: Level V, Therapeutic/Care Management.",
-      "journal": "Trauma Surg Acute Care Open",
-      "authors": [
-        "Aabedi AA",
-        "Sibih YE",
-        "Caldwell DJ",
-        "Letchuman V",
-        "Velasco MCV",
-        "Amorim E",
-        "Haddad AF",
-        "Chang D",
-        "Chung JE",
-        "Wang MB",
-        "Osorio RC",
-        "Chyall L",
-        "Halabi C",
-        "Hinson HE",
-        "Sun PP",
-        "Saigal R",
-        "DiGiorgio AM",
-        "Huang MC",
-        "Tarapore PE",
-        "Manley GT",
-        "Yue JK"
-      ],
-      "date": "2026 Jan 1",
-      "doi": "10.1016/j.jocn.2015.10.018",
-      "tier": "core",
-      "topics": [
-        "General Trauma",
-        "Systems/QI",
-        "TBI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "traumatic",
-          "strength": "weak",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "trauma centre",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        },
-        {
-          "keyword": "traumatic brain injury",
-          "strength": "weak",
-          "topic": "TBI"
-        },
-        {
-          "keyword": "subdural haematoma",
-          "strength": "weak",
-          "topic": "TBI"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43061338/"
-    },
-    {
-      "pmid": "43058864",
-      "title": "Accountability in emergency surgery: moving beyond blame toward high reliability: a WSES-JMESE position paper.",
-      "abstract": "**BACKGROUND**: Emergency surgery is characterized by clinical uncertainty, time pressure, evolving information, physiological instability, and substantial variability in available resources. In this setting, adverse outcomes may occur despite timely and appropriate care and should not automatically be interpreted as evidence of professional failure. Nevertheless, surgeons may be exposed to retrospective, outcome-driven, and overly individualized attribution of blame when the complexity of the original decisional environment is insufficiently considered. A structured framework is therefore needed to support fair, proportionate, and learning-oriented accountability in emergency surgical practice.\n\n**METHODS**: This evidence-informed position paper was developed through a structured multidisciplinary review of literature from patient-safety science, cognitive psychology, medical ethics, health-systems research, surgical professionalism, and high-reliability organization theory, complemented by iterative expert discussion within the World Society of Emergency Surgery-Journal of Medical and Surgical Errors working group. The literature was synthesized narratively to identify the principal contextual, cognitive, ethical, professional, and organizational domains relevant to fair accountability and adverse-event review in emergency surgery. The resulting statements were framed as ungraded evidence-informed Good Practice Statements according to the GRADE framework rather than clinical practice recommendations based on comparative effectiveness evidence.\n\n**RESULTS**: The synthesis identified seven interrelated principles for fair accountability in emergency surgery: contextual proportionality; distinction between accountability and blame; mitigation of hindsight, outcome, and attribution bias; recognition of distributed responsibility across individuals, teams, and systems; protection of professional integrity; procedural fairness and institutional responsibility; and application of high-reliability principles. Particular attention is given to the dynamic and time-dependent nature of emergency surgical decision-making, the incomplete representation of clinical reasoning in contemporaneous documentation, the limitations of population-based scoring systems and benchmarks, and the influence of resource availability on feasible treatment options. These principles were integrated into a structured framework for adverse-event review aimed at supporting proportionate analysis of adverse outcomes and avoiding premature attribution of individual blame when harm reflects interacting clinical, cognitive, team-level, and system-level factors.\n\n**CONCLUSIONS**: Accountability in emergency surgery should evaluate decisions according to the information, physiological condition, reasonable alternatives, and resources available at the time of care. Contextualization should not eliminate individual responsibility; rather, it should make responsibility attribution more accurate, proportionate, and fair. A bias-aware, procedurally fair, and high-reliability approach can protect surgeons from premature, punitive, outcome-driven blame while preserving legitimate accountability for unsafe practice, reckless conduct, or misconduct. Such a framework may strengthen patient safety, professional integrity, organizational learning, and public trust.",
-      "journal": "World J Emerg Surg",
-      "authors": [
-        "De Simone B",
-        "Kasongo L",
-        "Abu-Zidan FM",
-        "Karamagioli E",
-        "Biffl WL",
-        "Borzellino G",
-        "Pararas N",
-        "Di Saverio S",
-        "I\u015f\u0131k A",
-        "Landaluce-Olavarria A",
-        "Picetti E",
-        "Rasa HK",
-        "Paolillo C",
-        "Rubio-Perez I",
-        "Kaliterna TP",
-        "Kirkpatrick AW",
-        "Podda M",
-        "Di Meo G",
-        "Dal Mas F",
-        "Schena CA",
-        "Pantalone D",
-        "Ery\u0131lmaz M",
-        "Marchegiani F",
-        "De' Angelis N",
-        "Latifi R",
-        "Kaafarani H",
-        "Chuoillard E",
-        "Testini M",
-        "Saeidi S",
-        "Stahel PF",
-        "Sawyer RG",
-        "Moore EE",
-        "Pikoulis M",
-        "Coccolini F",
-        "Catena F"
-      ],
-      "date": "2026 Aug 25",
-      "doi": "10.1378/chest.10-2533",
-      "tier": "core",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43058864/"
-    },
-    {
-      "pmid": "43058857",
-      "title": "Evolution of surgical indication strategies and their impact on treatment outcomes in acute superior mesenteric venous thrombosis: a single-center retrospective cohort study.",
-      "abstract": "**BACKGROUND**: To compare how different surgical indication strategies affect treatment patterns and outcomes in patients with acute superior mesenteric vein thrombosis (SMVT), and to identify independent risk factors for intestinal wall full-thickness necrosis and in-hospital mortality.\n\n**METHODS**: We retrospectively analyzed 125 patients with acute intestinal ischemia secondary to SMVT from October 2014 to October 2025. Patients were divided into two chronological cohorts according to the change in surgical indication strategy implemented at our institution: the liberal surgical indication period (October 2014 - October 2023, n\u2009=\u2009102) and the strict surgical indication period (November 2023 - October 2025, n\u2009=\u200923). Baseline characteristics, treatment pathways, and in-hospital outcomes were compared between the two periods. Multivariate logistic regression was used to identify independent risk factors for in-hospital mortality and for full-thickness necrosis in patients undergoing surgery.\n\n**RESULTS**: The two periods were comparable with respect to baseline characteristics (P\u2009>\u20090.05). Compared with the liberal period, the strict period had significantly lower rates of early surgery (4.3% vs. 63.7%, P\u2009<\u20090.001) and overall surgery (26.1% vs. 80.4%, P\u2009<\u20090.001). Full-thickness necrosis was identified in a significantly higher proportion of surgical specimens in the strict period than in the liberal period (83.3% vs. 18.3%, P\u2009=\u20090.002). Patients in the strict period had a longer median hospital stay (19 days vs. 12 days, P\u2009=\u20090.011), a trend toward lower ICU admission (30.4% vs. 50.0%, P\u2009=\u20090.089), and no significant difference in mortality (13.0% vs. 7.8%, P\u2009=\u20090.423). Multivariate analysis showed that lactate\u2009\u2265\u20094 mmol/L (aOR\u2009=\u20097.545, 95%CI: 1.827-31.149, P\u2009=\u20090.005) and elevated D-dimer (aOR\u2009=\u20091.047, 95%CI: 1.012-1.084, P\u2009=\u20090.008) were independently associated with in-hospital mortality. Given the limited number of death events (n\u2009=\u200911), the above multivariate analysis results should be considered exploratory findings that require validation in larger prospective cohorts. In surgical patients, CT evidence of impaired bowel wall perfusion independently predicted pathologically confirmed full-thickness necrosis (aOR\u2009=\u20096.236, 95%CI: 1.663-23.388, P\u2009=\u20090.007).\n\n**CONCLUSION**: A strict surgical indication strategy with an anticoagulation-first approach was associated with a lower rate of surgery in SMVT patients and directs surgical intervention more precisely to those with established full-thickness necrosis. CT evidence of impaired bowel wall perfusion is a key warning sign for full-thickness necrosis and warrants urgent surgical evaluation. Hyperlactatemia and elevated D-dimer independently predict in-hospital mortality and should serve as core elements for early risk assessment and dynamic monitoring.",
-      "journal": "World J Emerg Surg",
-      "authors": [
-        "Chen L",
-        "Min L",
-        "Zhou C",
-        "Dong T",
-        "Zhao G",
-        "Liu L",
-        "Zhou G",
-        "Luo R",
-        "Kuang T",
-        "Wang D"
-      ],
-      "date": "2026 Aug 25",
-      "doi": "10.3760/cma.j.cn112139-20251222-00602",
-      "tier": "core",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43058857/"
     },
     {
       "pmid": "43055685",
