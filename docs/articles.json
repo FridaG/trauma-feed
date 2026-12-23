@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T00:03:37.704734Z",
-  "total_articles": 219,
+  "generated": "2026-12-23T23:54:41.622955Z",
+  "total_articles": 223,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -378,6 +378,165 @@
     "Cochrane Database Syst Rev": "filtered"
   },
   "articles": [
+    {
+      "pmid": "43233390",
+      "title": "Epinephrine Versus Advanced Airway Management as the First Post-Defibrillation Intervention in Shockable Out-of-Hospital Cardiac Arrest.",
+      "abstract": "**OBJECTIVES**: To examine outcomes according to whether epinephrine or advanced airway management (AAM) was recorded first after defibrillation in adults with initially shockable out-of-hospital cardiac arrest (OHCA).\n\n**METHODS**: This observational retrospective cohort study used the All-Japan Utstein Registry (2015-2023). Time zero (T0) was the first defibrillation by emergency medical services. Eligible adults had neither intervention recorded at or before T0 and at least one recorded strictly afterward, before return of spontaneous circulation (ROSC) or hospital arrival. Propensity score matching was exact on calendar year and elapsed minute to the first recorded intervention. The primary outcome was 1-month survival with favorable neurological outcome (Cerebral Performance Category 1 or 2); secondary outcomes were 1-month survival and prehospital ROSC. Risk differences (RDs; AAM-first minus epinephrine-first) were pooled across five imputations.\n\n**RESULTS**: Matching retained an average of 6,441 per group from 28,914 eligible patients. Before matching, neurological outcome and survival proportions were numerically higher with AAM-first. After matching, favorable neurological outcome occurred in 7.2% of AAM-first patients versus 10.0% of epinephrine-first patients (RD, -2.7 percentage points; 95% confidence interval [CI], -3.9 to -1.6). The RDs were -4.4 percentage points (95% CI, -6.0 to -2.9) for 1-month survival and -8.3 (95% CI, -9.7 to -6.9) for prehospital ROSC.\n\n**CONCLUSIONS**: Among matched adults with initially shockable OHCA who remained in arrest until the first recorded intervention, 1-month survival with favorable neurological outcome was more frequent with epinephrine recorded first than with AAM recorded first. This association does not establish which intervention should be prioritized.",
+      "journal": "Prehosp Emerg Care",
+      "authors": [
+        "Endo S",
+        "Kasuya I",
+        "Suzuki K"
+      ],
+      "date": "2026 Dec 23",
+      "doi": "10.1080/10903127.2026.2783808",
+      "tier": "filtered",
+      "topics": [
+        "Prehospital"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "prehospital",
+          "strength": "weak",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43233390/"
+    },
+    {
+      "pmid": "43229248",
+      "title": "Sex-based differences in prehospital analgesia among children and adolescents: a nationwide retrospective cohort study of physician-staffed HEMS missions.",
+      "abstract": "**BACKGROUND**: Sex-based disparities in pain management are well documented in adults but remain understudied in pediatric prehospital care. This study examined sex-specific differences in analgesic administration among children and adolescents and explored whether physician sex influenced treatment patterns.\n\n**METHODS**: In this retrospective cohort study, pediatric patients (0-17 years) with documented pain treated by German physician-staffed helicopter emergency medical services between January 2012 and June 2025 were analyzed. Primary outcomes were administration of any analgesia and opioid analgesia. Pain intensity was assessed on a 0-10 pain scale at first contact and handover. Analyses were stratified by sex and age, and interaction effects with physician sex were evaluated. Multivariable logistic regression was used to adjust for age, illness severity (NACA score), diagnosis group, and initial pain intensity.\n\n**RESULTS**: Among 14,148 patients, pain intensity at first contact was comparable between girls and boys. Nevertheless, girls were less likely to receive any analgesia (56.6% vs. 60.1%; p\u2009<\u20090.001) and opioid analgesia (36.6% vs. 41.7%; p\u2009<\u20090.001). After adjustment, the difference persisted for opioid analgesia (adjusted odds ratio [aOR] for boys 1.17; 95% CI 1.08-1.28) but not for any analgesia (aOR 1.06; 95% CI 0.96-1.16). Differences were most pronounced in adolescents aged 12-17 years. No significant interaction between patient sex and physician sex was observed. Pain scores at handover were similar in both groups.\n\n**CONCLUSIONS**: Female pediatric patients were less likely to receive analgesia, particularly opioids, despite reporting similar pain intensity. For opioids, this difference was not explained by age, illness severity, or diagnosis. The absence of an association with physician sex suggests that broader structural or implicit biases may contribute to these disparities. These findings highlight the need to further improve equity in prehospital pediatric pain management.\n\n**TRIAL REGISTRATION**: Retrospectively registered with the German Clinical Trials Register (DRKS00037729) on 19 August 2025.",
+      "journal": "Scand J Trauma Resusc Emerg Med",
+      "authors": [
+        "Ganter J",
+        "H\u00fcbsch L",
+        "Schmidt A",
+        "Busch HJ",
+        "Reifferscheid F",
+        "Rudolph M",
+        "Heinrich S"
+      ],
+      "date": "2026 Dec 19",
+      "doi": "10.1038/s41598-024-56072-8",
+      "tier": "core",
+      "topics": [
+        "Prehospital"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "helicopter emergency",
+          "strength": "weak",
+          "topic": "Prehospital"
+        },
+        {
+          "keyword": "HEMS",
+          "strength": "strong",
+          "topic": "Prehospital"
+        },
+        {
+          "keyword": "prehospital",
+          "strength": "strong",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43229248/"
+    },
+    {
+      "pmid": "43227862",
+      "title": "Emergency department thoracotomy survival after admission to the intensive care unit: A secondary analysis of an Eastern Association for the Surgery of Trauma (EAST) multi-institutional trial on damage control thoracotomy.",
+      "abstract": "**INTRODUCTION**: Emergency Department Thoracotomy (EDT) is a morbid procedure that is associated with high mortality. Studies of EDT often include patients who die in the trauma bay or operating room. Few studies exist that exclusively examine patients who survive EDT to intensive care unit (ICU) admission. This study aimed to evaluate EDT patients who both initially survived to ICU admission and survived to discharge. In addition, the study aimed to identify factors associated with risk of mortality.\n\n**METHODS**: A retrospective study (2007-2020) was performed at 26 level one trauma centers, which were recruited via the Eastern Association for the Surgery of Trauma website. Patients who underwent EDT and survived through admission to the ICU were included. The primary outcome was mortality during index hospitalization. Secondary outcomes included discharge disposition. Cox regression was used to identify risk factors associated with mortality through index hospitalization.\n\n**RESULTS**: Of 322 patients undergoing EDT who survived to ICU admission, 123 (38.2%) survived to discharge. Those who died prior to discharge more often sustained blunt trauma (49.3% vs 31.7%, p\u202f<\u202f0.01) presented without signs of life (48.2% vs 28.7%, p\u202f<\u202f0.01), and underwent a damage control thoracotomy (80.9%% vs 52.9% p\u202f<\u202f0.01.) The median time from admission to death was 1\u202fday (IQR 0-4). No patients with an abbreviated injury scale (AIS) for the head \u2265\u202f4 survived to discharge home. Cox regression analysis demonstrated an increased associated risk of death for patients undergoing damage control procedures (HR 2.66 95%CI 1.23-5.73 p\u202f<\u202f0.01), those with an initial pH <\u202f7.2 (HR 2.30, 95%CI 1.34-3.93 p\u202f<\u202f0.01), initial INR \u2265\u202f1.3 (HR 2.12 95%CI 1.04-4.30 p\u202f=\u202f0.04), and patients with an AIS head \u2265\u202f4 (HR 1.98 95%CI 1.06-3.69 p\u202f=\u202f0.03).\n\n**CONCLUSION**: This 14-year multicenter analysis demonstrated that over one-third of patients who survived EDT to ICU admission survived to hospital discharge. Most deaths occurred shortly after admission to the ICU. Significant acidosis, elevated INR, damage control procedures and severe head injuries were found to be independently associated with increased risk of mortality. Our findings offer prognostic information available for clinicians caring for EDT patients who survive to ICU admission, which may guide expectations for recovery and treatment.",
+      "journal": "Injury",
+      "authors": [
+        "Robinson TP",
+        "Meagher AD",
+        "Puzio TJ",
+        "Murphy P",
+        "Nahmias JT",
+        "Ruedinger B",
+        "Chang G",
+        "Wang G",
+        "Ratnasekera A",
+        "Cocanour CS",
+        "Taylor JV",
+        "Bugaev N",
+        "LeClair M",
+        "Powers T",
+        "Douglas AD"
+      ],
+      "date": "2026 Dec 12",
+      "doi": "10.1016/j.injury.2026.113979",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Haemorrhage",
+        "TBI",
+        "Thoracic"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "blunt trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "thoracotomy",
+          "strength": "strong",
+          "topic": "Thoracic"
+        },
+        {
+          "keyword": "damage control",
+          "strength": "strong",
+          "topic": "Haemorrhage"
+        },
+        {
+          "keyword": "head injury",
+          "strength": "weak",
+          "topic": "TBI"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43227862/"
+    },
+    {
+      "pmid": "43227771",
+      "title": "Association of albumin and clinical outcomes in patients with rhabdomyolysis: A retrospective cohort study.",
+      "abstract": "**BACKGROUND**: Early risk assessment in rhabdomyolysis relies largely on creatine phosphokinase (CPK), which correlates inconsistently with outcome. Serum albumin falls with inflammation, capillary leak and impaired synthesis and predicts outcome in other critically ill populations. We examined its association with clinical outcomes in severe rhabdomyolysis.\n\n**METHODS**: Single-center retrospective cohort of 611 patients admitted 2015-2025 with initial CPK >5000\u202fIU/L. The primary outcome was in-hospital mortality; secondary outcomes were acute kidney injury (AKI), continuous renal replacement therapy (CRRT), KDIGO AKI stage and hospital length of stay. Independent predictors were identified by forward stepwise binary logistic regression (entry P\u202f<\u202f.05, removal P\u202f>.10).\n\n**RESULTS**: In-hospital mortality was 14.2% (n\u202f=\u202f87), AKI 20.6% (n\u202f=\u202f126) and CRRT 7.4% (n\u202f=\u202f45). On multivariable analysis lower initial albumin was independently associated with mortality (Exp(B) 0.471, 95% CI 0.324-0.685) and CRRT (0.481, 0.320-0.723; both P\u202f<\u202f.001) but not with AKI.\n\n**CONCLUSIONS**: Lower initial serum albumin was independently associated with in-hospital mortality and CRRT requirement. Further prospective analysis is needed to confirm these findings.",
+      "journal": "Am J Emerg Med",
+      "authors": [
+        "Kim H",
+        "Ahn J",
+        "Hwang I",
+        "Lee SY",
+        "Jeon C",
+        "Kim E",
+        "Lee DS",
+        "Choi HS",
+        "Kim M"
+      ],
+      "date": "2026 Dec 08",
+      "doi": "10.1016/j.ajem.2026.12.011",
+      "tier": "filtered",
+      "topics": [
+        "Orthopaedic"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "rhabdomyolysis",
+          "strength": "strong",
+          "topic": "Orthopaedic"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43227771/"
+    },
     {
       "pmid": "43224421",
       "title": "What is the impact of mechanical circulatory support on outcomes in post-infarction ventricular septal rupture with cardiogenic shock? A systematic review.",
@@ -2200,7 +2359,7 @@
     {
       "pmid": "43191868",
       "title": "Association of Ambulance Transport With Acute Coronary Syndrome and Exploratory Evaluation of Its Addition to HEART and TIMI Scores: A Retrospective Study.",
-      "abstract": "**OBJECTIVES**: Early identification of acute coronary syndrome (ACS) remains challenging, and established clinical risk scores, including HEART and TIMI, do not incorporate prehospital characteristics such as mode of arrival. This study aimed to evaluate the association between ambulance transport and ACS diagnosed during the index emergency department (ED) evaluation among adults presenting with chest pain and to explore whether incorporating ambulance transport into HEART and TIMI scores improves discrimination.\n\n**METHODS**: This retrospective study included adults presenting to a tertiary ED with chest pain between July 2024 and April 2025. Patients were categorized according to ambulance transport or self-presentation. The independent association between ambulance transport and ACS was assessed using multivariable logistic regression. In a secondary exploratory analysis, one point for ambulance transport was added to the original HEART and TIMI scores. Original and modified scores were compared as continuous variables using receiver operating characteristic curve analysis. Modified scores were not used for clinical risk stratification, disposition decisions, or ACS diagnosis.\n\n**RESULTS**: Among 670 patients, 337 (50.3%) were transported by ambulance and 333 (49.7%) presented independently. Overall, 289 patients (43.1%) were diagnosed with ACS. ACS prevalence was significantly higher among ambulance-transported patients (62.3% vs. 23.7%, p\u2009<\u20090.001). Ambulance transport was independently associated with ACS (adjusted OR, 4.87, 95% CI, 3.34-7.12, p\u2009<\u20090.001). The AUCs for HEART and modified HEART were 0.943 (95% CI, 0.926-0.960) and 0.946 (95% CI, 0.926-0.962), respectively. Corresponding AUCs for TIMI and modified TIMI were 0.878 (95% CI, 0.853-0.902) and 0.897 (95% CI, 0.875-0.920), respectively.\n\n**CONCLUSIONS**: Ambulance transport was independently associated with ACS diagnosed during the index ED evaluation among patients presenting with chest pain. Adding ambulance transport resulted in a small, nonsignificant increase in the AUC of HEART and a statistically significant increase in the AUC of TIMI. These exploratory findings do not support modification of established HEART or TIMI clinical risk categories without prospective and independent validation.",
+      "abstract": "**OBJECTIVES**: Early identification of acute coronary syndrome (ACS) remains challenging, and established clinical risk scores, including HEART and TIMI, do not incorporate prehospital characteristics such as mode of arrival. This study aimed to evaluate the association between ambulance transport and ACS diagnosed during the index emergency department (ED) evaluation among adults presenting with chest pain and to explore whether incorporating ambulance transport into HEART and TIMI scores improves discrimination.\n\n**METHODS**: This retrospective study included adults presenting to a tertiary ED with chest pain between July 2024 and April 2025. Patients were categorized according to ambulance transport or self-presentation. The independent association between ambulance transport and ACS was assessed using multivariable logistic regression. In a secondary exploratory analysis, one point for ambulance transport was added to the original HEART and TIMI scores. Original and modified scores were compared as continuous variables using receiver operating characteristic curve analysis. Modified scores were not used for clinical risk stratification, disposition decisions, or ACS diagnosis.\n\n**RESULTS**: Among 670 patients, 337 (50.3%) were transported by ambulance and 333 (49.7%) presented independently. Overall, 289 patients (43.1%) were diagnosed with ACS. ACS prevalence was significantly higher among ambulance-transported patients (62.3% vs. 23.7%, \n\n**CONCLUSIONS**: Ambulance transport was independently associated with ACS diagnosed during the index ED evaluation among patients presenting with chest pain. Adding ambulance transport resulted in a small, nonsignificant increase in the AUC of HEART and a statistically significant increase in the AUC of TIMI. These exploratory findings do not support modification of established HEART or TIMI clinical risk categories without prospective and independent validation.",
       "journal": "Prehosp Emerg Care",
       "authors": [
         "Baysal R",
@@ -2212,7 +2371,7 @@
         "Paltac\u0131 S",
         "Beydilli \u0130"
       ],
-      "date": "2026 Dec 15",
+      "date": "2026 Dec 23",
       "doi": "10.1080/10903127.2026.2780823",
       "tier": "filtered",
       "topics": [
@@ -2343,7 +2502,7 @@
     },
     {
       "pmid": "43191224",
-      "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery (ESTES).",
+      "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery.",
       "abstract": "These guidelines are intended for educational use to build the knowledge of physicians and other health professionals in assessing the conditions and managing the treatment of patients undergoing extracorporeal life support (ECLS)/ECMO and describe what is believed to be useful and safe practice for ECLS and ECMO. The aim of clinical guidelines was to help clinicians make informed decisions about their patients. However, adherence to a guideline does not guarantee a successful outcome. Healthcare professionals must make their own treatment decisions about care on a case-by-case basis, after consultation with their patients, using their clinical judgment, knowledge, and expertise. These guidelines do not take the place of physicians' and other health professionals' judgment in diagnosing and treatment of patients. These guidelines are not intended to and should not be interpreted as setting a standard of care or being deemed inclusive of all proper methods of care nor exclusive of other methods of care directed at obtaining the same results. The ultimate judgment must be made by the physician and other health professionals and the patient considering all the circumstances presented by the individual patient, and the known variability and biologic behavior of the clinical condition. These guidelines reflect the data at the time the guidelines were prepared; the results of subsequent studies or other information may cause revisions to the recommendations in these guidelines to be prudent to reflect new data, but ELSO is under no obligation to provide updates. In no event will ELSO be liable for any decision made or action taken in reliance upon the information provided through these guidelines.",
       "journal": "J Trauma Acute Care Surg",
       "authors": [
@@ -2369,7 +2528,7 @@
         "Peek G",
         "Ruiyang RL"
       ],
-      "date": "2026 Dec 15",
+      "date": "2027 Jan 01",
       "doi": "10.1097/TA.0000000000004057",
       "tier": "core",
       "topics": [
