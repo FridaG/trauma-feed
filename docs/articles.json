@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T23:38:05.119910Z",
-  "total_articles": 207,
+  "generated": "2026-12-26T23:14:30.703618Z",
+  "total_articles": 204,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -378,6 +378,26 @@
     "Cochrane Database Syst Rev": "filtered"
   },
   "articles": [
+    {
+      "pmid": "43241637",
+      "title": "Functional recovery potential in fit older adults with hip fracture: a nationwide registry-based cohort study.",
+      "abstract": "**AIMS**: Hip fractures are considered an injury of frail, multimorbid older adults, yet a considerable number of patients have no major comorbidities and were functionally independent before the fall. Recovery research has largely focused on the overall, frailer population, leaving it unclear whether fit older adults regain their independence.\n\n**METHODS**: Retrospective cohort study using national registry data from the Dutch Hip Fracture Audit (2016-2024). We included complete cases with a combined fulfilment of: age \u2265\u202f60 years, community-dwelling without home care, pre-fracture Katz-ADL score 0-1 (fully or near-fully independent), Fracture Mobility Score (FMS) 1-2 (no mobility limitations or mobile outdoors with one aid), and ASA score I-II. Follow-up occurred at a single time point between 10 and 16 weeks. Insufficient functional recovery at follow-up was defined as no longer living at home and/or an increase of \u2265\u202f2 points on the Katz-ADL scale and/or an increase of \u2265\u202f2 points in FMS. Associated factors were identified with logistic regression.\n\n**RESULTS**: Of 10,345 patients, 85.6% lived at home without home care at follow-up; 84.1% of those Katz-ADL0 pre-fracture regained full independence; and 44.8% returned to FMS1. At follow-up, 3397 (32.8%) had insufficient functional recovery, associated with higher age, female sex, ASA II (vs I), dementia, higher Katz-ADL, lower FMS score, and per- or subtrochanteric fractures. After adjustment for these baseline characteristics, prolonged hospital stay and in-hospital complications were associated with insufficient recovery as well.\n\n**CONCLUSION**: Even among the fittest older adults with hip fractures, one in three does not functionally recover sufficiently. This challenges the assumption that pre-fracture fitness guarantees good recovery and identifies factors that may inform targeted post-acute care strategies. Dedicated research is needed to determine whether recovery potential is genuinely limited or left unexploited by current care.",
+      "journal": "Injury",
+      "authors": [
+        "Brunink EM",
+        "Achterberg WP",
+        "van Dam van Isselt EF",
+        "Hegeman JH",
+        "Willems HC"
+      ],
+      "date": "2026 Dec 24",
+      "doi": "10.1016/j.injury.2026.114022",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43241637/"
+    },
     {
       "pmid": "43241214",
       "title": "Pulmonary infection timing and 30-day neurological outcome after moderate-to-severe traumatic brain injury: A single-center retrospective cohort study.",
@@ -7882,134 +7902,6 @@
       ],
       "has_strong_match": true,
       "link": "https://pubmed.ncbi.nlm.nih.gov/43103041/"
-    },
-    {
-      "pmid": "43102618",
-      "title": "In-hospital management and disposition outcomes for patients with mild traumatic brain injury and isolated traumatic subarachnoid haemorrhage.",
-      "abstract": "**OBJECTIVE**: This study aims to review the in-hospital management and disposition of patients with traumatic brain injury (TBI) and a Glasgow coma score (GCS)\u2009\u2265\u200913 with isolated traumatic subarachnoid haemorrhage.\n\n**MATERIALS AND METHODS**: Retrospective single-center cohort study, using prospectively collected data from patient charts. All patients admitted to a neurosurgical department at a Danish university hospital, after TBI with radiological confirmed intracranial haemorrhage and GCS\u2009\u2265\u200913, were included. Data on the type of haemorrhage was collected. The outcomes of interest were length of hospital stay (LOS), repeated head CT (RHCT), discharge to in-patient rehabilitation, and neurosurgical intervention. Relative risk (RR) for discharge to inpatient rehabilitation and RHCT was calculated with traumatic subarachnoid haemorrhage (tSAH) as reference for acute subdural haemorrhage (aSDH), traumatic intracerebral haemorrhage (tICH) and epidural haemorrhage (EDH) as a pooled category.\n\n**RESULTS**: In the period April 1st, 2022, to December 31\n\n**CONCLUSION**: Patients admitted with mild TBI and isolated tSAH have a shorter LOS, lower risk of RHCT, and a lower risk of requiring inpatient rehabilitation at discharge, compared to patients with mild TBI and other types of intracranial haemorrhage. However, the current study is limited to a single-center retrospective design.",
-      "journal": "Eur J Trauma Emerg Surg",
-      "authors": [
-        "Vesterager JD",
-        "Dyrskj\u00f8t J",
-        "Aagaard KA",
-        "Riis JJ"
-      ],
-      "date": "2026 Nov 27",
-      "doi": "10.1097/TA.0000000000002645",
-      "tier": "core",
-      "topics": [
-        "General Trauma",
-        "TBI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "traumatic",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "traumatic brain injury",
-          "strength": "strong",
-          "topic": "TBI"
-        },
-        {
-          "keyword": "intracranial haemorrhage",
-          "strength": "weak",
-          "topic": "TBI"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43102618/"
-    },
-    {
-      "pmid": "43102615",
-      "title": "Expanding minimally invasive options in emergency general surgery: a multicentre evaluation of a novel MIS platform.",
-      "abstract": "**PURPOSE**: Emergency general surgery (EGS) carries elevated morbidity, and minimally invasive surgery (MIS) may reduce surgical trauma but remains limited by staffing, logistical, and technical barriers. The Maestro\n\n**METHODS**: This multicentre retrospective study compared 24 Maestro-assisted EGS cases (July 2024-April 2025) with 25 consecutive conventional laparoscopic cases performed by the same surgical team. Outcomes analysed included surgery time, conversion rate, postoperative complications, length of stay, and 30-day mortality. Analysis was stratified by procedure type: appendectomy, emergency colectomy, and small bowel obstruction surgery. Additional Maestro cases without baseline comparators were reported descriptively.\n\n**RESULTS**: Within comparable procedure groups, Maestro-assisted cases showed shorter surgery times: appendectomy (33.5 [31.5-42.3] vs. 76.0 [70.0-81.0] min, p\u2009=\u20090.002), emergency colectomy (135.0 [122.0-165.0] vs. 197.5 [159.3-220.0] min, p\u2009=\u20090.08), and small bowel obstruction (107.0 [28.0-110.0] vs. 108.0 [90.8-127.5] min, p\u2009=\u20090.54). No Maestro cases required conversion to open surgery, compared with 3 of 25 baseline cases (12%). Complication rates and length of stay were similar between groups. No device-related adverse events occurred.\n\n**CONCLUSION**: In this preliminary procedure-stratified analysis, Maestro-assisted EGS was associated with shorter surgery times and a trend toward shorter length of stay and lower conversion rates in complex procedures such as colectomy, while maintaining comparable safety outcomes. The platform appeared adaptable across diverse emergency indications and may support minimally invasive approaches in emergency settings. Larger, prospective studies will be necessary to confirm these observations and define the role of collaborative robotic platforms in emergency surgical care.",
-      "journal": "Eur J Trauma Emerg Surg",
-      "authors": [
-        "Cadi\u00e8re B",
-        "Mercoli H",
-        "Keller DS"
-      ],
-      "date": "2026 Nov 27",
-      "doi": "10.1177/1553350620971182",
-      "tier": "core",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "weak",
-          "topic": "General Trauma"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43102615/"
-    },
-    {
-      "pmid": "43102383",
-      "title": "Beyond the national average: Demographically stratified estimates of resource utilization for trauma systems planning.",
-      "abstract": "**BACKGROUND**: Trauma systems are planned for populations, but resources are consumed by individual patients whose needs vary by age, sex, and injury pattern. To estimate the resources a population will need, existing tools often apply simple national averages of what admissions consume, creating a potential mismatch between the resources needed and those available. We compared simple population size-based estimates against estimates stratified by patient demographics.\n\n**METHODS**: Using the American College of Surgeons Trauma Quality Programs Participant Use Files (2022-2024), we conducted a retrospective analysis of adult admissions to 502 Level I/II trauma centers. Per-admission estimates for seven resources were derived from pooled 2022-2023 admissions using three approaches: simple estimates based on population size, singularly stratified estimates by age, sex, or payer alone, and jointly stratified estimates combining all three. Estimates were applied to held-out 2024 admissions and percent error calculated, with a 2017-2019 sensitivity analysis.\n\n**RESULTS**: Among 1,803,746 derivation and 947,281 validation admissions, the simple estimate fell outside 10% of observed utilization in 40 of 63 subgroup and metric combinations, 21 higher than observed and 19 lower. Blood product estimates were 236% higher than observed among Medicare-covered patients. Stratifying on one characteristic corrected error chiefly within its own subgroups (59 of 63 within 10%). Applied jointly, age, sex, and payer brought 62 of 63 combinations within 10%, reducing median absolute error from 13.8% to 3.0%.\n\n**CONCLUSIONS**: Simple estimates differed from observed resource use by 10% or more for nearly every patient group examined, failing in both directions in a manner no single adjustment can correct. Stratification by age, sex, and payer, characteristics knowable before injury, substantially reduced this error.\n\n**LEVEL OF EVIDENCE**: Prognostic/Epidemiological; Level III.",
-      "journal": "J Trauma Acute Care Surg",
-      "authors": [
-        "Kennedy GE",
-        "Raykar NP",
-        "Choi J",
-        "Bulger EM",
-        "Dieleman JL",
-        "Scott JW"
-      ],
-      "date": "2026 Nov 27",
-      "doi": "10.1097/TA.0000000000005241",
-      "tier": "core",
-      "topics": [
-        "General Trauma",
-        "Haemorrhage",
-        "Systems/QI"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "blood product",
-          "strength": "weak",
-          "topic": "Haemorrhage"
-        },
-        {
-          "keyword": "trauma quality",
-          "strength": "weak",
-          "topic": "Systems/QI"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43102383/"
-    },
-    {
-      "pmid": "43099590",
-      "title": "Early inflammatory response is associated with antibiotic treatment outcomes in acute phlegmonous appendicitis: a retrospective cohort study.",
-      "abstract": "**BACKGROUND**: Acute phlegmonous appendicitis is considered an intermediate inflammatory subtype between uncomplicated and complicated appendicitis. Although nonoperative management is increasingly accepted for uncomplicated appendicitis, evidence for phlegmonous appendicitis remains limited. This study aimed to evaluate the 1-year success rate of antibiotic treatment and identify early factors associated with treatment outcomes.\n\n**METHODS**: This retrospective study included 476 patients with CT-defined acute phlegmonous appendicitis treated at Zhongshan Hospital between January 2021 and June 2025. Patients with incomplete follow-up were excluded from the primary analysis. Of these patients, 374 initially received antibiotic therapy, and the primary endpoint was the 1-year success rate of antibiotic treatment. Clinical characteristics, appendicolith status, and changes in inflammatory markers during the first 24\u00a0h were analyzed. Multivariable logistic regression was performed to identify factors associated with successful antibiotic treatment, and a nomogram was developed and internally validated. The model was considered exploratory and requires external validation before clinical application.\n\n**RESULTS**: The complete-case 1-year treatment success rate among the 374 patients receiving antibiotic therapy was 50.3% (188/374; 95% CI 45.2-55.3%). Patients with appendicoliths had a significantly lower success rate than those without appendicoliths (31.3%; 95% CI 21.5-43.2% vs. 54.4%; 95% CI 48.8-59.9%, P\u2009<\u20090.001). Baseline clinical characteristics showed limited association with treatment outcomes, whereas early inflammatory marker changes were more closely associated with outcomes. Multivariable analysis demonstrated that a WBC count decrease\u2009\u2265\u200920% (OR 1.92, 95% CI 1.08-3.42, P\u2009=\u20090.027) and a neutrophil percentage (N%) decrease\u2009\u2265\u20096% (OR 3.65, 95% CI 2.08-6.39, P\u2009<\u20090.001) within the first 24\u00a0h were independently associated with higher odds of successful antibiotic treatment. In contrast, the presence of appendicolith was independently associated with lower odds of successful antibiotic treatment (OR 0.46, 95% CI 0.25-0.85, P\u2009=\u20090.013). A nomogram incorporating these three variables demonstrated moderate discrimination (AUC\u2009=\u20090.738).\n\n**CONCLUSIONS**: Approximately half of patients with acute phlegmonous appendicitis achieved successful treatment with antibiotics. Early reductions in inflammatory markers were associated with treatment outcomes and may provide information for early risk stratification. A nomogram incorporating appendicolith status and early inflammatory marker changes may estimate the likelihood of treatment success; however, this model was considered exploratory and requires external validation.",
-      "journal": "World J Emerg Surg",
-      "authors": [
-        "Li B",
-        "Li R",
-        "Zhou G",
-        "Chen S",
-        "Min L",
-        "He H"
-      ],
-      "date": "2026 Sep 03",
-      "doi": "10.1001/jama.2021.20502",
-      "tier": "core",
-      "topics": [
-        "General Trauma"
-      ],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43099590/"
     }
   ]
 }
