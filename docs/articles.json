@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T01:00:48.011918Z",
-  "total_articles": 195,
+  "generated": "2026-12-31T00:44:57.615248Z",
+  "total_articles": 205,
   "all_topics": [
     "Abdominal",
     "Burns",
@@ -378,6 +378,495 @@
     "Cochrane Database Syst Rev": "filtered"
   },
   "articles": [
+    {
+      "pmid": "43257629",
+      "title": "Changes in Medical Debt After Traumatic Injury by Insurance Type for Lower-Income Working-Age Adults.",
+      "abstract": "This study attempts to evaluate changes in medical debt after traumatic injury by insurance type among lower-income, working-age adults.",
+      "journal": "JAMA Surg",
+      "authors": [
+        "Kennedy GE",
+        "Hemmila MR",
+        "Fendrick AM",
+        "Scott JW"
+      ],
+      "date": "2026 Dec 30",
+      "doi": "10.1001/jamasurg.2026.6214",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "strong",
+          "topic": "General Trauma"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43257629/"
+    },
+    {
+      "pmid": "43254580",
+      "title": "Clinician perspectives on point-of-care biomarkers and artificial intelligence for mild traumatic brain injury in UK emergency departments: a reflexive thematic analysis.",
+      "abstract": "**BACKGROUND**: Mild traumatic brain injury (mTBI) is a common presentation to emergency departments (EDs). Variation in assessment practices, clinical pathways and the use of clinical decision support tools (CDSTs) may influence resource and staff utilisation and, in turn, impact patient outcomes.\n\n**OBJECTIVES**: This study aimed to explore clinicians' accounts of current UK ED practice in mTBI management and the perceived utility of blood biomarkers and artificial intelligence (AI)-based CDSTs and to identify barriers and opportunities for their implementation in routine care.\n\n**METHODS**: Informed by a systems engineering perspective (people, systems, design and risk), the study examined how CDST innovations interact with emergency care processes and the wider National Health Service context. Semistructured interviews were conducted with a purposive sample of ED clinicians to understand workflows, decision-making and integration of novel tools. Transcripts were analysed using Braun and Clarke's reflexive thematic analysis, with themes developed inductively and refined iteratively through researcher reflection; the systems engineering perspective was not used as a coding frame.\n\n**RESULTS**: 13 interviews were conducted. Four core themes were developed; participants described CT as a central but imperfect basis of mTBI decision-making, with low thresholds to scanning ('the CT compromise'); diagnostic uncertainty and fragmented follow-up beyond the ED ('lost in the grey zone'); practice is shaped by resource pressures and national guidance ('pressure at the front door'), and participants were cautiously open to biomarkers and AI, providing ample evidence, guideline endorsement and new innovations integrating within existing workflows ('innovation on probation'). Within these themes, participants identified potential opportunities for point-of-care biomarkers and AI tools to streamline triage, enhance clinical confidence and support decision-making as adjuncts to CT or as a means of reducing the need for CT in selected patients. Barriers included concern about generating results that cannot be acted upon given limited structured follow-up for mTBI, the direct and indirect costs of new technologies, training requirements and concerns over reliability and the deceleration of care imposed by new tools.\n\n**CONCLUSIONS**: This study provides insight into clinicians' perceptions of current mTBI management and their views on the potential role of innovative CDSTs. Findings may inform future research on the design and implementation of practical, evidence-based solutions to improve patient care and resource efficiency.",
+      "journal": "Emerg Med J",
+      "authors": [
+        "Smith BG",
+        "Hobbs L",
+        "Kohler K",
+        "Forsyth F",
+        "Lecky F",
+        "Bashford T",
+        "Newcombe V"
+      ],
+      "date": "2026 Dec 29",
+      "doi": "10.1136/emermed-2026-215953",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "traumatic",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "traumatic brain injury",
+          "strength": "strong",
+          "topic": "TBI"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43254580/"
+    },
+    {
+      "pmid": "43254579",
+      "title": "Diagnostic accuracy of cranial point-of-care ultrasound for identifying intracranial haemorrhage in a paediatric emergency department: a systematic review and meta-analysis.",
+      "abstract": "**BACKGROUND**: Previous studies have evaluated the utility of ultrasonography for detecting intracranial haemorrhage (ICH) in neonatal intensive care settings. Although point-of-care ultrasound (POCUS) is widely used in paediatric emergency medicine, its diagnostic accuracy for identifying ICH remains unclear.\n\n**OBJECTIVES**: This study aimed to determine the diagnostic accuracy of POCUS for identifying ICH in infants.\n\n**METHODS**: A systematic review was conducted according to the Preferred Reporting Items for Systematic Reviews and Meta-analyses of Diagnostic Test Accuracy Studies (PRISMA-DTA) guidelines. PubMed, Embase (via Dialog) and the Cochrane Central Register of Controlled Trials (CENTRAL) were searched from inception to December 2025. Studies evaluating the diagnostic accuracy of POCUS for detecting ICH were included. Sensitivity and specificity were the principal measures of diagnostic accuracy for detecting ICH. Positive and negative likelihood ratios (LRs) were calculated as additional measures of diagnostic performance. Pooled estimates were calculated using a bivariate random-effects model. Study quality was assessed using the Quality Assessment of Diagnostic Accuracy Studies 3 (QUADAS-3) tool.\n\n**RESULTS**: Three studies involving 228 patients were included. The pooled sensitivity, specificity and positive and negative LRs of POCUS were 64.7% (95% CI 40.4% to 83.2%), 97.6% (95% CI 94.4% to 99.0%), 27.3 (95% CI 10.7 to 69.5) and 0.36 (95% CI 0.19 to 0.69), respectively. The QUADAS-3 assessment identified a high risk of bias in patient selection across all included studies, and the overall certainty of evidence was low.\n\n**CONCLUSION**: This systematic review and meta-analysis provided low-certainty evidence that POCUS has high specificity but low sensitivity for detecting ICH in infants in paediatric emergency care settings. Because only three studies were available and all had a high risk of selection bias, the findings should be interpreted cautiously. Positive POCUS findings require confirmatory neuroimaging, and negative findings cannot rule out ICH.",
+      "journal": "Emerg Med J",
+      "authors": [
+        "Mori T",
+        "Ihara T",
+        "Nomura O"
+      ],
+      "date": "2026 Dec 29",
+      "doi": "10.1136/emermed-2026-216472",
+      "tier": "filtered",
+      "topics": [
+        "Imaging",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "intracranial haemorrhage",
+          "strength": "strong",
+          "topic": "TBI"
+        },
+        {
+          "keyword": "POCUS",
+          "strength": "weak",
+          "topic": "Imaging"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43254579/"
+    },
+    {
+      "pmid": "43254578",
+      "title": "New chain of survival for cardiac arrest in pregnancy.",
+      "abstract": "**BACKGROUND**: Cardiac arrest in pregnancy is a rare but life-threatening emergency requiring additional time-critical interventions beyond those included in the traditional cardiac arrest chain of survival. Current international guidelines describe these interventions but do not present them within a conceptual framework that supports education, systems development and quality improvement.\n\n**METHODS**: We reviewed contemporary international resuscitation guidance and the published literature on maternal cardiac arrest to develop a pregnancy-specific chain of survival that integrates existing recommendations into a structured sequence of critical actions spanning bystanders, emergency medical services and hospital teams.\n\n**RESULTS**: We propose a five-link chain of survival comprising: (1) early recognition and call for help; (2) early cardiopulmonary resuscitation with manual uterine displacement; (3) early defibrillation; (4) early advanced care including timely consideration of resuscitative hysterotomy to relieve aortocaval compression; and (5) early access to specialist multidisciplinary care.\n\n**CONCLUSIONS**: This pregnancy-specific chain of survival provides a practical framework that translates existing guidance into a shared model to strengthen maternal cardiac arrest recognition, clinical training, system design, quality improvement and future research.",
+      "journal": "Emerg Med J",
+      "authors": [
+        "Leech C",
+        "Nutbeam T"
+      ],
+      "date": "2026 Dec 29",
+      "doi": "10.1136/emermed-2026-216632",
+      "tier": "filtered",
+      "topics": [
+        "Obstetric"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "resuscitative hysterotomy",
+          "strength": "weak",
+          "topic": "Obstetric"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43254578/"
+    },
+    {
+      "pmid": "43254577",
+      "title": "ToDay: a study to assess the safety and efficiency of a simplified diagnostic approach to deep vein thrombosis.",
+      "abstract": "**BACKGROUND**: Evidence-based lower limb deep vein thrombosis (DVT) testing in the emergency department is challenging for physicians to implement. The objective was to estimate the safety and efficiency of a new and simple algorithm for DVT testing, called ToDay.\n\n**METHODS**: A prospective diagnostic management study was conducted in two Canadian emergency departments (NCT06195787). The ToDay algorithm combines D-dimer testing with one clinical item: whether DVT is the most likely diagnosis in the emergency physician's opinion. If DVT is the most likely diagnosis, DVT is ruled out by a D-dimer of <500\u2009ng/mL fibrinogen equivalent unit. If DVT is not the most likely diagnosis, DVT is ruled out by a D-dimer <age-adjusted threshold. The primary outcomes were the 90-day failure rate and efficiency of the ToDay algorithm. The failure rate is the proportion of patients with DVT ruled out but who have an adjudicated venous thromboembolism during follow-up. Efficiency is the percentage of patients that did not require ultrasounds.\n\n**RESULTS**: Between December 2022 and December 2023, 863 patients were tested for DVT, of which 405 were excluded and 458 were enrolled. Thirty-three (7.2%) patients were diagnosed with DVT at index. Among 425 patients with DVT ruled out, two venous thromboembolism events occurred during follow-up, resulting in a failure rate of 0.5% (95% CI 0.1% to 1.7%). Two hundred patients did not need ultrasounds, giving an efficiency of 43.7% (95% CI 39.2% to 48.2%).\n\n**CONCLUSION**: The ToDay algorithm had a low failure rate and avoided ultrasounds in almost half of patients tested for DVT.\n\n**TRIAL REGISTRATION NUMBER**: NCT06195787.",
+      "journal": "Emerg Med J",
+      "authors": [
+        "Soon L",
+        "Clayton N",
+        "Morris NF",
+        "James P",
+        "D'Arsigny CL",
+        "Good D",
+        "Tarulli E",
+        "Parpia S",
+        "Germini F",
+        "de Wit K"
+      ],
+      "date": "2026 Dec 29",
+      "doi": "10.1136/emermed-2026-216241",
+      "tier": "filtered",
+      "topics": [
+        "Haemorrhage"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "fibrinogen",
+          "strength": "weak",
+          "topic": "Haemorrhage"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43254577/"
+    },
+    {
+      "pmid": "43254576",
+      "title": "Does patient age influence prehospital analgesia? A multicentre cohort study.",
+      "abstract": "**BACKGROUND**: Pain remains underassessed and undertreated in prehospital emergency medicine. Whether patient age influences management in physician-staffed emergency medical services (EMSs) is uncertain. This study evaluated whether analgesia administration and pain assessment documentation differ across age groups.\n\n**METHODS**: We conducted a retrospective multicentre cohort study across 10 physician-staffed EMS units between December 2023 and June 2024. Eligible patients had a painful chief complaint or diagnosis and a Glasgow Coma Scale \u226514. The primary outcome was either receiving at least one analgesic or having a documented Numeric Rating Scale (NRS) score of 0 without analgesic administration. The secondary outcome was documentation of pain intensity using the NRS. Multivariable logistic regression identified factors associated with belonging to the analgesia or no pain group.\n\n**RESULTS**: Of 3072 patients, 870 (28%) received at least one analgesic or had documented absence of pain without treatment. Pain intensity was documented in 675 (22%) patients. Compared with patients aged 40-59 years, those aged 60-79 years (adjusted odds ratio (aOR) 0.78; 95%\u2009CI 0.63 to 0.96)\u2009and \u226580 years (aOR 0.75; 95%\u2009CI 0.57 to 0.98) had lower odds of meeting this composite outcome. NRS documentation was associated with higher odds of the same outcome (aOR 4.57; 95%\u2009CI 3.78 to 5.52).\n\n**CONCLUSION**: In this multicentre study, older patients were less likely to receive analgesia or have documented absence of pain, suggesting possible age-related undertreatment of pain in prehospital care. NRS documentation was strongly associated with analgesic administration or documented absence of pain, highlighting the importance of systematic pain assessment.",
+      "journal": "Emerg Med J",
+      "authors": [
+        "Occelli C",
+        "Millet C",
+        "Coisy F",
+        "Darlet M",
+        "Bobbia X"
+      ],
+      "date": "2026 Dec 29",
+      "doi": "10.1136/emermed-2025-215507",
+      "tier": "filtered",
+      "topics": [
+        "Prehospital"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "prehospital",
+          "strength": "strong",
+          "topic": "Prehospital"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43254576/"
+    },
+    {
+      "pmid": "43254571",
+      "title": "Emergency medicine research priorities: progress, gaps and next steps.",
+      "abstract": "**BACKGROUND**: In 2015, the Royal College of Emergency Medicine (RCEM) partnered with the James Lind Alliance (JLA) to establish the first Emergency Medicine Priority Setting Partnership (EM PSP). By 2020, over \u00a38 million had been awarded to projects targeting these priorities. To ensure continued relevance, RCEM and JLA refreshed the PSP in 2022. This paper describes a structured review of all JLA EM PSP priorities and National Institute for Health and Care Excellence (NICE) research recommendations, funding and progress to answer these priorities and the identification of gaps and under-researched areas.\n\n**METHODS**: We used three approaches: (1) a systematic search of NICE research recommendations (2015-2025) was mapped against the JLA EM PSPs to generate a comprehensive list of EM priority questions; (2) targeted web searches and stakeholder engagement to identify progress in addressing JLA EM PSP and NICE EM-related priorities, including published research and grant funding; and (3) identification of unanswered priority questions.\n\n**RESULTS**: A total of 97 EM priority questions were identified (41 from NICE research recommendations, 30 JLA EM priorities from 2017 and 26 JLA EM priorities from 2022). 177 funded research projects aligned to these research priorities were identified, totalling >\u00a3131 million of funding. Progress has been made in many areas including haemorrhage, acute aortic syndrome, acute coronary syndrome, head injury imaging and chest injury. Gaps remain in many areas including mental health, emergency department crowding and staffing models.\n\n**CONCLUSION**: The JLA EM PSP has shaped EM research and led to a significant amount of research funding directly addressing EM research priorities, but significant gaps remain. Establishing a formal RCEM research network will strengthen research capacity, address under-researched areas and ensure EM research remains patient centred, relevant and impactful.",
+      "journal": "Emerg Med J",
+      "authors": [
+        "Groves J",
+        "Cottey L",
+        "Reed MJ",
+        "Fuller G",
+        "Smith JE"
+      ],
+      "date": "2026 Dec 29",
+      "doi": "10.1136/emermed-2026-216471",
+      "tier": "filtered",
+      "topics": [
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "head injury",
+          "strength": "weak",
+          "topic": "TBI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43254571/"
+    },
+    {
+      "pmid": "43253984",
+      "title": "Assessment of pelvic incidence in patients with fragility fractures of the pelvis: a multicenter retrospective case-control study.",
+      "abstract": "**BACKGROUND**: Fragility fractures of the pelvis (FFP) represent an increasingly relevant injury in ageing populations and are associated with substantial morbidity, loss of mobility and independence. Impaired bone quality and altered spinopelvic parameter may influence fracture susceptibility. Elevated pelvic incidence (PI) has been associated with increased lumbosacral stress and may contribute to altered load transmission across the posterior pelvic ring. Previous clinical data suggest elevated PI values in patients with FFP, but evidence remains limited.\n\n**PURPOSE**: To evaluate PI in patients with FFP, including a subanalysis comparing patients with more severe FFP types.\n\n**METHODS**: This multicenter retrospective case-control study compared median PI values of patients with FFP to those of age- and sex-matched controls without any fractures or lesions of the pelvic ring. Patients with FFP according to Rommens classification between January 2023 and September 2025 were included. Patients with a history of pelvic ring fracture or possible pathologic fractures were excluded. Controls were sex- and age-matched patients with the availability of CTs who underwent staging procedure. Controls with a history of pelvic ring fracture or possible pathologic fractures were excluded. PI was compared between patients with and without a FFP. A subgroup analysis of the pelvic incidence between patients with Rommens FFP IIc, III or IV and controls was conducted.\n\n**RESULTS**: A total of 176 patients were included. Median age of the cases was 82.0 years (IQR 77.0-85.0 years, 85.7% female). Controls had a median age of 78.0 years (IQR 74.0-86.0 years, 83.5% female). Median PI in cases (n\u202f=\u202f91, 85.7% female) was 56.0\u00b0 (IQR 49.0\u00b0-65.5\u00b0) versus 53.0\u00b0 (IQR 45.0\u00b0-60.0\u00b0) in controls (n\u202f=\u202f85, 83.5% female). Adjusted rank-based regression showed an estimated difference of 4.0\u00b0 (Hodges-Lehmann estimator (HL) 4.0\u00b0, 95% CI 0.8-7.8). Median PI with more severe FFP types was 59.0\u00b0 (IQR 51.7\u00b0-66.1\u00b0). Adjusted rank-based regression showed an estimated difference of 6.5\u00b0 (HL 6.5\u00b0, 95% CI 2.2-10.1).\n\n**CONCLUSIONS**: FFP were associated with higher median pelvic incidence values compared to controls. PI was even higher in more severe FFP. The diagnostic and therapeutic value of the PI needs to be evaluated in further studies.",
+      "journal": "Injury",
+      "authors": [
+        "Lodde MF",
+        "Sei\u00df D",
+        "Rosok D",
+        "Ottow C",
+        "Zwingenberger S",
+        "Rappert D",
+        "Pepke W",
+        "Lodde G",
+        "Stang A",
+        "Riesenbeck O",
+        "Horst K"
+      ],
+      "date": "2026 Dec 25",
+      "doi": "10.1016/j.injury.2026.114056",
+      "tier": "filtered",
+      "topics": [
+        "Pelvic"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "pelvic ring",
+          "strength": "weak",
+          "topic": "Pelvic"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43253984/"
+    },
+    {
+      "pmid": "43253983",
+      "title": "Achilles tendon ruptures over twenty years in the United States: Long-term trends, pandemic disruption, and sex-specific activity patterns.",
+      "abstract": "**BACKGROUND**: The present study evaluated the incidence and epidemiologic patterns of Achilles tendon rupture in the United States from 2006 through 2025.\n\n**METHODS**: A descriptive analysis used National Electronic Injury Surveillance System (NEISS) annual data from 2006 through 2025. Visits were identified using ankle/lower-leg and strain/sprain/avulsion codes combined with Achilles narrative terms; each record was counted once. NEISS-weighted national estimates and U.S. Census-adjusted incidence rates were calculated. Linear regression assessed annual trends.\n\n**RESULTS**: The cohort included 2949 emergency department visits, representing 111,003 weighted presentations. Incidence increased from 1.39 to 2.76 per 100,000 person-years from 2006 to 2025 (\u03b2=0.060 annually; 95% CI, 0.039-0.081; p\u202f<\u202f0.001), peaking among adults aged 35-39 years (4.52 per 100,000 person-years). Sports/recreation accounted for 85.6% of male and 58.1% of female presentations, while 41.9% of female presentations occurred in non-sports/other contexts. Presentations declined sharply in 2020 before increasing to a study high in 2025.\n\n**CONCLUSION**: Achilles tendon rupture incidence increased over two decades, with the highest incidence among adults aged 35-39 years and a substantially greater burden among men. Although sports and recreational activities accounted for most presentations in both sexes, more than two-fifths of presentations among women occurred outside these contexts. These findings highlight changing epidemiologic patterns and may help inform targeted prevention strategies.\n\n**LEVEL OF EVIDENCE**: Level III.",
+      "journal": "Injury",
+      "authors": [
+        "Huang JJ",
+        "Chintala S",
+        "Mai E",
+        "Wu KA",
+        "Mwamba RN",
+        "Lee W"
+      ],
+      "date": "2026 Dec 22",
+      "doi": "10.1016/j.injury.2026.114026",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43253983/"
+    },
+    {
+      "pmid": "43253982",
+      "title": "Spinopelvic dissociation: A comprehensive registry-based evaluation of clinical burden, management, and long-term patient-reported outcomes.",
+      "abstract": "**BACKGROUND**: Spinopelvic dissociation (SPD) represents one of the most severe sacral fracture patterns, typically resulting from high-energy trauma. There is limited data on long-term functional outcomes.\n\n**METHOD**: A retrospective cohort study was conducted using the Victorian State Trauma Registry (VSTR), including all patients with SPD treated at two major trauma centres between 2013 and 2018. Variables included demographics, mechanism of injury, injury severity, associated injuries, fixation strategy, length of stay, mortality, and patient-reported outcomes 9Pain, EQ-5D, return to work) at 6, 12 and 24 months.\n\n**RESULTS**: A total of 155 patients were identified (68.4% male). Injuries predominantly resulted from high-energy mechanisms. In-hospital mortality was 9.7%. Associated injuries were common, including intra-abdominal injury (52.3%), serious head injury (31.0%), thoracic injury (40.6%), and concomitant spinal and extremity fractures. Operative management most frequently involved lumbopelvic or combined fixation constructs. At 24 months, 56% reported mobility problems, 65% limitations in usual activities, 64% pain or discomfort, 46% anxiety or depression, and 56% had returned to work. Most patients had rapid improvement over the initial 12 months post injury but improvement plateaued thereafter.\n\n**CONCLUSION**: SPD is associated with substantial mortality and long-term disability despite modern fixation techniques. There was persistent pain, reduced quality of life, and limited return to work, consistent with international series. Associated injuries add to the complexity of rehabilitation and highlights the importance of long-term multidisciplinary rehabilitation and follow up pathways.\n\n**LEVEL OF EVIDENCE**: III.",
+      "journal": "Injury",
+      "authors": [
+        "Wertheimer A",
+        "Dipnall JF",
+        "Mannambeth RV",
+        "Guest C",
+        "Lau S",
+        "De Villiers D",
+        "Cameron P",
+        "Kong E",
+        "Turner P",
+        "Cunningham J",
+        "Liew S"
+      ],
+      "date": "2026 Dec 25",
+      "doi": "10.1016/j.injury.2026.114055",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Systems/QI",
+        "TBI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "major trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "injury severity",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        },
+        {
+          "keyword": "head injury",
+          "strength": "weak",
+          "topic": "TBI"
+        },
+        {
+          "keyword": "trauma registry",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43253982/"
+    },
+    {
+      "pmid": "43253981",
+      "title": "Mechanical complications after plate fixation of midshaft clavicle fractures: Age-related risk despite comparable fixation construct parameters.",
+      "abstract": "**INTRODUCTION**: Plate fixation of midshaft clavicle fractures is used across a broad age range, and mechanical failure of the construct remains an important complication. The relative contributions of patient age, fracture morphology, and fixation construct characteristics are not well established. The primary aim of this study was to assess the association between age and mechanical complications.\n\n**METHODS**: This retrospective two-centre cohort study included 219 patients who underwent plate fixation for midshaft clavicle fractures between 2012 and 2022, with a minimum follow-up of 11 months. Demographic, clinical, fracture-related, and operative characteristics were assessed, including screw configuration, plate size, and adjunct fixation. The primary outcome was a mechanical complication, defined as screw pullout or loosening compromising construct stability, plate breakage or bending, or secondary displacement. Secondary outcomes included overall postoperative complications, implant removal, and refracture after implant removal. Firth penalised logistic regression assessed age as a continuous variable, with additional adjustment for sex and treating centre in a supporting model.\n\n**RESULTS**: The cohort included 126 patients aged 18-44 years, 64 aged 45-59 years, and 29 aged 60 years or older. Mechanical complications occurred in 1 (0.8%), 2 (3.1%), and 4 patients (13.8%), respectively (p\u202f=\u202f0.004). Increasing age was associated with mechanical complications (unadjusted odds ratio per decade 2.38, 95% CI 1.35-4.20; p\u202f=\u202f0.003). Adjustment for sex and treating centre yielded similar results (adjusted odds ratio 2.56, 95% CI 1.37-4.78; p\u202f=\u202f0.003). Fracture morphology, screw configuration, and plate characteristics were similar across age groups, apart from lag screw and cerclage use (p\u202f=\u202f0.030 and p\u202f=\u202f0.038). Postoperative complications occurred in 17 patients (7.8%). Implant removal was less frequent in the older group (37.9% versus 82.5% and 75.0%; p\u202f<\u202f0.001). Among 163 patients undergoing implant removal, 6 (3.7%) sustained a refracture, more frequently in women than men (19.0% versus 1.4%; p\u202f=\u202f0.003).\n\n**CONCLUSIONS**: Mechanical complications increased with patient age despite similar screw and plate parameters. Attention to bone quality and construct stability appears warranted in older patients. Refracture after implant removal was uncommon but more frequent in women.",
+      "journal": "Injury",
+      "authors": [
+        "Pieringer A",
+        "Turnwald J",
+        "Teuben M",
+        "Todiras I",
+        "Welter J",
+        "Hess F"
+      ],
+      "date": "2026 Dec 26",
+      "doi": "10.1016/j.injury.2026.114048",
+      "tier": "filtered",
+      "topics": [],
+      "keyword_matches": [],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43253981/"
+    },
+    {
+      "pmid": "43253980",
+      "title": "What happens to the survivors? Quality of life, functional outcomes, and return to work after pelvic and acetabular fractures in patients with polytrauma in India.",
+      "abstract": "**BACKGROUND**: The purpose of this study was to assess health-related quality of life (HRQoL), functional outcomes, return to work, complications and mortality at least 2 years after pelvic ring and/or acetabular fractures in patients with polytrauma in India.\n\n**METHODS**: This retrospective cohort study at a Level I trauma center included adults injured between January 2021 and December 2024 with a pelvic ring and/or acetabular fracture and an Injury Severity Score (ISS) of \u2265\u202f16. Survivors, or a relative if the patient could not respond, were interviewed by telephone \u2265\u202f24 months after injury. HRQoL was measured with the EQ-5D-5L (Indian value set) and compared with age- and sex-matched Indian norms. Global function was assessed with the Glasgow Outcome Scale-Extended (GOS-E), and return to work among pre-injury earners.\n\n**RESULTS**: Of 108 patients (median ISS, 27; 104 met the Berlin definition of polytrauma), 15 (13.9%) died, 13 within 30 days, and 14 could not be traced (worst-case mortality, 26.9%). Of the remaining 79, 77 were interviewed at a median of 48.2 months (43% through a relative). The mean EQ-5D-5L index was 0.783 (95% confidence interval [CI], 0.716-0.845), against a matched norm of 0.826 (mean difference, -0.043; 95% CI, -0.118-0.024). Problems with mobility (66.2%) and usual activities (62.3%) were reported 1.75 and 1.83 times as often as expected, pain as often as expected, and anxiety or depression about one-third as often. Sixty-five (84.4%) were living independently (GOS-E\u202f\u2265\u202f5). Of 70 pre-injury earners, 49 (70.0%) had returned to work, 21 (30.0%) to unmodified work. Fracture-related infection occurred in 7 of 42 operatively treated patients (16.7%).\n\n**CONCLUSION**: Survivors reported overall HRQoL close to Indian norms, but problems with mobility and usual activities persisted, and most who returned to work had changed their duties or occupation. One in 7 patients died, most within 30 days. These findings can inform counselling and rehabilitation planning.\n\n**LEVEL OF EVIDENCE**: Prognostic Level III LEVEL OF EVIDENCE: III.\n\n**LEVEL OF CLINICAL CARE**: Level I Tertiary trauma centre.",
+      "journal": "Injury",
+      "authors": [
+        "Ramesh P",
+        "Imran A",
+        "Kumar PP",
+        "Srinivasan P",
+        "Devendra A",
+        "Armstrong BRW",
+        "Dheenadhayalan J",
+        "Rajasekaran S"
+      ],
+      "date": "2026 Dec 25",
+      "doi": "10.1016/j.injury.2026.114054",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Pelvic",
+        "Systems/QI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "polytrauma",
+          "strength": "strong",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "injury severity",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        },
+        {
+          "keyword": "trauma centre",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        },
+        {
+          "keyword": "pelvic ring",
+          "strength": "weak",
+          "topic": "Pelvic"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43253980/"
+    },
+    {
+      "pmid": "43253979",
+      "title": "Does Zone III REBOA truly spare the kidney? A high-volume single-center cohort study.",
+      "abstract": "**PURPOSE**: Resuscitative endovascular balloon occlusion of the aorta (REBOA) may control non-compressible torso hemorrhage in profound hemorrhagic shock, but organ failure remains a concern, particularly with Zone I occlusion. We investigated factors associated with acute kidney injury (AKI) after REBOA and whether Zone III occlusion spares renal function as presumed.\n\n**METHODS**: Patients undergoing REBOA at a single trauma center between August 2016 and November 2025 were retrospectively reviewed. AKI was staged using the 2012 Kidney Disease: Improving Global Outcomes criteria, with arrival creatinine as baseline, or the last value when an elevated arrival creatinine had normalized, and peak creatinine within 7 days. The primary outcome was AKI; secondary outcomes were AKI severity, renal replacement therapy, renal recovery, and time to AKI. Logistic regression and time-to-event analyses were performed.\n\n**RESULTS**: Of 225 patients, 174 were eligible and 137 with follow-up creatinine were analyzed; 76 (55%) developed AKI (stage 1, 32; stage 2, 9; stage 3, 35). Patients treated with Zone III rather than Zone I REBOA more often had a pelvic fracture (86% vs. 23%) and underwent transarterial embolization (TAE; 86% vs. 40%); AKI was more frequent (74% vs. 49%, p\u202f=\u202f0.016). Zone III REBOA remained associated with AKI after adjustment for demographics (adjusted odds ratio [aOR], 3.46; 95% confidence interval [CI], 1.43-8.38) or for injury severity and physiology (aOR, 2.91; 95% CI, 1.13-7.52). The association was not significant after adjustment for TAE and injury pattern (aOR, 2.22; 95% CI, 0.66-7.48) or without the renal replacement therapy criterion (aOR, 2.25; 95% CI, 0.99-5.12). With death as a competing event (n\u202f=\u202f174), the subdistribution hazard ratio was 2.79 (95% CI, 1.73-4.50) and the cause-specific hazard ratio 1.73 (95% CI, 1.07-2.78). Red cell transfusion within 24\u202fh was not associated with AKI. Renal function recovered in 95% of AKI survivors.\n\n**CONCLUSIONS**: AKI occurred in more than half of patients undergoing REBOA and, unexpectedly, was more frequent after Zone III occlusion. This association was attenuated and no longer statistically significant after adjustment for pelvic injury and concomitant TAE; the findings are hypothesis-generating. Prospective studies recording contrast exposure and balloon position are needed.",
+      "journal": "Injury",
+      "authors": [
+        "Jo H",
+        "Cho JR",
+        "Kim DH",
+        "Lee SW",
+        "Ma DS",
+        "Yun JH",
+        "Chang SW"
+      ],
+      "date": "2026 Dec 26",
+      "doi": "10.1016/j.injury.2026.114035",
+      "tier": "filtered",
+      "topics": [
+        "General Trauma",
+        "Haemorrhage",
+        "Pelvic",
+        "Systems/QI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "trauma",
+          "strength": "weak",
+          "topic": "General Trauma"
+        },
+        {
+          "keyword": "injury severity",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        },
+        {
+          "keyword": "trauma centre",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        },
+        {
+          "keyword": "pelvic fracture",
+          "strength": "weak",
+          "topic": "Pelvic"
+        },
+        {
+          "keyword": "REBOA",
+          "strength": "strong",
+          "topic": "Haemorrhage"
+        },
+        {
+          "keyword": "haemorrhagic shock",
+          "strength": "weak",
+          "topic": "Haemorrhage"
+        }
+      ],
+      "has_strong_match": true,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43253979/"
+    },
+    {
+      "pmid": "43253636",
+      "title": "Emergency department utilization prior to suicide.",
+      "abstract": "**OBJECTIVES**: Suicide is a leading cause of preventable death in the United States, with an estimated 49,000 deaths in 2023. Emergency departments (ED) are key points of intervention. The frequency of ED visits prior to suicide remains unclear. This study assesses ED utilization within 7, 30 and 365\u202fdays of suicide.\n\n**METHODS**: This retrospective cohort study analyzed all suicides within one county from 2010 to 2025. The medical examiner provided demographic information, mechanism and the date of death. ED visits within 7, 30 and 365\u202fdays prior to death were identified from two healthcare systems using electronic medical records Data extracted included patient demographics, chief complaints, diagnoses, and disposition. Visits were characterized as behavioral health or substance use-related complaints / diagnoses.\n\n**RESULTS**: There were 1350 documented suicides reported by the medical examiner. 1349 were studied. There were 214 (15.9%) ED visits within seven days of death. Of the 7-day visits, 171 (79.9%) were for the suicide. 43 (20.1%) of the 7-day visits were for reasons other than suicide-related injury. Behavioral health complaints / diagnoses were rare (17 or 7.9% of 7-day visits, 1.3% of total). There were 146 (10.8%) ED visits within 8-30\u202fdays of suicide, with 51 (34.9%) dispositioned with behavioral health complaints / diagnoses. There were 467 (34.6%) ED visits within 365\u202fdays of suicide.\n\n**CONCLUSION**: ED visits were uncommon in the days preceding suicide. Visits for behavioral health complaints / diagnoses were less common.",
+      "journal": "Am J Emerg Med",
+      "authors": [
+        "Krizo J",
+        "Sarode-Paciorek A",
+        "Haselton L",
+        "Butler N",
+        "Kerstetter-Fogle A",
+        "Orefice P",
+        "Murdakhayev E",
+        "Zonfa C",
+        "Poola P",
+        "Porter M",
+        "Mudrakola V",
+        "Shriber S",
+        "Jouriles N",
+        "Simon E"
+      ],
+      "date": "2026 Dec 19",
+      "doi": "10.1016/j.ajem.2026.12.024",
+      "tier": "filtered",
+      "topics": [
+        "Systems/QI"
+      ],
+      "keyword_matches": [
+        {
+          "keyword": "preventable death",
+          "strength": "weak",
+          "topic": "Systems/QI"
+        }
+      ],
+      "has_strong_match": false,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43253636/"
+    },
     {
       "pmid": "43253057",
       "title": "Hospital Bed Size and Outcomes After Operative Management of Cardiac and Large-Vessel Trauma.",
@@ -7387,123 +7876,6 @@
       ],
       "has_strong_match": false,
       "link": "https://pubmed.ncbi.nlm.nih.gov/43131734/"
-    },
-    {
-      "pmid": "43126048",
-      "title": "A simulation study for the secondary fracture on patients fractured vertebral column using CT-FEM.",
-      "abstract": "**INTRODUCTION**: Secondary vertebral fractures are an important concern after an initial vertebral compression fracture. This study investigated the mechanical characteristics associated with secondary fracture occurrence using patient-specific computed tomography-based finite element modeling (CT-FEM).\n\n**METHODS**: Three patient-specific seven-vertebra CT-FEM models, each centered on a previously fractured vertebra, were reconstructed from CT images of three patients (mean age, 84 years). Whole-spine compression simulations were performed under uniformly distributed loading of up to 2000\u202fN to evaluate secondary fracture occurrence. In addition, four vertebrae from each case were subjected to isolated compression simulations to determine their compressive strength and stiffness. The displacement at peak constraint reaction force (CRF) was compared with the displacement at fracture initiation.\n\n**RESULTS**: Secondary fracture initiation occurred at 1100, 1020, and 1200\u202fN in Cases 1-3, respectively. In the isolated vertebral analyses, simulated fracture loads and stiffness values were within previously reported experimental ranges. The compressive strengths of weakest vertebra in the isolated vertebral analyses were 1816\u202fN, 1908\u202fN, 1742\u202fN in Cases 1-3, respectively. Vertebrae that fractured in the whole-spine analyses were generally among the mechanically weaker vertebrae, while differences between isolated and whole-spine fracture behavior indicated an additional contribution from spine geometry and bending.\n\n**CONCLUSIONS**: Patient-specific vertebral compressive strength was associated with the location of secondary fracture in these CT-FEM models, but vertebral strength alone did not fully determine fracture occurrence. Whole-spine geometry, boundary conditions, and bending should also be considered when evaluating secondary vertebral fracture mechanics.",
-      "journal": "Injury",
-      "authors": [
-        "Wang T",
-        "Todo M",
-        "Morimoto T"
-      ],
-      "date": "2026 Nov 26",
-      "doi": "10.1016/j.injury.2026.113900",
-      "tier": "filtered",
-      "topics": [],
-      "keyword_matches": [],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43126048/"
-    },
-    {
-      "pmid": "43120611",
-      "title": "Artificial intelligence-assisted point-of-care ultrasound training in novice learners: a systematic review and quality appraisal of controlled trials.",
-      "abstract": "**PURPOSE**: Point-of-care ultrasound (POCUS) is an essential skill for modern medical practice. Its operator-dependent nature presents two structurally distinct training challenges: the high burden of supervised hands-on practice required to achieve competency, and a critical shortage of credentialed POCUS instructors. Artificial intelligence (AI) has emerged as a potential solution to both barriers, but its impact on the novice learning curve has not been systematically evaluated.\n\n**METHODS**: A systematic search of PubMed, Embase, and the Cochrane Central Register of Controlled Trials (CENTRAL), supplemented by ClinicalTrials.gov and the WHO International Clinical Trials Registry Platform (ICTRP), was conducted for studies published between 1 January 2020 and 20 May 2026. The review was prospectively registered in PROSPERO (CRD42025267700) prior to data extraction. Risk of bias was assessed using RoB 2 and ROBINS-I; certainty of evidence was graded using the GRADE framework.\n\n**RESULTS**: From 6,871 identified records, 28 full-text articles were assessed for eligibility and six studies (4 randomised controlled trials (RCTs), 2 non-randomised studies; N\u2009=\u2009293 participants) met inclusion criteria. In the single low-risk-of-bias trial, a non-inferiority RCT restricted to focused cardiac ultrasound, AI-assisted training met the pre-specified 5-point RACE margin (AI 13.39 [SD 2.79] vs. Traditional 15.77 [SD 1.89]; mean difference [Traditional\u2009-\u2009AI] 2.38 points; upper limit of the one-sided 95% CI 3.60; p\u2009<\u20090.001), with the traditional group numerically higher at every time point. A second RCT, in which AI was withdrawn before assessment, reported faster apical 4-chamber acquisition (57\u00a0s vs. 85\u00a0s; p\u2009=\u20090.01) and higher image quality (modified RACE 4.5 vs. 2; p\u2009<\u20090.01). Benefit concentrated in the technically demanding apical views. In the non-inferiority trial, significantly fewer AI-trained participants produced images adequate to permit interpretation of left and right ventricular function, pericardial effusion and volume status (50.0% vs. 81.8%, p\u2009=\u20090.026) despite non-inferior acquisition scores. One trial assessed interpretation, using idealised images rather than participants' own scans; none assessed clinical decision-making. A high-risk-of-bias RCT (Aronovitz 2024) reported AI superiority, but this finding is substantially confounded by 40% post-allocation exclusions and is presented as exploratory only. Skill retention at three months was comparable between groups. No study reported cost-effectiveness data, and no study adequately assessed clinical decision-making competency. GRADE certainty was low for overall skill acquisition and very low for diagnostic consistency.\n\n**CONCLUSIONS**: AI-assisted training matches or improves upon conventional instruction for cardiac image acquisition by novices, with benefit concentrated in technically demanding views. The evidence is confined to cardiac applications assessed on healthy or standardised subjects. Learners' interpretation of their own images, clinical decision-making and cost-effectiveness remain unevidenced, and trials differ in whether AI remained available at assessment, and therefore estimate different constructs. Until higher-certainty evidence is available, AI-assisted training should be regarded as a complement to, rather than a replacement for, expert-supervised instruction within competency-based POCUS curricula.\n\n**PROSPERO**: CRD42025267700 (registered prior to data extraction; no protocol amendments, confirmed by comparison of the final manuscript with the PROSPERO registration record).",
-      "journal": "Crit Care",
-      "authors": [
-        "Wong A",
-        "Melo RH",
-        "Blaivas M",
-        "Noor JM",
-        "Bahner D",
-        "Corradi F",
-        "Via G"
-      ],
-      "date": "2026 Sep 11",
-      "doi": "10.5811/westjem.2022.7.56501",
-      "tier": "filtered",
-      "topics": [
-        "Imaging"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "POCUS",
-          "strength": "weak",
-          "topic": "Imaging"
-        }
-      ],
-      "has_strong_match": false,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43120611/"
-    },
-    {
-      "pmid": "43120607",
-      "title": "Physiology-informed management of peripheral VA ECMO in adults with cardiogenic shock: a narrative review and four-domain framework for integrated bedside assessment.",
-      "abstract": "Peripheral veno-arterial extracorporeal membrane oxygenation (VA ECMO) can restore systemic perfusion in selected adults with refractory cardiogenic shock, but current randomised evidence supports careful selection rather than routine early cannulation in unselected populations. After cannulation, management requires interpretation of a native circulation interacting with venous drainage, extracorporeal gas exchange, arterial return, and blood-circuit contact. This narrative review organises on-support physiology into four non-redundant domains: left ventricular loading and unloading; differential gas exchange and regional oxygen delivery; systemic oxygen exposure and metabolic demand; and patient-circuit haemocompatibility and haemostasis. Temperature management is considered separately as a clinical-state- and indication-specific cross-domain modifier with an independent evidence chain. The framework links serial bedside signals to cross-domain interpretation and explicitly labels evidence-supported findings, observational associations, consensus practice, physiological inference, author hypotheses, and evidence directness. Available evidence supports several physiological relationships and selected associations, whereas the evidence base for universal unloading triggers, oxygen or temperature targets, anticoagulation thresholds, and the clinical utility of this framework is still developing. The framework is a conceptual, hypothesis-generating synthesis for adults receiving peripheral VA ECMO for cardiogenic shock and requires substantial adaptation for pulmonary embolism, extracorporeal cardiopulmonary resuscitation (ECPR) or post-arrest support, and central or other surgical configurations. Prospective studies should determine whether structured multi-domain assessment improves recognition, reassessment, management consistency, or patient-centred outcomes.",
-      "journal": "Crit Care",
-      "authors": [
-        "Luo F",
-        "Meng C",
-        "Wu DF",
-        "Zhang B",
-        "Deng JL"
-      ],
-      "date": "2026 Sep 11",
-      "doi": "10.1016/j.eclinm.2025.103423",
-      "tier": "filtered",
-      "topics": [
-        "Cardiac Arrest"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "ECMO",
-          "strength": "strong",
-          "topic": "Cardiac Arrest"
-        },
-        {
-          "keyword": "ECPR",
-          "strength": "weak",
-          "topic": "Cardiac Arrest"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43120607/"
-    },
-    {
-      "pmid": "43120325",
-      "title": "Factors influencing emergency medical services response to trauma during mass casualty incidents: a scoping review.",
-      "abstract": "**BACKGROUND**: Emergency medical services (EMS) play a central role in the early management of injured patients during mass casualty incidents (MCIs). However, MCIs can rapidly exceed routine prehospital capacity and expose challenges related to scene access, evacuation, triage, communication, resource allocation and coordination. This scoping review aimed to identify and synthesise the original published evidence on factors influencing EMS effectiveness in prehospital trauma care during MCIs.\n\n**METHODS**: This scoping review followed the Arksey and O'Malley framework and was reported in accordance with the PRISMA-ScR guideline. PubMed, CINAHL via EBSCO, Web of Science and ProQuest were searched for English-language, peer-reviewed original studies published between January 2015 and July 2026. Of 2,116 identified records, 15 original studies met the eligibility criteria. Data were charted, thematically synthesised and methodologically appraised using study design-appropriate critical appraisal tools.\n\n**RESULTS**: The included studies comprised retrospective observational studies, case series, simulation-based studies, a Delphi consensus study and a qualitative study. Three overarching themes were identified: (1) operational readiness and system capacity during MCIs; (2) triage decision-making and patient prioritisation; and (3) preparedness, learning systems and evidence gaps. The included evidence addressed recurring issues relating to standardised reporting and evidence synthesis, differences between simulated and real-world triage performance, and the availability of real-time decision support. Overall, the included studies demonstrated acceptable methodological quality, although most employed retrospective or simulation-based designs with inherent methodological limitations.\n\n**CONCLUSION**: EMS effectiveness in prehospital trauma care during trauma-related MCIs is shaped by the interaction between operational readiness, triage decision-making and preparedness systems. Strengthening command and communication, situational awareness, resource mobilisation, coordinated patient distribution and organisational preparedness may enhance EMS performance. Future prospective, multicentre studies are needed to evaluate operational strategies, triage approaches and decision-support interventions during real or highly realistic MCIs.\n\n**CLINICAL TRIAL NUMBER**: Not applicable.",
-      "journal": "Crit Care",
-      "authors": [
-        "Al Ruwaithi AA",
-        "Harthi N"
-      ],
-      "date": "2026 Sep 11",
-      "doi": "10.1186/s12873-025-01274-0",
-      "tier": "filtered",
-      "topics": [
-        "General Trauma",
-        "Prehospital"
-      ],
-      "keyword_matches": [
-        {
-          "keyword": "trauma",
-          "strength": "strong",
-          "topic": "General Trauma"
-        },
-        {
-          "keyword": "prehospital trauma",
-          "strength": "weak",
-          "topic": "Prehospital"
-        },
-        {
-          "keyword": "prehospital",
-          "strength": "weak",
-          "topic": "Prehospital"
-        }
-      ],
-      "has_strong_match": true,
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43120325/"
     }
   ]
 }
